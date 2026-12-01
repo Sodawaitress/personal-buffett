@@ -1,16 +1,72 @@
 [
   {
-    "code": "300308",
-    "name": "中际旭创",
-    "date": "2026-11-27",
-    "advice": "未持仓 ¥400-¥410 分批 5-8%（AI 高景气周期敏感仓位克制），跌破 ¥380 止损；已持仓继续持有看 20-40 亿回购实施节奏 + Q4 AI 订单指引，¥480 上方止盈一部分。",
+    "code": "603893",
+    "name": "瑞芯微",
+    "date": "2026-12-01",
+    "advice": "未持仓今日严禁追涨停，耐心等¥205-¥210第一次深度回调5%小仓位（芯片设计β大仓位必克制），跌破¥200止损；已持仓继续持有看端侧AI持续放量+Q4业绩，¥260上方止盈一部分。",
+    "signals": {
+      "grade": "B+",
+      "conclusion": "持有",
+      "quant_score": 70,
+      "short_change_pct": 29.9,
+      "survey_count_30d": 1,
+      "price": 232.89
+    }
+  },
+  {
+    "code": "300857",
+    "name": "协创数据",
+    "date": "2026-12-01",
+    "advice": "未持仓今日不追+9%，耐心等¥135-¥140第一次回调5%小仓位（估值偏贵仓位必克制），跌破¥130止损；已持仓继续持有看Q4光模块订单，¥170上方止盈一部分。",
     "signals": {
       "grade": "B",
       "conclusion": "持有",
-      "quant_score": 86,
-      "short_change_pct": -30.7,
+      "quant_score": 78,
+      "short_change_pct": 78.3,
+      "survey_count_30d": 4,
+      "price": 150.91
+    }
+  },
+  {
+    "code": "300124",
+    "name": "汇川技术",
+    "date": "2026-12-01",
+    "advice": "未持仓¥55-¥56分批8-10%（A级工控龙头可稍重），跌破¥53止损；已持仓继续持有看Q4工控订单+人形机器人相关公告，¥65上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 78,
+      "short_change_pct": -11.0,
+      "survey_count_30d": 20,
+      "price": 56.4
+    }
+  },
+  {
+    "code": "300012",
+    "name": "华测检测",
+    "date": "2026-12-01",
+    "advice": "未持仓¥15.5-¥16.0分批8-10%（防御盘可稍重），跌破¥15止损；已持仓继续持有赚现金流+ETF被动买入推力，¥18上方止盈一部分。",
+    "signals": {
+      "grade": "B+",
+      "conclusion": "持有",
+      "quant_score": 69,
+      "short_change_pct": 25.4,
+      "survey_count_30d": 17,
+      "price": 16.03
+    }
+  },
+  {
+    "code": "000001",
+    "name": "平安银行",
+    "date": "2026-12-01",
+    "advice": "未持仓¥12.0-¥12.3分批10-15%（A级防御盘可稍重），跌破¥11.8止损；已持仓继续持有赚分红+Q4银行尾盘承接，¥14上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 73,
+      "short_change_pct": 19.0,
       "survey_count_30d": 2,
-      "price": 430.18
+      "price": 12.22
     }
   },
   {
@@ -28,34 +84,6 @@
     }
   },
   {
-    "code": "300012",
-    "name": "华测检测",
-    "date": "2026-11-27",
-    "advice": "未持仓 ¥14.8-¥15.2 分批 5%（防御股窄区间进），跌破 ¥14.3 止损；已持仓继续持有赚现金流，¥17 上方止盈一部分。",
-    "signals": {
-      "grade": "B+",
-      "conclusion": "持有",
-      "quant_score": 69,
-      "short_change_pct": 57.9,
-      "survey_count_30d": 2,
-      "price": 15.22
-    }
-  },
-  {
-    "code": "003816",
-    "name": "中国广核",
-    "date": "2026-11-27",
-    "advice": "观察，不进场。等估值回到合理区间（股价 ¥4.0 下方或 PE 中位数）或台山 3 号后续里程碑（装料、并网）配合机构动作再看方向。",
-    "signals": {
-      "grade": "C",
-      "conclusion": "减持",
-      "quant_score": 58,
-      "short_change_pct": 37.8,
-      "survey_count_30d": 3,
-      "price": 4.62
-    }
-  },
-  {
     "code": "600549",
     "name": "厦门钨业",
     "date": "2026-11-27",
@@ -70,31 +98,31 @@
     }
   },
   {
-    "code": "000001",
-    "name": "平安银行",
-    "date": "2026-11-26",
-    "advice": "未持仓耐心等 ¥12.0-¥12.3 分批 10-15%（A 级防御盘可稍重），跌破 ¥11.8 止损；已持仓继续持有赚分红 + Q4 银行拉升尾盘承接。融券+18.9% 大基数（1954万股）属于对冲，不是看空。",
+    "code": "300308",
+    "name": "中际旭创",
+    "date": "2026-11-27",
+    "advice": "未持仓 ¥400-¥410 分批 5-8%（AI 高景气周期敏感仓位克制），跌破 ¥380 止损；已持仓继续持有看 20-40 亿回购实施节奏 + Q4 AI 订单指引，¥480 上方止盈一部分。",
     "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 73,
-      "short_change_pct": 18.9,
-      "survey_count_30d": 1,
-      "price": 12.4
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 86,
+      "short_change_pct": -30.7,
+      "survey_count_30d": 2,
+      "price": 430.18
     }
   },
   {
-    "code": "300124",
-    "name": "汇川技术",
-    "date": "2026-11-26",
-    "advice": "未持仓 ¥51-¥52 分批 5-8%（Grade A 工控龙头普跌抗跌筹码），跌破 ¥49 止损；已持仓继续持有看 Q4 工控订单 + 人形机器人相关公告 + 深圳回购增持政策催化。融券 -5% 清洁，调研 3 次（持续）。",
+    "code": "003816",
+    "name": "中国广核",
+    "date": "2026-11-27",
+    "advice": "观察，不进场。等估值回到合理区间（股价 ¥4.0 下方或 PE 中位数）或台山 3 号后续里程碑（装料、并网）配合机构动作再看方向。",
     "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 78,
-      "short_change_pct": -5.0,
+      "grade": "C",
+      "conclusion": "减持",
+      "quant_score": 58,
+      "short_change_pct": 37.8,
       "survey_count_30d": 3,
-      "price": 52.23
+      "price": 4.62
     }
   },
   {
@@ -126,34 +154,6 @@
     }
   },
   {
-    "code": "002318",
-    "name": "久立特材",
-    "date": "2026-11-25",
-    "advice": "未持仓 ¥16.3-¥16.7 分批 5-8%（Grade B 不冒进），跌破 ¥15.8 止损；已持仓继续持有看 Q4 核电订单 + 回购节奏（已回购 666 万股占 0.68%）。",
-    "signals": {
-      "grade": "B",
-      "conclusion": "持有",
-      "quant_score": 64,
-      "short_change_pct": -26.4,
-      "survey_count_30d": 2,
-      "price": 16.56
-    }
-  },
-  {
-    "code": "300684",
-    "name": "中石科技",
-    "date": "2026-11-25",
-    "advice": "观察不进场。估值已炒过一轮，8-9 月 20cm 涨停已把 CPO 预期打满。真要进要等 ¥45 以下 + 回购信号 + Q4 出货数据。",
-    "signals": {
-      "grade": "B-",
-      "conclusion": "观察",
-      "quant_score": 73,
-      "short_change_pct": 21.5,
-      "survey_count_30d": 1,
-      "price": 51.63
-    }
-  },
-  {
     "code": "SMCI",
     "name": "Super Micro Computer, Inc.",
     "date": "2026-11-25",
@@ -182,17 +182,31 @@
     }
   },
   {
-    "code": "300394",
-    "name": "天孚通信",
-    "date": "2026-11-24",
-    "advice": "未持仓今日不追+13.82%，耐心等 ¥106-¥110 第二次探底+5%小仓位（CPO β 极大仓位必克制），跌破 ¥100 严格止损；已持仓继续持有看 Q4 1.6T 订单+800G 出货，¥130 上方止盈一部分。回购88万股均价103-150+CPO 2027提量公告。",
+    "code": "300684",
+    "name": "中石科技",
+    "date": "2026-11-25",
+    "advice": "观察不进场。估值已炒过一轮，8-9 月 20cm 涨停已把 CPO 预期打满。真要进要等 ¥45 以下 + 回购信号 + Q4 出货数据。",
     "signals": {
       "grade": "B-",
       "conclusion": "观察",
-      "quant_score": 90,
-      "short_change_pct": -31.6,
-      "survey_count_30d": 5,
-      "price": 116.3
+      "quant_score": 73,
+      "short_change_pct": 21.5,
+      "survey_count_30d": 1,
+      "price": 51.63
+    }
+  },
+  {
+    "code": "002318",
+    "name": "久立特材",
+    "date": "2026-11-25",
+    "advice": "未持仓 ¥16.3-¥16.7 分批 5-8%（Grade B 不冒进），跌破 ¥15.8 止损；已持仓继续持有看 Q4 核电订单 + 回购节奏（已回购 666 万股占 0.68%）。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 64,
+      "short_change_pct": -26.4,
+      "survey_count_30d": 2,
+      "price": 16.56
     }
   },
   {
@@ -224,20 +238,6 @@
     }
   },
   {
-    "code": "603893",
-    "name": "瑞芯微",
-    "date": "2026-11-24",
-    "advice": "未持仓今日不追涨停，耐心等 ¥180-¥190 回调+5%小仓位（半导体设计 β 极大仓位必克制），跌破 ¥175 严格止损；已持仓可持不加仓，¥230 上方止盈一部分。涨停板+调研少（2 次）+融券+29.4% 组合是 US-166 第 3 行边缘情境，需警惕空头趁高位建仓。",
-    "signals": {
-      "grade": "B+",
-      "conclusion": "持有",
-      "quant_score": 70,
-      "short_change_pct": 29.4,
-      "survey_count_30d": 2,
-      "price": 202.88
-    }
-  },
-  {
     "code": "301000",
     "name": "肇民科技",
     "date": "2026-11-24",
@@ -249,6 +249,20 @@
       "short_change_pct": -2.5,
       "survey_count_30d": 3,
       "price": 30.48
+    }
+  },
+  {
+    "code": "300394",
+    "name": "天孚通信",
+    "date": "2026-11-24",
+    "advice": "未持仓今日不追+13.82%，耐心等 ¥106-¥110 第二次探底+5%小仓位（CPO β 极大仓位必克制），跌破 ¥100 严格止损；已持仓继续持有看 Q4 1.6T 订单+800G 出货，¥130 上方止盈一部分。回购88万股均价103-150+CPO 2027提量公告。",
+    "signals": {
+      "grade": "B-",
+      "conclusion": "观察",
+      "quant_score": 90,
+      "short_change_pct": -31.6,
+      "survey_count_30d": 5,
+      "price": 116.3
     }
   },
   {
@@ -319,20 +333,6 @@
       "short_change_pct": 10.0,
       "survey_count_30d": 2,
       "price": 137.79
-    }
-  },
-  {
-    "code": "300857",
-    "name": "协创数据",
-    "date": "2026-11-19",
-    "advice": "未持仓今日不是进场时机（刚涨18%需技术整理），耐心等¥120-¥125第一次回调分批5%（成长贵仓位克制），跌破¥115止损；已持仓可持有不加仓，¥155上方止盈一部分。",
-    "signals": {
-      "grade": "B",
-      "conclusion": "持有",
-      "quant_score": 78,
-      "short_change_pct": 2.9,
-      "survey_count_30d": 3,
-      "price": 139.49
     }
   },
   {
