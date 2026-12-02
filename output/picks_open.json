@@ -1,5 +1,75 @@
 [
   {
+    "code": "300750",
+    "name": "宁德时代",
+    "date": "2026-12-02",
+    "advice": "未持仓 ¥205-¥210 小仓位 5% 试探，跌破 ¥198 止损；已持仓继续持有看 Q4 回购+2027 春季固态/钠电新品，¥230 上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 87,
+      "short_change_pct": -9.1,
+      "survey_count_30d": 1,
+      "price": 209.08
+    }
+  },
+  {
+    "code": "300124",
+    "name": "汇川技术",
+    "date": "2026-12-02",
+    "advice": "未持仓 ¥52-¥55 稍重仓位 8-10%，跌破 ¥50 止损；已持仓继续持有看 2027 Q1 业绩+机器人业务具象化，¥62 上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 78,
+      "short_change_pct": -24.0,
+      "survey_count_30d": 15,
+      "price": 54.68
+    }
+  },
+  {
+    "code": "603051",
+    "name": "鹿山新材",
+    "date": "2026-12-02",
+    "advice": "⚠ 坚决不追涨停。未持仓不进场；已持仓分批止盈、¥25 以下止损。除非下一季财报改善或新订单确认否则不参与。",
+    "signals": {
+      "grade": "C",
+      "conclusion": "减持",
+      "quant_score": 32,
+      "short_change_pct": -44.9,
+      "survey_count_30d": 1,
+      "price": 27.7
+    }
+  },
+  {
+    "code": "600392",
+    "name": "盛和资源",
+    "date": "2026-12-02",
+    "advice": "未持仓耐心等待 ¥14 以下分批 5%（事件风险释放后），跌破 ¥13.5 止损；已持仓继续持有看股权转让完成+Q4 稀土价格，¥18 上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 67,
+      "short_change_pct": 46.5,
+      "survey_count_30d": 1,
+      "price": 15.69
+    }
+  },
+  {
+    "code": "688236",
+    "name": "春立医疗",
+    "date": "2026-12-02",
+    "advice": "未持仓 ¥11.8-¥12.3 分批 5-8%（防御底仓 Grade A 可稍重），跌破 ¥11.3 止损；已持仓继续持有看 Q4 集采后放量+养老金是否继续增持，¥14 上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 76,
+      "short_change_pct": 207.2,
+      "survey_count_30d": 0,
+      "price": 12.18
+    }
+  },
+  {
     "code": "603893",
     "name": "瑞芯微",
     "date": "2026-12-01",
@@ -25,20 +95,6 @@
       "short_change_pct": 78.3,
       "survey_count_30d": 4,
       "price": 150.91
-    }
-  },
-  {
-    "code": "300124",
-    "name": "汇川技术",
-    "date": "2026-12-01",
-    "advice": "未持仓¥55-¥56分批8-10%（A级工控龙头可稍重），跌破¥53止损；已持仓继续持有看Q4工控订单+人形机器人相关公告，¥65上方止盈一部分。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 78,
-      "short_change_pct": -11.0,
-      "survey_count_30d": 20,
-      "price": 56.4
     }
   },
   {
@@ -448,20 +504,6 @@
     }
   },
   {
-    "code": "600392",
-    "name": "盛和资源",
-    "date": "2026-11-13",
-    "advice": "未持仓今日不进场（稀土板块轮动尚未确认），耐心等¥15.0-¥15.5+板块情绪转暖+5%小仓位，跌破¥14.5止损。机构持续调研+融券-18%空头撤+Q3业绩待兑现。",
-    "signals": {
-      "grade": "C",
-      "conclusion": "观察",
-      "quant_score": 42,
-      "short_change_pct": -18.0,
-      "survey_count_30d": 2,
-      "price": 16.19
-    }
-  },
-  {
     "code": "000975",
     "name": "山金国际",
     "date": "2026-11-13",
@@ -501,20 +543,6 @@
       "short_change_pct": -25.0,
       "survey_count_30d": 2,
       "price": 11.93
-    }
-  },
-  {
-    "code": "300274",
-    "name": "阳光电源",
-    "date": "2026-11-10",
-    "advice": "未持仓¥75-¥77分批5-8%（储能周期敏感仓位克制），跌破¥72止损；已持仓继续持有看Q4海外储能订单+欧美需求回暖，¥90上方止盈一部分。融券-12%空头撤+Q3业绩+机构持续调研。",
-    "signals": {
-      "grade": "B+",
-      "conclusion": "买入",
-      "quant_score": 79,
-      "short_change_pct": -12.0,
-      "survey_count_30d": 3,
-      "price": 77.85
     }
   }
 ]
