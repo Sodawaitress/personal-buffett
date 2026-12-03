@@ -14312,3 +14312,56 @@ AI 算力硬件链（光模块/PCB/端侧 AI 芯片）集体放量再涨停潮�
 - new_articles=[] 无新专栏
 - Gate ① age=1.40h 严格通道通过，无周一结构性缺口（今日周三）
 
+---
+
+## 2026-12-03 · Routine Run 1 · 跳过（门控失守）
+
+### 门控三重校验
+
+| 门 | 结果 |
+|---|---|
+| ① generated_at age | **25.40h** > 20h 严阈 → **FAIL**（Gate ② FAIL 时使用严阈，非 26h 宽通道） |
+| ② price_signature | `d68861e2ae6e0764f36f49f49ebd6caa` **与昨日完全相同** → **FAIL**（服务器未产出新快照） |
+| ③ WebSearch 交叉 | **未执行**，Gate ①② 已 FAIL，无谓浪费配额 |
+
+### 上游诊断（US-206 要求）
+
+```
+pipeline.yml 最近 5 次（UTC）：
+  2026-12-03 09:07 schedule   in_progress   截至 12:50:31 仍在跑
+  2026-12-02 04:34 schedule   cancelled
+  2026-11-30 20:18 schedule   cancelled
+  2026-11-30 13:05 dispatch   cancelled
+  2026-11-27 17:29 schedule   success  ← 最近一次成功
+```
+
+**上游是在跑的**：今天 09:07 UTC 定时触发了，到 Routine 触发时（13:2x）已跑 4h+ 仍 `in_progress`。按 pipeline ~4h 耗时 + 本应 07:23 UTC 触发的设计，09:07 已经漂了 1h44min —— 流水线结束时会晚于 Routine 触发 → **今天读到的必然是 T-2 快照**，这正是 US-206 实测记录的「6 次里 4 次」中的一次。
+
+**上一个成功是 11-27**，到今天 12-03 期间：11-30（周一）× 2 次 cancelled、12-02 cancelled。snapshot 停留在 12-02 11:40 UTC 的某个中间产出（commit author 是 `github-actions[bot]`，但那次 pipeline 整体被 cancel —— 说明是部分完成后提交又回滚不彻底，或 digest-svc 另一条链路写入 ）。
+
+**不手动触发**：今天已有一个 in_progress run，再 `gh workflow run` 会堆积而非替代，等它自然跑完更干净。
+
+### 处置
+
+- `output/daily_push.txt` 只写陈旧提示，不写五选
+- `output/predictions_pending.json` 保持 12-02 的 2 条不动（Fly 下次 fetch 时自行消费）
+- `output/picks_open.json` 不覆盖（保持 12-02 的 39 条台账，回访窗口 21 天内继续有效）
+- `knowledge/last_price_signature.txt` 不改写（签名未变）
+- 不做 Run 2 验证（价格与昨日逐只相同，验证无增量信号）
+
+### 对 Routine 自身的观察（为明天的 Run 2 存证）
+
+- **本次是 `Gate ①② 同时 FAIL` 的教科书样本** —— 上游 cron 漂移 → 流水线未跑完 → 快照原封不动 → 签名识别到空跑。两道门互相印证，第三道门不需要再花 WebSearch 配额去交叉验证。
+- **这不是「Gate 故障」，是「Gate 正确工作」** —— US-206 的核心修订就是要让这个状况自动被识别而不是静默跳过。
+- **cron 相位修正仍然是未落地的 P0**：从改进日志回看，`07:00 → 07:23` 之后仍在漂到 09:07。`python -m scripts.cron_punctuality` 有现成验收工具却没定期查。
+- 建议 54/55/56（12-02 新增）继续排队，与门控失守无直接关系。
+
+### 签名与状态
+
+- `output/daily_push.txt` 已写陈旧提示
+- `output/predictions_pending.json` 不改
+- `output/picks_open.json` 不改
+- `knowledge/last_price_signature.txt` 不改（签名未变 = 不是已处理新快照）
+- new_articles=[] 无新专栏
+- 今天是周四非交易日结构性问题，纯粹的上游迟到；若明天 pipeline 恢复，12-02 的 2 条预言和 39 条 picks 继续有效
+
