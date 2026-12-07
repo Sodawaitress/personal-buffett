@@ -14566,3 +14566,81 @@ US-166 第 1 行（「对冲、不是看空」）要求两个前提：**(a) 股�
 - new_articles=[] 无新专栏
 - Gate ① age=21.39h（标准通道内 < 22h），Gate ② PASS，Gate ③ 6 只 A 类数据滞后但无反证 → 三门全通
 - 12-03 跳过 → 12-04 恢复，证明「不手动触发等自然跑完」的处置可自愈
+
+---
+
+## 2026-12-07 · Routine Run 1 · 跳过（门控失守 · 已主动拉起 pipeline）
+
+### 门控三重校验
+
+| 门 | 结果 |
+|---|---|
+| ① generated_at age | **63.75h**（snapshot 2026-12-04T21:18Z，now 2026-12-07T13:03Z）→ **严重 FAIL**，远超 26h 宽通道、远超 20h 严阈 |
+| ② price_signature | 快照 `60b754a79fe3d9e82ac60da94f469327` vs 存档 `9bb3a8d8840b943068b01e238b260e6a` → **PASS**（上次 12-04 Routine 已处理过更早签名；本次签名确实变过，只是变在 3 天前） |
+| ③ WebSearch 交叉 | **未执行**，Gate ① 已 FAIL 过头，无谓浪费配额 |
+
+### 上游诊断（US-206 要求）
+
+```
+pipeline.yml 最近 10 次（UTC）：
+  2026-12-04 16:00 schedule   success   ← 最后一次成功（周五收盘后）
+  2026-12-03 09:07 schedule   cancelled
+  2026-12-02 04:34 schedule   cancelled
+  2026-11-30 20:18 schedule   cancelled
+  2026-11-30 13:05 dispatch   cancelled
+  2026-11-27 17:29 schedule   success
+  ...
+```
+
+**今天（周一 12-07 UTC）根本没有 schedule 触发事件。** 上游 cron 又错过了 —— 从 US-206 实测记录倒推，这正是「6 次里 4 次」的持续表现。
+
+### 处置
+
+**按 US-206 新规则：Gate ① FAIL 时先修再跳过。**
+
+- 立刻 `gh api repos/Sodawaitress/personal-buffett/actions/workflows/pipeline.yml/dispatches -X POST -f ref=main` 手动拉起（13:05 UTC queued，运行 ID 见 gh run list）
+- **不等**（流水线 ~4h 跑满，本 Routine 跑不到）
+- 今天照常按 skip 处理，但在 daily_push 和本日志里**明确写进「已拉起」**，不只写「skip」
+
+### 快照输出处理
+
+- `output/daily_push.txt` 只写陈旧提示（含「已手动触发 pipeline」说明）
+- `output/predictions_pending.json` 保持 12-04 的 2 条不动
+- `output/picks_open.json` 不覆盖（保持 12-04 的 39 条台账，21 天回访窗口继续有效）
+- `knowledge/last_price_signature.txt` 不改写（服务端签名虽变但本日未产生新结论，下次 Routine 真正处理新快照时再写）
+- 不做 Run 2 验证（snapshot 价格是 T-3 的，验证无增量信号）
+
+### 关于 pick_reversals 的处理决定
+
+快照里有 8 条 pick_reversals（600196 / 601009 / 688012 / 300476 / 300866 / 002142 / 603338 / 000333），都是针对 11-17 ~ 11-26 期间推荐、现在信号发生反转的股票。价值不低 —— 但：
+
+1. `price_now` 字段是 Dec 4 周五收盘价，不是今天实时价
+2. 用户看到的会以为是"今天"的回访，容易误判仓位节奏
+3. Routine 门控规则「五选正文不写、daily_push 只写'服务器数据未刷新'」没有给回访开口子
+
+**决定：今日跳过回访，待新快照出炉后 Routine 下一轮按 T-0 reversals 重新写。** 这些反转信号绝大部分 12-04 的 daily_push 已经写过（601009/300476/300866/000333/002142 都在那封信的回访段里），用户近期能看到。
+
+### 对 Routine 自身的观察
+
+**本次是周末 + 周一 cron miss 的叠加失守：**
+- 12-04（周五）pipeline 跑完 → snapshot 在 12-04 21:18Z 封存
+- 12-05~12-06 周末无交易日，正常无 snapshot
+- **12-07（周一）cron 没触发**，上游静默 → 到 Routine 13:03Z 启动时读的仍是 T-3 快照
+
+这和 11-30 周一 cron × 2 次 cancelled 同模式。**「周一结构性缺口」（11-23 日志首次提出）至今未落地**，累计跳过已经从 1 次变成「8 月跑 8 天跳 11 天」继续在拉长。排队状态：
+
+| 建议 | 提出日 | 最近状态 |
+|---|---|---|
+| 周一结构性缺口 — pipeline cron 相位修正 | 11-23 | **本次又触发** → 手动触发自愈仍是唯一兜底，cron 相位本身没动过 |
+| Gate ① 周一特判 | 11-23 | 排队中 |
+| cron_punctuality 定期自查 | 11-30 | **本次又验证应该定期跑**，但没有排班 |
+
+### 签名与状态
+
+- `output/daily_push.txt` 已写陈旧提示 + 手动触发说明
+- `output/predictions_pending.json` 不改
+- `output/picks_open.json` 不改
+- `knowledge/last_price_signature.txt` 不改（本日未处理新快照）
+- new_articles=[] 无新专栏
+- 手动触发 pipeline.yml 已排队（workflow_dispatch @ 2026-12-07 13:05 UTC）
+- 预期明日（12-08 周二）Routine 能读到今日收盘的新数据
