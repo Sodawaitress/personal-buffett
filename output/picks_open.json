@@ -1,5 +1,75 @@
 [
   {
+    "code": "002216",
+    "name": "三全食品",
+    "date": "2026-12-08",
+    "advice": "未持仓 ¥12.0-¥12.3 分批 5%（防御盘），跌破 ¥11.5 止损；已持仓继续持有看 Q4 B 端营收兑现，¥14 上方止盈一部分。机构 137 家深度调研 + B 端转型 + Q4 旺季，但融券+68% 多空分歧。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 52,
+      "short_change_pct": 68.3,
+      "survey_count_30d": 1,
+      "price": 12.25
+    }
+  },
+  {
+    "code": "002252",
+    "name": "上海莱士",
+    "date": "2026-12-08",
+    "advice": "观察为主，未持仓等 ¥4.3 附近 + 融券见顶回落再 5% 试仓，跌破 ¥4.2 止损；已持仓继续持有看 2027 临床数据，¥5.5 上方止盈。催化剂在但融券+78% 空头对冲加仓。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 52,
+      "short_change_pct": 77.6,
+      "survey_count_30d": 0,
+      "price": 4.44
+    }
+  },
+  {
+    "code": "601766",
+    "name": "中国中车",
+    "date": "2026-12-08",
+    "advice": "未持仓 ¥6.7-¥6.9 分批 5%（纯防御仓位克制），跌破 ¥6.5 止损；已持仓继续持有赚稳定分红 + 海外订单，¥7.5 上方止盈一部分。+40亿股权投资基金 + 防御盘。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 52,
+      "short_change_pct": 23.4,
+      "survey_count_30d": 1,
+      "price": 6.91
+    }
+  },
+  {
+    "code": "002602",
+    "name": "世纪华通",
+    "date": "2026-12-08",
+    "advice": "未持仓 ¥10.4-¥10.6 分批 5-8%（Grade A 可稍重），跌破 ¥10.0 止损；已持仓继续持有看 Q4 游戏流水 + 云计算客户进展，¥12.5 上方止盈一部分。融券-37% 空头撤 + 逆势涨。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 82,
+      "short_change_pct": -36.7,
+      "survey_count_30d": 1,
+      "price": 10.75
+    }
+  },
+  {
+    "code": "000680",
+    "name": "山推股份",
+    "date": "2026-12-08",
+    "advice": "未持仓 ¥7.5-¥7.7 分批 5%（周期股仓位克制），跌破 ¥7.2 止损；已持仓继续持有看海外订单兑现 + Q4 推土机销量，¥9.0 上方止盈一部分。海外营收占 62.93% 历史新高。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 44,
+      "short_change_pct": -20.1,
+      "survey_count_30d": 1,
+      "price": 7.87
+    }
+  },
+  {
     "code": "688256",
     "name": "寒武纪",
     "date": "2026-12-04",
@@ -501,48 +571,6 @@
       "short_change_pct": -17.0,
       "survey_count_30d": 5,
       "price": 92.68
-    }
-  },
-  {
-    "code": "603288",
-    "name": "海天味业",
-    "date": "2026-11-13",
-    "advice": "未持仓¥33-¥34分批10%（Grade B 防御底仓），跌破¥32止损；已持仓继续持有赚稳定分红+渠道回暖，¥38上方止盈一部分。机构悄悄回暖+Q3业绩触底企稳信号。",
-    "signals": {
-      "grade": "B",
-      "conclusion": "持有",
-      "quant_score": 65,
-      "short_change_pct": -12.5,
-      "survey_count_30d": 2,
-      "price": 34.68
-    }
-  },
-  {
-    "code": "601012",
-    "name": "隆基绿能",
-    "date": "2026-11-13",
-    "advice": "未持仓今日不进场（光伏周期底部仍不确定），耐心等¥11.0-¥11.3第二次探底+Q4订单回暖信号+5%小仓位，跌破¥10.5止损。光伏寒冬仍在但TOPCon/HJT高效产能出海。",
-    "signals": {
-      "grade": "C",
-      "conclusion": "减持",
-      "quant_score": 38,
-      "short_change_pct": 25.0,
-      "survey_count_30d": 1,
-      "price": 11.78
-    }
-  },
-  {
-    "code": "000975",
-    "name": "山金国际",
-    "date": "2026-11-13",
-    "advice": "未持仓¥21.5-¥22.0分批5-8%（黄金股β中等），跌破¥20.5止损；已持仓继续持有看金价+Q4产量释放，¥25上方止盈一部分。机构持续调研+金价高位+Q3业绩兑现。",
-    "signals": {
-      "grade": "B",
-      "conclusion": "持有",
-      "quant_score": 62,
-      "short_change_pct": -8.3,
-      "survey_count_30d": 3,
-      "price": 22.49
     }
   }
 ]
