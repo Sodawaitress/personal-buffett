@@ -1,5 +1,75 @@
 [
   {
+    "code": "688236",
+    "name": "春立医疗",
+    "date": "2026-12-09",
+    "advice": "未持仓 ¥12.0-¥12.3 分批 5-8%（防御底仓 Grade A 可稍重），跌破 ¥11.5 止损；已持仓继续持有看 Q4 集采后放量，¥14 上方止盈一部分。Grade A 质量 76+ 估值便宜+30 天 0 调研（大众未发现）+融券基数噪音非信号。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 76,
+      "short_change_pct": 107.4,
+      "survey_count_30d": 0,
+      "price": 12.32
+    }
+  },
+  {
+    "code": "601336",
+    "name": "新华保险",
+    "date": "2026-12-09",
+    "advice": "未持仓 ¥52-¥53 分批 5-8%（防御底仓可稍重），跌破 ¥51 止损；已持仓继续持有赚分红+AI 基金长期回报，¥56 上方止盈一部分。ROE 34.7%+智算 26 亿基金出资 4 亿+融券分位中等。",
+    "signals": {
+      "grade": "B+",
+      "conclusion": "持有",
+      "quant_score": 82,
+      "short_change_pct": 27.4,
+      "survey_count_30d": 1,
+      "price": 52.95
+    }
+  },
+  {
+    "code": "600549",
+    "name": "厦门钨业",
+    "date": "2026-12-09",
+    "advice": "未持仓 ¥32-¥33 分批 5-8%（Grade A 可稍重），跌破 ¥31 止损；已持仓继续持有看 Q4 稀土价+钨精矿涨价，¥38 上方止盈一部分。Grade A+87 家特定对象调研+今日+4.5%突破。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 75,
+      "short_change_pct": 62.9,
+      "survey_count_30d": 1,
+      "price": 33.69
+    }
+  },
+  {
+    "code": "688041",
+    "name": "海光信息",
+    "date": "2026-12-09",
+    "advice": "未持仓等回调至 ¥195-¥200 再 5% 试仓（科创板贵仓位必克制），跌破 ¥190 严格止损；已持仓继续持有看 Q4 业绩预告+回购兑现节奏，¥220 上方止盈一部分。Q3 营收+57%+11-19 回购 2.35 亿+合同负债降 99% 前置备货 vs PE TTM>100。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 93,
+      "short_change_pct": 44.4,
+      "survey_count_30d": 1,
+      "price": 204.48
+    }
+  },
+  {
+    "code": "002415",
+    "name": "海康威视",
+    "date": "2026-12-09",
+    "advice": "未持仓等回调至 ¥33-¥34 再 5% 分批（Grade A 龙头 but 融券 top 5% 警惕），跌破 ¥32 严格止损；已持仓可继续持有，¥38 上方止盈一部分。融券 top 5% 不等于必跌，但不建议此时加仓。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 67,
+      "short_change_pct": 130.1,
+      "survey_count_30d": 1,
+      "price": 35.09
+    }
+  },
+  {
     "code": "002216",
     "name": "三全食品",
     "date": "2026-12-08",
@@ -126,34 +196,6 @@
     }
   },
   {
-    "code": "002415",
-    "name": "海康威视",
-    "date": "2026-12-04",
-    "advice": "未持仓等回调至 ¥32-¥33 再 5% 分批（龙头β中等），跌破 ¥31 止损；已持仓继续持有看 Q4 海外订单+机器人业务，¥38 上方止盈一部分。融券进入 top5% 极端区警惕。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 67,
-      "short_change_pct": 74.7,
-      "survey_count_30d": 1,
-      "price": 33.81
-    }
-  },
-  {
-    "code": "688236",
-    "name": "春立医疗",
-    "date": "2026-12-02",
-    "advice": "未持仓 ¥11.8-¥12.3 分批 5-8%（防御底仓 Grade A 可稍重），跌破 ¥11.3 止损；已持仓继续持有看 Q4 集采后放量+养老金是否继续增持，¥14 上方止盈一部分。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 76,
-      "short_change_pct": 207.2,
-      "survey_count_30d": 0,
-      "price": 12.18
-    }
-  },
-  {
     "code": "603051",
     "name": "鹿山新材",
     "date": "2026-12-02",
@@ -263,20 +305,6 @@
       "short_change_pct": 77.7,
       "survey_count_30d": 0,
       "price": 87.5
-    }
-  },
-  {
-    "code": "600549",
-    "name": "厦门钨业",
-    "date": "2026-11-27",
-    "advice": "未持仓 ¥29-¥30 分批 5-8%（有色周期股仓位克制），跌破 ¥28 止损；已持仓继续持有看钨价维持 + 兼并收购落地，¥34 上方止盈一部分。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 75,
-      "short_change_pct": 66.8,
-      "survey_count_30d": 1,
-      "price": 30.68
     }
   },
   {
@@ -543,34 +571,6 @@
       "short_change_pct": -37.0,
       "survey_count_30d": 7,
       "price": 35.53
-    }
-  },
-  {
-    "code": "603338",
-    "name": "浙江鼎力",
-    "date": "2026-11-17",
-    "advice": "未持仓¥57.5-¥58.5分批5-8%（出口链需耐心），跌破¥56止损；已持仓继续持有看Q4海外订单+欧美高空作业平台复苏，¥65上方止盈一部分。融券-37%空头撤+Q3业绩兑现+出口+30%+3.5折关税。",
-    "signals": {
-      "grade": "B+",
-      "conclusion": "买入",
-      "quant_score": 71,
-      "short_change_pct": -37.0,
-      "survey_count_30d": 3,
-      "price": 59.76
-    }
-  },
-  {
-    "code": "000333",
-    "name": "美的集团",
-    "date": "2026-11-17",
-    "advice": "未持仓¥90-¥92分批8-10%（Grade A 防御盘可稍重），跌破¥88止损；已持仓继续持有看Q4空调以旧换新+海外OBM，¥100上方止盈一部分。融券-17%空头撤+Q3业绩兑现+机构持续调研。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 73,
-      "short_change_pct": -17.0,
-      "survey_count_30d": 5,
-      "price": 92.68
     }
   }
 ]

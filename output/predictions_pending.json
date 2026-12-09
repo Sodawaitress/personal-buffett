@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "date": "2026-12-09",
+    "code": "600549",
+    "name": "厦门钨业",
+    "direction": "up",
+    "horizon_days": 10,
+    "key_signal": "Grade A + 10-30 有 87 家特定对象调研 + 今日 +4.5% 突破 + 融券分位中等 = 三层叠加早中段",
+    "price_at_prediction": 33.69
+  },
+  {
+    "date": "2026-12-09",
+    "code": "688041",
+    "name": "海光信息",
+    "direction": "sideways",
+    "horizon_days": 10,
+    "key_signal": "Q3 营收 +57%/利润 +45% + 11-19 回购 2.35 亿落地 + 合同负债前置备货 vs PE TTM>100 估值压制上行弹性",
+    "price_at_prediction": 204.48
+  }
+]
