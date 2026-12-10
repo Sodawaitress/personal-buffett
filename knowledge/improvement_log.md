@@ -14930,3 +14930,109 @@ pipeline.yml 最近 10 次（UTC）：
 | 58 · Run 2 按 revised 状态评分 | 12-08 | P1 | 服务端 pick_reversal 场景下主动打标 |
 | 53 · 服务端 us166_quadrant 字段 | 11-19 | P1 | 本次 002142 回访第三次呼唤 |
 | 周一结构性缺口 — cron 相位修正 | 11-23 | **P0** | 12-07 又触发，US-206 手动触发自愈仍是唯一兜底 |
+
+---
+
+## 2026-12-10 · Routine Run 1 · 跳过（门控失守 · digest-svc 20min 超时未提交快照）
+
+### 门控三重校验
+
+| 门 | 结果 |
+|---|---|
+| ① generated_at age | **36.19h**（snapshot 2026-12-09T00:52:20Z，now 2026-12-10T13:03:30Z）→ **FAIL**，超 26h 宽通道、远超 20h 严阈 |
+| ② price_signature | 快照 `b885586c5c521ac4150f68f8d5cce0e8` vs 存档 `b885586c5c521ac4150f68f8d5cce0e8` → **FAIL · 签名完全相同**：服务器端产出的仍是上一日那一份 snapshot，和上次 Routine 读到的一模一样 |
+| ③ WebSearch 交叉 | **未执行**，①② 双重 FAIL 已充分定性，无必要再浪费配额 |
+
+### 上游诊断（US-206 要求）
+
+```
+pipeline.yml 最近几次（UTC）：
+  2026-12-09 22:30 schedule   cancelled   ← 今天本该出快照的那一轮
+  2026-12-08 19:34 schedule   success     ← 昨夜成功，snapshot = 12-09 00:52Z
+  2026-12-07 20:49 schedule   success
+  2026-12-07 13:05 dispatch   cancelled   (12-07 我手动触发的那次)
+  2026-12-04 16:00 schedule   success
+```
+
+**今天的 schedule 事件 22:30 UTC 正常触发，并不是 cron 没跑。** job 维度看是 **digest-svc 命中 20 分钟 timeout 被 cancel**：
+
+```
+run 48420906302 jobs:
+  fetch       22:30 → 23:25   success  (55m)
+  analyze     23:25 → 00:37   success  (1h12m)
+  push        00:37 → 00:43   success
+  radar       00:43 → 01:55   success  (1h12m)
+  market      01:55 → 02:13   success
+  precursor   02:13 → 03:44   success  (1h31m)
+  backfill    02:13 → 02:21   success
+  digest      03:44 → 04:04   CANCELLED  ← 恰好 20 分 00 秒，撞 timeout
+```
+
+**故障点**：digest-svc 的 `Run digest-svc` 这一步正好跑了 20 分钟被 cancel —— job timeout 触发。所有上游数据都已入库（fetch/analyze/radar 全部 success），**只差最后一步把 DB 里的新数据 serialize 成 snapshot.json + git commit**，这一步没跑完，repo 里的 snapshot 还是前一天的。
+
+这和 11-23 / 11-30 / 12-03 / 12-07 的"周一 cron 没触发"是**不同故障模式**：
+
+| 日期 | 故障 | 修复 |
+|---|---|---|
+| 11-23 / 11-30 / 12-03 / 12-07 | cron schedule 事件压根没触发（GHA 整点拥挤排队漂移） | 手动 dispatch 触发 |
+| **12-10（今天）** | **schedule 正常触发，digest-svc 在最后一步 timeout** | 手动 dispatch 重跑整条（GHA 工作流是一个整体，没法只重跑 digest） |
+
+共性：**上游没产出新 snapshot**；差异：前者是前面的服务没跑，后者是最后一棒掉了。Gate ② 对这两种都敏感（签名相同），这正是它存在的意义。
+
+### 处置
+
+**按 US-206 新规则：Gate ① FAIL 时先修再跳过。**
+
+- 已立刻 `gh api repos/Sodawaitress/personal-buffett/actions/workflows/pipeline.yml/dispatches -X POST -f ref=main` 手动拉起整条 pipeline
+- 新 run id：**48552313871**（workflow_dispatch @ 2026-12-10 13:04:47 UTC，启动中）
+- 预期 ~4h 后（17:0x UTC）产出新 snapshot，次日（12-11）Routine 应恢复正常
+- **不等**（本 Routine 等不起 4h，且等到也只是今天收盘价进 DB，不影响今天用户体验）
+
+### 快照输出处理
+
+- `output/daily_push.txt` 只写陈旧提示（含「已手动触发 pipeline」说明 + 诊断「digest-svc 20min timeout」）
+- `output/predictions_pending.json` 保持 12-09 内容不动
+- `output/picks_open.json` 不覆盖（保持 12-09 的台账，21 天回访窗口继续有效，600415 / 688012 等几条明日仍在窗口内）
+- `knowledge/last_price_signature.txt` 不改写（服务端签名没变，写回是 no-op，但为明示「本次未推进」刻意不动）
+- 不做 Run 2 验证（snapshot 价格签名和昨天完全一样，所有 price.current 都没新信息，验证无增量信号）
+
+### 关于 pick_reversals 的处理决定
+
+快照里有 4 条 pick_reversals（600196 复星医药 / 688012 中微公司 / 300866 安克创新 / 002142 宁波银行），都是 11-18~11-26 推荐、现在信号发生反转。但这些反转信号与**12-09 的 Routine 已基于同一份快照处理过**（12-09 daily_push 的回访段写过），用户今天再看到同样内容只会困惑。
+
+**决定：今日跳过回访**，等明日新快照出炉后再按 T-0 reversals 处理。
+
+### 对 Routine 自身的观察
+
+**本次是一个新的失败模式 —— digest-svc 20min timeout** —— 和周一 cron 漂移完全是两回事，但表面症状（Gate ① FAIL + 快照陈旧）一模一样。
+
+**诊断的分辨力来自 US-206 的"先去看那件产出物到底是谁提交的、几点提交的"：**
+- 容易一开始误以为又是周一 cron 漂移（最近太多次了）
+- 实际 gh run list 一看，昨夜 22:30 schedule 正常触发了、跑了 5h，只是最后一棒掉了
+- 这才定位到真正的问题是 digest-svc 的 timeout
+
+**digest-svc timeout 的根因候选**（排队，供下次深挖）：
+
+1. **digest-svc 处理量在涨**：A股自选股已达 ~200 只，digest-svc 要对每只股票从 DB 查多表、合并、序列化。股票数增长到临界点可能让 20min 变得边缘化
+2. **Neon DB 高峰期慢**：UTC 03:44-04:04 是 US east 的早晨，Neon pg 实例可能有排队
+3. **未知的新字段/新计算**：US-166 pick_reversals 之类的新字段会额外拉数据，如果近期有扩展可能是增量开销
+
+**修订建议排队（追加）：**
+
+| 建议 | 日期 | 优先级 | 说明 |
+|---|---|---|---|
+| 64 · digest-svc 20min timeout 边缘化监控（新）| 12-10 | **P0** | 新增一个失败模式：schedule 跑完整条 pipeline，但最后一步 digest 命中 timeout。需要（a）digest-svc 加结构化耗时日志看是哪段慢（b）考虑把 digest-svc timeout 从 20 → 30 分（c）或者给 digest-svc 加增量快照模式，只刷新 T-0 收盘 diff，避免每日全量 serialize ~200 只 |
+| 65 · Gate ② 签名相同自动触发 workflow_dispatch（新）| 12-10 | P1 | 当前 US-206 要求 Routine 发现 FAIL 后手动 gh api 触发。可考虑把这个逻辑挪到 Routine 脚本或 GHA workflow 自身：Gate ② FAIL 时自动 dispatch，减少 Routine 手动分支 |
+| 周一结构性缺口 — cron 相位修正 | 11-23 | **P0** | 12-07 又触发（**P0 仍未落地**）；12-10 这次虽不是周一 cron miss，但同样暴露上游在最后一棒也会掉 |
+
+### 签名与状态
+
+- `output/daily_push.txt` 已写陈旧提示 + 手动触发说明 ✓
+- `output/predictions_pending.json` 不改 ✓
+- `output/picks_open.json` 不改 ✓
+- `knowledge/last_price_signature.txt` 不改（本日未处理新快照）✓
+- new_articles=[] 无新专栏
+- 手动触发 pipeline.yml 已排队（workflow_dispatch @ 2026-12-10 13:04:47 UTC，run 48552313871）
+- 预期明日（12-11 周五）Routine 能读到今日收盘的新数据
+
+---
