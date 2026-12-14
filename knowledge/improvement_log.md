@@ -15213,3 +15213,82 @@ run 48420906302 jobs:
 | 周一结构性缺口 — cron 相位修正 | 11-23 | **P0** | 本次非周一但 12-10 digest-svc 超时属于上游稳定性同类问题 |
 
 ---
+
+
+## 2026-12-14 · Gate ① FAIL · 跳过 · 上游 pipeline 连续两天失活
+
+### 门控诊断
+
+- **Gate ①**：FAIL — snapshot `generated_at = 2026-12-12T06:18:09Z`，距今 **54.76 小时** > 26h 宽阈。
+- **Gate ②**：PASS — `price_signature` 从上次 `251d974b...` → `ad979420...`，签名确实变了（服务器不是空跑）。
+- **Gate ③**：未执行（Gate ① 已失守，WebSearch 抽检没有意义 —— 比的是 12-11 收盘价对今日实价，差 3 天不是数据陈旧是本来就对不上）。
+
+Gate ② PASS 的含义：12-12 那次 pipeline **确实跑完了**，并产出了一份新快照。问题不在那一天，问题在 12-13 和 12-14。
+
+### 上游 cron 实勘（`gh run list --workflow=pipeline.yml`）
+
+```
+12-14  ——          （本 Routine 触发时还没出现）
+12-13  ——          （schedule 根本没跑）
+12-12  00:34 → 06:21  success    ← 当前 snapshot 的出处
+12-11  00:16 → 06:09  cancelled
+12-10  13:04 → 18:35  workflow_dispatch cancelled
+12-09  22:30 → 04:04  cancelled
+12-08  19:34 → 00:56  success
+12-07  20:49 → 02:15  success
+12-07  13:05 → 18:51  workflow_dispatch cancelled
+12-04  16:00 → 21:22  success
+```
+
+**本周三个异常面**：
+1. **12-13 schedule 根本没出现在列表里** —— 不是跑失败，是触发事件本身没发生。这是比 US-206 诊断的「schedule 事件晚点」更严重的一档：**完全丢失**。
+2. **12-14 本应在 UTC 07:23 左右触发**，本 Routine 13:03 UTC 启动时仍未看到 12-14 的任何 run。可能是节假日 skip 逻辑误杀（12-14 是周一），也可能是 GHA schedule 排队延迟再次放大。
+3. **`cancelled` 累计 4 次/8 次（12-09/10/11 + 12-07 dispatch）**：US-206 说过「cron 漂移」，但半数 run 被 cancel 的频率说明有新的失效模式，不只是漂移。
+
+### 处置
+
+- **五选正文不写** ✅
+- **predictions_pending.json 不写** ✅
+- **daily_push.txt 只写「服务器数据未刷新，今日无分析」**（无回访段：snapshot 里 `pick_reversals` 为空）✅
+- **picks_open.json 保持不动**（12-11 五只仍在生命周期内）✅
+- **last_price_signature.txt** 更新为 `ad979420f111454868a8c7e6dcbb2de5`（下一次如果仍是这个签名，Gate ② 会独立触发 FAIL，不会把「服务器一直没出新快照」误读成「只是慢了一小时」）✅
+- **已调用** `gh api -X POST repos/Sodawaitress/personal-buffett/actions/workflows/pipeline.yml/dispatches -f ref=main` 手动补触发 12-14 的 pipeline。按 US-206「先修再跳过」协议 —— 不等它跑完（约 4h），今日照陈旧数据跳过，但明天 (12-15) 的 Routine 会读到新数据，这就把今天的失联变成一次自愈。
+
+### 为什么不用 Gate ① 宽通道放行
+
+US-149 给 Gate ① 设了 22h–26h 的宽通道，专门容忍「US-138 排班后 snapshot 推到 CST 深夜 + Routine 在 T evening 触发」的常态相位差。**但那个宽通道的前提是「前一个工作日有新鲜 snapshot」**。今天不是「snapshot 晚了几小时」，是「周五收盘后两个工作日没出新 snapshot」—— 性质上是 pipeline 失活，不是相位滞后。写 26h 的宽阈值进今天的 FAIL 日志只是条件分支的事实陈述，不代表 54h 以内都应该放行。
+
+### 到期预言监控（12-14 本身非到期日，列出本周受影响区间）
+
+- **12-15（周一，明日）** 12-01 组 Day 10：300857 协创数据 sideways −5~+8% / 603893 瑞芯微 down −3~−10%
+  - ⚠️ **如果 12-14 补触发的 pipeline 跑成功**，明日 Routine 可以正常执行并按原计划验证 12-01 组。
+  - ⚠️ **如果 12-15 的 pipeline 也失活**，12-01 组的 Day 10 验证会被迫延期；按 US-206 「Day 10 到期当日服务器无数据，延至下一个数据可用日」处理，不改评分规则。
+- **12-16（周二）** 12-02 组 Day 10：300124 汇川技术 up +0~+8% ¥54.68 / 603051 鹿山新材 sideways 偏 down −5~−15% ¥27.70
+- **12-18（周四）** 12-04 组 Day 10：300012 华测检测 up +2~+8% ¥15.76 / 600885 宏发股份 sideways −3~+6% ¥34.20
+
+### 改进建议排队（新增 68）
+
+| 建议 | 提出日 | 优先级 | 状态 |
+|---|---|---|---|
+| **68 · GHA schedule 事件丢失监控（新）** | 12-14 | **P0** | 12-13 整天无 schedule 事件 + 12-14 到 13:03 UTC 仍未见触发。建议：a) scripts/cron_punctuality.py 扩展为「连续两工作日无 schedule 事件 → 告警」；b) 本 Routine 的 Gate 检查增加一步 `gh run list` 扫描，发现「今日 pipeline 未启动」时**在跑完 skip 推送前自动 dispatch**（已在本次手动完成，但应固化到脚本）。|
+| 67 · Run 2 评分按 revised 预言而非原始 | 12-11 | P1 | 排队中 |
+| 66 · AI/CPO/算力板块个股预言区间不对称 | 12-11 | **P0** | 排队中 |
+| 65 · Gate ② 签名相同自动触发 workflow_dispatch | 12-10 | P1 | **本次 68 升级呼唤** |
+| 64 · digest-svc 20min timeout 边缘化监控 | 12-10 | **P0** | 排队中 |
+| 周一结构性缺口 — cron 相位修正 | 11-23 | **P0** | **本次直接证据** —— 12-14 是周一且 pipeline 完全未跑。P0 持续升级。|
+
+### 本次自愈闭环（US-206 协议第二次实测）
+
+| 时间 (UTC) | 动作 | 结果 |
+|---|---|---|
+| 13:03 | Routine 触发，读取 snapshot | Gate ① 54.76h FAIL |
+| 13:04 | `gh run list --workflow=pipeline.yml -L 10` | 确认 12-13 无 schedule / 12-14 未触发 |
+| 13:05 | `gh api -X POST .../dispatches -f ref=main` | pipeline 手动补触发 ✅ |
+| 13:06 | 写 daily_push.txt（skip 推送）+ improvement_log + signature | ✅ |
+| 13:07 | `git commit + push HEAD:main` | （下一步）|
+| 约 17:00 | pipeline 补跑完成（假设 4h） | 新 snapshot 覆盖 |
+| 次日 13:2x | 下次 Routine 读到新数据 | 恢复正常 |
+
+**与 12-11 那次自愈的差异**：12-11 失守时 12-10 的 pipeline 只是「晚点 + timeout」（有 run 记录），手动 dispatch 立即接得上。本次 12-13 整天没有 schedule 事件记录，是更深一档的失效 —— 不是「跑了一半死了」，是「根本没启动」。手动 dispatch 之后能跑成功的前提是 GHA 平台本身对 workflow_dispatches 事件响应正常，若 schedule 丢失的根因是 GHA 平台故障，dispatch 也可能被卡住。明日 Routine 验证。
+
+---
