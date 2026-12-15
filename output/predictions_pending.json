@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "date": "2026-12-15",
+    "code": "603259",
+    "name": "药明康德",
+    "direction": "up",
+    "horizon_days": 10,
+    "key_signal": "Q3单季净利+136.67% × 全年指引上调至610-619亿 × 融券-41%空头在撤 × 大众未反应到兑现 = 公司底好+机构悄悄动+大众还不知道，三层叠加早中段",
+    "price_at_prediction": 146.56
+  },
+  {
+    "date": "2026-12-15",
+    "code": "002415",
+    "name": "海康威视",
+    "direction": "sideways",
+    "horizon_days": 10,
+    "key_signal": "融券+94%top 5%极端增加 × A拆A分拆海康机器人失败 × 30日调研1次 = US-166第2行偏真看空侧，基本面好但资金面压制，sideways上沿保守给+3%",
+    "price_at_prediction": 35.89
+  }
+]
