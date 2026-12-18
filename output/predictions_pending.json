@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "date": "2026-12-18",
+    "code": "601336",
+    "name": "新华保险",
+    "direction": "sideways",
+    "horizon_days": 10,
+    "key_signal": "B+/82 保险业 ROE 34.7% + precursor 2.86 + 融券 +44.2% 做空增加作为阻力",
+    "price_at_prediction": 52.39
+  }
+]
