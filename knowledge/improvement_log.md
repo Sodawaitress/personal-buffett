@@ -15852,3 +15852,55 @@ snapshot.pick_reversals 返回 3 条：002415 海康威视 / 002216 三全食品
 - **2027-01-04（周一）** 12-18 组 Day 10：601336 新华保险 sideways -3~+5% ¥52.39
 
 ---
+
+## 2026-12-21（周一）· Routine 跳过 · Gate ① FAIL
+
+### 门控检查
+
+- **Gate ① FAIL**：snapshot `generated_at = 2026-12-18T19:36:49Z`，age = **65.5h**，超过 26h 宽通道阈值 **39.5h**。
+- **Gate ② PASS**：`price_signature = 0201ac08e5c5bf536bb11faf06d4150b`，与上次存档 `1abd98b5...` 不同——上游周五确实出过新数据，只是我们上次 Routine 没把那份当天的最终快照处理到（上次处理的是周五 UTC 13:2x 时刻的早一批，这份是周五 UTC 19:36 的正式收盘版）。
+- **Gate ③ 未执行**：Gate ① 已失守，不走实价抽检。
+
+### 诊断：上游今天没跑
+
+`gh run list --workflow=pipeline.yml` 的近 15 次记录里：
+
+```
+12-18 13:57 schedule → success（最近一次有效出数）
+12-17 14:25 schedule → cancelled
+12-16 ×2       → cancelled
+12-15 03:44 → cancelled
+...
+```
+
+12-19（周六）、12-20（周日）无 schedule 条目（节假日跳过正常）。**12-21（周一）UTC 13:08 时还没有 schedule 触发**——pipeline cron 应在 07:23 UTC 起跑，到本 Routine 触发已经过了 5.75 小时，仍没出现，说明 Mon 早上的 cron **根本没触发**（不是 cancelled、不是排队，而是没发生）。
+
+这跟 US-206 诊断的 cron drift 是同一类问题：GitHub Actions 的 schedule 事件在节假日/周末后的第一个工作日有时会跳一次。
+
+### 动作
+
+1. **手动触发**：`gh api -X POST repos/Sodawaitress/personal-buffett/actions/workflows/pipeline.yml/dispatches -f ref=main` @ UTC 13:11，验证新 run `queued` 成功（workflow_dispatch created at 2026-12-21T13:11:11Z）。约 4h 后产出，明天 Routine 可用。
+2. **daily_push.txt**：按「三重门控失守」规则写跳过通知，但带上周五推送里三只在途推荐的操作提醒（海康 002415 守 ¥32 止损、三全 002216 分批位错过、协创 300857 守 ¥130 严 stop-loss）——这不是新分析，是把周五留在半空中的指令再提一次，因为中间隔了一个周末妈妈容易松懈。
+3. **predictions_pending.json**：写空数组 `[]`（规则：Gate FAIL 不写预言）。
+4. **picks_open.json**：**不改**——保留 21 天滚动窗口里的上次推荐，下次 Run 2.5 回访仍有输入。
+5. **last_price_signature.txt**：更新为当前 `0201ac08...`——明天如果 pipeline 还没跑成功、snapshot 还是这份，Gate ② 就能正确报同一份老数据，而不是错报为「有更新」。
+
+### 修订建议 76（新增，P1）
+
+> **Routine 当前的 cron drift 自愈路径只覆盖「cron 晚了几小时」，不覆盖「cron 整整跳过一次」。** 2026-09-01 的 US-206 教训是「流水线结束时间晚于 13:20 UTC → Routine 读到前一天数据」，应对是 `scripts/cron_punctuality` + 手动触发。但本次情况是 **12-21 的 cron 事件根本没出现在 run list 里**——不是迟到，是缺席。
+>
+> **建议**：在 `.github/workflows/pipeline.yml` 旁加一个 `pipeline-monday-guard.yml`，`on.schedule` 仅周一 UTC 08:00，检查近 12h 内有没有 pipeline.yml 的成功 run，没有就自动 `workflow_dispatch` pipeline.yml。这个 guard 本身极轻（一个 `gh run list` 调用 + 一个 dispatch），不会争抢 cron 槽位，专门兜住「周一跳一次」这个已被实测观察到的失效模式。
+>
+> 为什么只守周一：目前实测看到的 cron drift/skip 集中在周末后首个工作日（US-206 的 08-31 / 09-01 也是周一周二）。周中已经稳定。先针对性兜，不要先全周铺。
+
+### 本次方法论检查
+
+- ✅ 先算 Gate ② 再判 Gate ①（PASS/FAIL 决定 Gate ① 阈值通道）
+- ✅ 看了上游真实 run 状态（`gh run list`），没有凭 generated_at 猜
+- ✅ 手动触发了 pipeline 修复，不是静默跳过
+- ✅ 更新了 signature（不更新会导致明天误判为「服务器有更新」，即使实际还是这份）
+- ✅ picks_open.json 不动（保留 21 天窗口，下次回访仍有数据）
+- ✅ daily_push 里把周五的在途指令重新 surface 了一遍（不只是「服务器挂了」）
+
+---
+
