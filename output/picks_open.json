@@ -1,5 +1,75 @@
 [
   {
+    "code": "601009",
+    "name": "南京银行",
+    "date": "2026-12-24",
+    "advice": "未持仓可在 ¥12.8-¥13.1 分批 5%（银行慢买），跌破 ¥12.5 止损；已持仓看 2027 一季度零售信贷+跨境业务数据，¥14 上方止盈一部分。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 74,
+      "short_change_pct": -32.5,
+      "survey_count_30d": 0,
+      "price": 13.09
+    }
+  },
+  {
+    "code": "600549",
+    "name": "厦门钨业",
+    "date": "2026-12-24",
+    "advice": "未持仓可在 ¥33-¥34 分批 5%，跌破 ¥32 止损；已持仓继续持有看 2027 Q1 稀土+钨价格传导、¥40 上方止盈一部分。融券分歧是提醒不是退出理由。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 75,
+      "short_change_pct": 36.5,
+      "survey_count_30d": 1,
+      "price": 34.14
+    }
+  },
+  {
+    "code": "002318",
+    "name": "久立特材",
+    "date": "2026-12-24",
+    "advice": "未持仓可在 ¥17.0-¥17.6 分批 5%，跌破 ¥16.5 止损；已持仓继续持有看 2027 核电订单+四代核电材料布局，¥21 上方止盈一部分。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 64,
+      "short_change_pct": -35.1,
+      "survey_count_30d": 2,
+      "price": 17.58
+    }
+  },
+  {
+    "code": "300308",
+    "name": "中际旭创",
+    "date": "2026-12-24",
+    "advice": "已持仓继续持有不加仓；未持仓等 ¥340-¥360 附近企稳 + 2027 年 1 月 CES/英伟达催化再考虑分批 3%，跌破 ¥330 止损。板块不转风别逆势抄底。",
+    "signals": {
+      "grade": "B",
+      "conclusion": "持有",
+      "quant_score": 86,
+      "short_change_pct": -20.6,
+      "survey_count_30d": 2,
+      "price": 375.83
+    }
+  },
+  {
+    "code": "688236",
+    "name": "春立医疗",
+    "date": "2026-12-24",
+    "advice": "未持仓耐心观察，等 2027 一季报或公司明确推出股票回购（非仅募投延期）再看 ¥12-¥12.5 区间分批 3%，跌破 ¥11.5 放弃；已持仓按 ¥11.5 止损纪律执行。",
+    "signals": {
+      "grade": "A",
+      "conclusion": "买入",
+      "quant_score": 76,
+      "short_change_pct": -57.7,
+      "survey_count_30d": 0,
+      "price": 12.59
+    }
+  },
+  {
     "code": "300857",
     "name": "协创数据",
     "date": "2026-12-23",
@@ -95,20 +165,6 @@
       "short_change_pct": 63.3,
       "survey_count_30d": 2,
       "price": 10.69
-    }
-  },
-  {
-    "code": "600549",
-    "name": "厦门钨业",
-    "date": "2026-12-22",
-    "advice": "未持仓¥33-¥34分批5-8%（Grade A可稍重），跌破¥32止损；已持仓继续持有看2027 Q1钨价+稀土磁材景气，¥38上方止盈一部分。A/75+前兆分5.18全场第3高+融券+84.1% Top 7/205真极端分歧+10年营收复合增速21%+估值便宜。融券Top 5%极端值仓位严格克制。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 75,
-      "short_change_pct": 84.1,
-      "survey_count_30d": 1,
-      "price": 34.82
     }
   },
   {
@@ -238,20 +294,6 @@
     }
   },
   {
-    "code": "300308",
-    "name": "中际旭创",
-    "date": "2026-12-16",
-    "advice": "未持仓今日不追+4.45%，耐心等板块整体回调5-8%至¥400-420分批小仓位（成长股占比必克制），每批3%，跌破¥380止损；已持仓继续持有，¥500上方止盈一部分。CPO兑现要等2027年，别被当下炒作误导预期。",
-    "signals": {
-      "grade": "B",
-      "conclusion": "持有",
-      "quant_score": 86,
-      "short_change_pct": -23.3,
-      "survey_count_30d": 2,
-      "price": 436.8
-    }
-  },
-  {
     "code": "002415",
     "name": "海康威视",
     "date": "2026-12-16",
@@ -305,20 +347,6 @@
       "short_change_pct": 0.0,
       "survey_count_30d": 1,
       "price": 30.83
-    }
-  },
-  {
-    "code": "688236",
-    "name": "春立医疗",
-    "date": "2026-12-09",
-    "advice": "未持仓 ¥12.0-¥12.3 分批 5-8%（防御底仓 Grade A 可稍重），跌破 ¥11.5 止损；已持仓继续持有看 Q4 集采后放量，¥14 上方止盈一部分。Grade A 质量 76+ 估值便宜+30 天 0 调研（大众未发现）+融券基数噪音非信号。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 76,
-      "short_change_pct": 107.4,
-      "survey_count_30d": 0,
-      "price": 12.32
     }
   },
   {
@@ -459,48 +487,6 @@
       "short_change_pct": -57.3,
       "survey_count_30d": 0,
       "price": 35.56
-    }
-  },
-  {
-    "code": "603051",
-    "name": "鹿山新材",
-    "date": "2026-12-02",
-    "advice": "⚠ 坚决不追涨停。未持仓不进场；已持仓分批止盈、¥25 以下止损。除非下一季财报改善或新订单确认否则不参与。",
-    "signals": {
-      "grade": "C",
-      "conclusion": "减持",
-      "quant_score": 32,
-      "short_change_pct": -44.9,
-      "survey_count_30d": 1,
-      "price": 27.7
-    }
-  },
-  {
-    "code": "600392",
-    "name": "盛和资源",
-    "date": "2026-12-02",
-    "advice": "未持仓耐心等待 ¥14 以下分批 5%（事件风险释放后），跌破 ¥13.5 止损；已持仓继续持有看股权转让完成+Q4 稀土价格，¥18 上方止盈一部分。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 67,
-      "short_change_pct": 46.5,
-      "survey_count_30d": 1,
-      "price": 15.69
-    }
-  },
-  {
-    "code": "300750",
-    "name": "宁德时代",
-    "date": "2026-12-02",
-    "advice": "未持仓 ¥205-¥210 小仓位 5% 试探，跌破 ¥198 止损；已持仓继续持有看 Q4 回购+2027 春季固态/钠电新品，¥230 上方止盈一部分。",
-    "signals": {
-      "grade": "A",
-      "conclusion": "买入",
-      "quant_score": 87,
-      "short_change_pct": -9.1,
-      "survey_count_30d": 1,
-      "price": 209.08
     }
   }
 ]

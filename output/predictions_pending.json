@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "date": "2026-12-24",
+    "code": "601009",
+    "name": "南京银行",
+    "direction": "up",
+    "horizon_days": 10,
+    "key_signal": "空头大幅减少 -32.5%（147.2→99.3万股，基数够大 meaningful），A 评级银行股估值便宜，防御盘风偏下行日里典型的资金回流首选",
+    "price_at_prediction": 13.09
+  },
+  {
+    "date": "2026-12-24",
+    "code": "002318",
+    "name": "久立特材",
+    "direction": "up",
+    "horizon_days": 10,
+    "key_signal": "30 天内两次外资特定对象调研（11-04 Macquarie+Optimas 9 家、11-23 Macquarie+GIC+高瓴 3 家），加上 9-10 的调研共三次外资回访，核电 U 型管卡位 + 融券空头大减 -35%",
+    "price_at_prediction": 17.58
+  }
+]
