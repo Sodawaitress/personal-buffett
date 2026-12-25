@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "date": "2026-12-25",
+    "code": "300394",
+    "name": "天孚通信",
+    "direction": "sideways",
+    "horizon_days": 10,
+    "key_signal": "qs=90+现场参观 4 家+1.5 亿回购注销 vs 板块情绪疲弱——基本面硬但大众悲观，筑底为主",
+    "price_at_prediction": 129.7
+  },
+  {
+    "date": "2026-12-25",
+    "code": "002594",
+    "name": "比亚迪",
+    "direction": "up",
+    "horizon_days": 10,
+    "key_signal": "现场参观+特定对象调研+钠电池装车青岛港 AGV 商用落地，机构在最高质量信号上先动",
+    "price_at_prediction": 74.24
+  }
+]
