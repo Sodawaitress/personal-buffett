@@ -20,7 +20,7 @@ bootstrap_paths()
 from datetime import datetime
 
 import db
-from scripts.buffett_groq import set_call_deadline
+from scripts.buffett_groq import call_stats, quota_spent, set_call_deadline
 from scripts.config import CN_TZ
 from scripts.pipeline_analysis import _run_analysis, _run_layer2
 
@@ -105,6 +105,11 @@ def _capture_industry_daily(svc_name):
         print(f"  ⚠️ [{svc_name}] 行业日线捕获异常: {type(e).__name__}: {e}")
 
 
+def letters_all_failed(done: int, stats: dict) -> bool:
+    """跑了好几只，一封信都没写成 —— 这不是个别失败，要让整个服务报错。"""
+    return done >= 3 and stats["ok"] == 0
+
+
 def main():
     db.init_db()  # 幂等，确保 service_runs 等表在 Neon 上存在
     codes = db.all_watched_codes()
@@ -136,6 +141,11 @@ def main():
                 print(f"⏱ 达 {BUDGET_MIN} 分钟预算，提前停止（已 {done} 只，剩 {len(picked)-done} 只下次续）")
                 break
 
+            if quota_spent():
+                run.stopped_early = True
+                print(f"⏱ 所有模型当天额度用完，停下（已 {done} 只，剩 {len(picked)-done} 只下次续）")
+                break
+
             stock = db.get_stock(code)
             if not stock:
                 continue
@@ -156,7 +166,13 @@ def main():
         if quant_early:
             run.stopped_early = True
 
-    print(f"✅ analyze-svc 完成：{done}/{len(picked)} 只")
+    stats = call_stats()
+    print(f"analyze-svc 跑完：{done}/{len(picked)} 只，Groq 成功 {stats['ok']} 次、失败 {stats['failed']} 次")
+    if letters_all_failed(done, stats):
+        # US-231：退出码非零 → workflow 的「Alert on failure」会推送告警；
+        # 下游用 !cancelled() 放行，报告照常推
+        print(f"❌ 一封信都没写成。最后的原因：{stats['last_error']}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

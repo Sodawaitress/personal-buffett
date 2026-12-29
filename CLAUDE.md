@@ -165,6 +165,8 @@
 
 - **US-230 首页外网抓取不能拖垮整站（2026-11-20，已部署）**：**事故**——整站 503 约 16 分钟，机器/进程都好但 `/healthz` 不回 → Fly 拒绝路由。**根因**——首页每次渲染同步抓 FOMC/新闻 RSS/RBNZ/yfinance NZX50，`feedparser.parse(url)` 无超时，1 worker×4 threads 被几个卡住的请求占满。**修**：`radar_app/shared/bounded_fetch.py`（缓存+单飞+请求最多等 4 秒，抓取跑 daemon 线程）套在 `radar_app/legacy/market_data.py` 的 5 个首页外网函数上；`scripts/feed_http.py` `parse_feed()` 给 RSS 加 10 秒超时（macro_fetch/nz_fetch 5 处）；gunicorn threads 4→8；`tests/test_bounded_fetch.py` 5 测试。**教训：请求路径上任何外网调用都必须有超时 + 缓存，不能让第三方的慢变成我们的 503。**
 
+- **US-231 Groq 模型下架，巴菲特信停写四个多月（2026-12-29）**：**事故**——Groq 于 2026-08-16 对免费/开发者账号停用 `llama-3.3-70b-versatile`，之后每次调用都 404；信留空（US-225 的护栏有效，没拿模板冒充），但日志照写「LLM叙事完成」，workflow 全绿，没人发现。能查到的最早日志是 09-30（GitHub 只留 90 天），那天起次次都有 404。**修**：`MODELS` 三个模型轮着用（下架 / 当天额度用完就换）；推理模型多留 600 token 给思考；配速改成每个模型各一套桶；没写成信就写「信没写成」；一封都没写成时 analyze-svc 退出码非零 → 触发已有的失败推送；额度用完就停，不空转。**教训：外部模型会下架，「没抛异常」不等于「写成了」，要数写成了几封。**
+
 ### ❌ UI 待做（暂停）
 - US-07 组合分析 /portfolio（无路由，较大功能）
 - US-15 新闻情境化（标注影响哪只持仓）
@@ -255,7 +257,7 @@ python3 -c "import run; print(len(list(run.app.url_map.iter_rules())))"   # 导�
 - 新功能写进 PRODUCT.md 对应 US 再实现，不擅自加功能
 - 每个 User Story 确认后才实现
 - 硬编码股票数据（BUFFETT_PROFILES、NZ_PROFILES）逐步迁移到 DB，不新增硬编码
-- LLM 调用走 Groq API（`scripts/buffett_groq.py` 的 `_call_groq`，模型 `llama-3.3-70b-versatile`）。实测限速（2026-07-09）：**RPM 1000 / TPM 12,000**。瓶颈是 **TPM 不是 RPM**（一封信 ~2500–5000 tok，每分钟仅 ~3–4 封）。并发无用（TPM 账号级硬上限）；Batch API 免费档不可用（403 not_available_for_plan）。提速靠选择性分析 + token-bucket 配速，详见 US-121
+- LLM 调用走 Groq API（`scripts/buffett_groq.py` 的 `_call_groq`，模型名单 `MODELS`，前一个下架或当天额度用完自动换下一个）。免费档限速（2026-12-29 查官网，**每个模型各算**）：**RPM 10 / TPM 8,000 / 每天 100 次 / 每天 200K token**。Groq 会下架模型，名单要跟着 console.groq.com/docs/deprecations 更新。提速靠选择性分析 + token-bucket 配速，详见 US-121 / US-231
 
 ---
 

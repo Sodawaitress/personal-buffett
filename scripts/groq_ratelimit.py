@@ -1,14 +1,15 @@
 """Groq 配速器。
 
-实测限速（2026-07-09，llama-3.3-70b-versatile 免费档）：RPM 1000 / TPM 12,000。
-瓶颈是 TPM。此模块按 token 精确配速，替掉旧的「撞 429 空睡 65s」。
+免费档限速（2026-12-29 查 console.groq.com/docs/rate-limits，每个模型各算各的）：
+RPM 10 / TPM 8,000 / 每天 100 次 / 每天 200K token。
+此模块按 token 精确配速，替掉旧的「撞 429 空睡 65s」。
 线程安全，为未来微服务并发调用预留。
 """
 import threading
 import time
 
-TPM_LIMIT = 12_000
-RPM_LIMIT = 1_000
+TPM_LIMIT = 8_000
+RPM_LIMIT = 10
 _SAFETY = 0.90  # 只用 90% 额度，留头寸给估算误差 + 其它并发调用
 
 
@@ -50,13 +51,17 @@ class _Bucket:
             waited += wait
 
 
-_tpm = _Bucket(TPM_LIMIT * _SAFETY)
-_rpm = _Bucket(RPM_LIMIT * _SAFETY)
+_buckets = {}   # 模型 -> (tpm 桶, rpm 桶)
+_buckets_lock = threading.Lock()
 
 
-def throttle(system: str, user_msg: str, max_tokens: int) -> float:
+def throttle(system: str, user_msg: str, max_tokens: int, model: str = "") -> float:
     """调用 Groq 前阻塞到配额允许。返回等待秒数（供日志）。"""
     est = estimate_tokens(system, user_msg, max_tokens)
-    waited = _tpm.acquire(est)
-    waited += _rpm.acquire(1)
+    with _buckets_lock:
+        if model not in _buckets:
+            _buckets[model] = (_Bucket(TPM_LIMIT * _SAFETY), _Bucket(RPM_LIMIT * _SAFETY))
+        tpm, rpm = _buckets[model]
+    waited = tpm.acquire(est)
+    waited += rpm.acquire(1)
     return waited

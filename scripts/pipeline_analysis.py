@@ -588,7 +588,7 @@ def _run_analysis(code, market, log, user_id=None):
 
     log("  [4/4] Layer 3 LLM narrative…")
     try:
-        from scripts.buffett_analyst import analyze_stock_v3
+        from scripts.buffett_analyst import LETTER_FALLBACK_MARKER, analyze_stock_v3
         from scripts.buffett_context import build_serenity_context
 
         serenity_ctx = build_serenity_context(code, locale=_user_locale)
@@ -619,6 +619,10 @@ def _run_analysis(code, market, log, user_id=None):
         if result:
             today = datetime.now(CN_TZ).strftime("%Y-%m-%d")
             db.save_analysis(code=code, period="daily", analysis_date=today, **result)
-            log(f"       LLM叙事完成: {result.get('grade','—')} · {result.get('conclusion','')}")
+            if result.get("raw_output") == LETTER_FALLBACK_MARKER:
+                # US-231：这里原来也写「完成」，Groq 全挂四个多月日志看着都正常
+                log("       ⚠️ 信没写成，只存了量化评级")
+            else:
+                log(f"       LLM叙事完成: {result.get('grade','—')} · {result.get('conclusion','')}")
     except Exception as e:
         log(f"       ⚠️ Layer 3 失败（已有量化评级）: {e}")
