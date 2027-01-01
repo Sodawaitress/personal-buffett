@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T18:33:57.371262Z",
+  "generated_at": "2027-01-01T23:35:51.994495Z",
   "scope": "all_users",
-  "price_snapshot_at": "2027-01-01T18:33:57.371278Z",
+  "price_snapshot_at": "2027-01-01T23:35:51.994511Z",
   "stocks_with_fresh_price": 298,
   "stocks_total": 299,
-  "price_signature": "a7d08ab18d38974a793b761a02d0110c",
+  "price_signature": "1cde3b1156d790f277c9958f4e06fde6",
   "pick_reversals": [
     {
       "code": "002709",
@@ -80,7 +80,7 @@
       "price": {
         "current": 337.33,
         "change_pct": -0.78,
-        "fetched_at": "2027-01-01 13:22:15"
+        "fetched_at": "2027-01-01 19:19:01"
       },
       "news": [
         {
@@ -133,7 +133,7 @@
       "price": {
         "current": 134.85,
         "change_pct": -1.33,
-        "fetched_at": "2027-01-01 13:22:18"
+        "fetched_at": "2027-01-01 19:19:31"
       },
       "news": [
         {
@@ -186,7 +186,7 @@
       "price": {
         "current": 624.02,
         "change_pct": 0.18,
-        "fetched_at": "2027-01-01 13:22:20"
+        "fetched_at": "2027-01-01 19:19:46"
       },
       "news": [
         {
@@ -239,7 +239,7 @@
       "price": {
         "current": 98.66,
         "change_pct": 0.82,
-        "fetched_at": "2027-01-01 13:22:16"
+        "fetched_at": "2027-01-01 19:19:09"
       },
       "news": [
         {
@@ -279,11 +279,11 @@
       "is_new": false,
       "watched_by": "1,3,4",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "Duolingo 过去一年净利率异常跳升至 39.9%，但毛利率并未同步提升，显然这其中包含一次性收益，不能当作核心竞争力的提升来估值。营收 CAGR 仍保持两位数增长，用户基数扩张迅速，但渗透率仍低于 10%，属于技术 S 曲线的早期导入期，市场对语言学习的需求仍在快速释放。毛利率在规模放大后略有压缩，说明成本结构尚未完全实现规模效应。",
+        "reasoning": "朋友，看Duolingo就像看一个正在快速奔跑的孩子。营收确实在加速，但我要泼一盆冷水：净利率从11.8%飙升至39.9%，这绝非经营效率的奇迹，极可能是一次性收益在作祟。若剔除水分，其核心业务的毛利改善微乎其微，这意味着规模扩张并未带来预期的成本优势，竞争压力正在暗中侵蚀护城河。\n\n目前股价处于52周区间中段，既非遍地黄金，也非泡沫顶峰。",
         "quant_score": 86,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -292,7 +292,7 @@
       "price": {
         "current": 173.78,
         "change_pct": 1.58,
-        "fetched_at": "2027-01-01 13:22:11"
+        "fetched_at": "2027-01-01 19:18:26"
       },
       "news": [
         {
@@ -345,7 +345,7 @@
       "price": {
         "current": 70.49,
         "change_pct": 2.4,
-        "fetched_at": "2027-01-01 13:22:19"
+        "fetched_at": "2027-01-01 19:19:39"
       },
       "news": [
         {
@@ -395,7 +395,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 0.24,
         "is_active": false,
         "survey": {
@@ -421,7 +421,7 @@
       "price": {
         "current": 19.26,
         "change_pct": 2.99,
-        "fetched_at": "2027-01-01 13:24:53"
+        "fetched_at": "2027-01-01 19:22:26"
       },
       "news": [
         {
@@ -461,17 +461,17 @@
       "is_new": false,
       "watched_by": "2,4,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "买入",
-        "moat": "79/100",
-        "reasoning": "按成熟价值股的标准看：质量 79/100（ROE 28.9%（巴菲特线 15%）），估值合理（比自己历史）。好公司，价格合理。",
+        "moat": "—：—",
+        "reasoning": "阳光电源正陷入典型的“价值陷阱”前兆：技术面破位与大股东质押并存。\n\n基本面数据严重缺失，我无法确认其护城河宽度或ROE水平，这是最大的盲区。但现有信号令人警惕：股价¥63.66已远低于年线止损位¥117.28，显示长期趋势崩坏。更危险的是，控股股东曹仁贤在股价创新低时补充质押150万股。",
         "quant_score": 79,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.56,
         "is_active": false,
         "survey": {
@@ -490,22 +490,22 @@
       "price": {
         "current": 63.66,
         "change_pct": 2.35,
-        "fetched_at": "2027-01-01 13:40:17"
+        "fetched_at": "2027-01-01 18:45:14"
       },
       "news": [
         {
           "title": "股价震荡走低，阳光电源控股股东曹仁贤补充质押150万股股份",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "阳光电源控股股东曹仁贤补充质押150万股 累计质押占总股本0.97%",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "盘中跌超4%，阳光电源股价再创年内新低",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-29"
         },
         {
@@ -540,7 +540,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.4,
+        "cache_age_hours": 0.5,
         "score": 0.44,
         "is_active": false,
         "survey": {
@@ -559,7 +559,7 @@
       "price": {
         "current": 9.94,
         "change_pct": 0.61,
-        "fetched_at": "2027-01-01 13:21:39"
+        "fetched_at": "2027-01-01 19:12:35"
       },
       "news": [
         {
@@ -599,7 +599,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "64/100",
@@ -641,7 +641,7 @@
       "price": {
         "current": 17.7,
         "change_pct": 0.23,
-        "fetched_at": "2027-01-01 13:53:29"
+        "fetched_at": "2027-01-01 18:45:31"
       },
       "news": [
         {
@@ -691,7 +691,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.4,
         "is_active": false,
         "survey": {
@@ -710,7 +710,7 @@
       "price": {
         "current": 22.71,
         "change_pct": 3.27,
-        "fetched_at": "2027-01-01 13:21:03"
+        "fetched_at": "2027-01-01 19:04:55"
       },
       "news": [
         {
@@ -760,7 +760,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.3,
+        "cache_age_hours": 0.4,
         "score": 0.86,
         "is_active": false,
         "survey": {
@@ -779,7 +779,7 @@
       "price": {
         "current": 162.49,
         "change_pct": 3.03,
-        "fetched_at": "2027-01-01 13:20:05"
+        "fetched_at": "2027-01-01 18:52:15"
       },
       "news": [
         {
@@ -819,17 +819,17 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "买入",
-        "moat": "71/100",
-        "reasoning": "按成熟价值股的标准看：质量 71/100（ROE 19.7%（巴菲特线 15%）），估值合理（比自己历史）。好公司，价格合理。",
+        "moat": "—：—",
+        "reasoning": "这家公司护城河尚未明朗，但基本面仍具备一定韧性。ROE 近三年维持在12%左右，净利率约为6%，现金流充沛，显示出稳健的赚钱能力。管理层近期出现副总裁离任的信号，虽未直接影响业务，但频繁高层变动提醒我要关注治理风险。股价当前94.12元，已高于60日均线11.4%，处于短期高位，回调空间有限。情绪值为0，缺乏明显的市场情绪推动，说明近期新闻对股价的实际影响有限。\n\n基于以上，我的判断是：买入。",
         "quant_score": 71,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.3,
         "score": 0.1,
         "is_active": false,
         "survey": {
@@ -855,32 +855,32 @@
       "price": {
         "current": 94.12,
         "change_pct": -1.14,
-        "fetched_at": "2027-01-01 13:49:07"
+        "fetched_at": "2027-01-01 18:45:26"
       },
       "news": [
         {
           "title": "美的集团副总裁顾炎民因工作调整离任 仍任执行董事",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "美的集团：副总裁王金亮因个人原因辞任",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "美的集团三持股计划改选管委会委员 邱向伟任主任委员",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "美的集团聘任曹志杰、肖毅、付鉴为副总裁",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "美的集团：副总裁顾炎民因工作调整离任",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         }
       ]
@@ -895,11 +895,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这家公司正面临管理层动荡。  \n\n基本面：公开财务数据缺乏，无法给出ROE、净利率等数字，故无法评估赚钱能力。护城河信息不足，竞争优势不明。  \n\n估值：缺乏PE、PB等估值指标，难以判断高估或低估。  \n\n新闻权重：副董事长张峰辞任是关键负面信号，情绪值‑0.11虽不极端，但管理层变动增加不确定性。  \n\n基于以上，我的判断是：持有。因为量化评级为B‑级·持有，且管理层变动是唯一显著风险。",
+        "reasoning": "中远海控正处于周期高位，护城河并未因新船订单而变宽，反而因管理层动荡显露脆弱。\n\n基本面缺乏深度数据支撑，但我看到两个危险信号：一是副董事长张峰辞职，在2800亿市值的巨头中，核心高管离职往往预示内部战略分歧或治理风险，这比短期股价波动更值得警惕；二是10亿美元订造新船，在运价下行周期，这是典型的资本开支陷阱，而非竞争优势的巩固。",
         "quant_score": 48,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -931,7 +931,7 @@
       "price": {
         "current": 19.13,
         "change_pct": -0.73,
-        "fetched_at": "2027-01-01 13:20:59"
+        "fetched_at": "2027-01-01 19:04:09"
       },
       "news": [
         {
@@ -1000,7 +1000,7 @@
       "price": {
         "current": 125.34,
         "change_pct": -1.31,
-        "fetched_at": "2027-01-01 13:20:39"
+        "fetched_at": "2027-01-01 18:59:34"
       },
       "news": [
         {
@@ -1040,7 +1040,7 @@
       "is_new": false,
       "watched_by": "2,4,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "71/100",
@@ -1069,7 +1069,7 @@
       "price": {
         "current": 27.46,
         "change_pct": 1.44,
-        "fetched_at": "2027-01-01 13:38:25"
+        "fetched_at": "2027-01-01 19:25:54"
       },
       "news": [
         {
@@ -1119,7 +1119,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.85,
         "is_active": false,
         "survey": {
@@ -1145,7 +1145,7 @@
       "price": {
         "current": 9.48,
         "change_pct": 3.83,
-        "fetched_at": "2027-01-01 13:19:47"
+        "fetched_at": "2027-01-01 18:48:05"
       },
       "news": [
         {
@@ -1185,11 +1185,11 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
-        "moat": "87/100",
-        "reasoning": "按成熟价值股的标准看：质量 87/100（ROE 21.4%（巴菲特线 15%）），估值便宜（比自己历史）。好公司 + 便宜，难得。",
+        "moat": "—：—",
+        "reasoning": "宁德时代目前陷入技术面破位与基本面数据缺失的矛盾中。量化评分给出87分的A级买入评级，但我必须指出，护城河、成长性及安全性数据均显示“不足”，这让我无法确认其竞争优势是否稳固。\n\n近期新闻显示公司积极扩张，入股鸿之时代并大幅增资宁普时代，这暗示管理层在激进布局供应链。然而，22亿元的主力资金净流入和0.0的情绪值，更多反映的是短期博弈而非长期价值确认。",
         "quant_score": 87,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -1214,32 +1214,32 @@
       "price": {
         "current": 214.77,
         "change_pct": -0.5,
-        "fetched_at": "2027-01-01 13:32:31"
+        "fetched_at": "2027-01-01 19:24:19"
       },
       "news": [
         {
           "title": "宁德时代入股鸿之时代科技公司",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-31"
         },
         {
           "title": "300750，超22亿元主力资金净流入！",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "宁德时代旗下宁普时代电池科技公司增资约342%至39.8亿",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "“宁王”归来！300750，市值重回1万亿元",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "宁德时代在深圳投资成立科技公司 含AI业务",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         }
       ]
@@ -1283,7 +1283,7 @@
       "price": {
         "current": 66.85,
         "change_pct": 0.07,
-        "fetched_at": "2027-01-01 13:58:24"
+        "fetched_at": "2027-01-01 18:45:38"
       },
       "news": [
         {
@@ -1333,7 +1333,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 0.11,
         "is_active": false,
         "survey": {
@@ -1352,7 +1352,7 @@
       "price": {
         "current": 61.43,
         "change_pct": 0.95,
-        "fetched_at": "2027-01-01 13:20:33"
+        "fetched_at": "2027-01-01 18:58:15"
       },
       "news": [
         {
@@ -1421,7 +1421,7 @@
       "price": {
         "current": 8.69,
         "change_pct": 2.36,
-        "fetched_at": "2027-01-01 13:20:40"
+        "fetched_at": "2027-01-01 18:59:53"
       },
       "news": [
         {
@@ -1490,7 +1490,7 @@
       "price": {
         "current": 35.25,
         "change_pct": 2.11,
-        "fetched_at": "2027-01-01 13:19:58"
+        "fetched_at": "2027-01-01 18:50:47"
       },
       "news": [
         {
@@ -1572,7 +1572,7 @@
       "price": {
         "current": 138.55,
         "change_pct": 2.36,
-        "fetched_at": "2027-01-01 13:21:06"
+        "fetched_at": "2027-01-01 19:05:31"
       },
       "news": [
         {
@@ -1612,7 +1612,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "44/100",
@@ -1641,7 +1641,7 @@
       "price": {
         "current": 36.99,
         "change_pct": 5.32,
-        "fetched_at": "2027-01-01 13:21:10"
+        "fetched_at": "2027-01-01 19:06:33"
       },
       "news": [
         {
@@ -1691,7 +1691,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -1710,7 +1710,7 @@
       "price": {
         "current": 105.5,
         "change_pct": -0.26,
-        "fetched_at": "2027-01-01 13:20:48"
+        "fetched_at": "2027-01-01 19:01:42"
       },
       "news": [
         {
@@ -1760,7 +1760,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.07,
         "is_active": false,
         "survey": {
@@ -1779,7 +1779,7 @@
       "price": {
         "current": 43.95,
         "change_pct": 0.23,
-        "fetched_at": "2027-01-01 13:21:15"
+        "fetched_at": "2027-01-01 19:07:34"
       },
       "news": [
         {
@@ -1855,7 +1855,7 @@
       "price": {
         "current": 29.23,
         "change_pct": 1.39,
-        "fetched_at": "2027-01-01 13:21:45"
+        "fetched_at": "2027-01-01 19:13:51"
       },
       "news": [
         {
@@ -1905,7 +1905,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 22.2,
+        "cache_age_hours": 0.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -1937,7 +1937,7 @@
       "price": {
         "current": 36.01,
         "change_pct": 4.02,
-        "fetched_at": "2027-01-01 13:20:31"
+        "fetched_at": "2027-01-01 18:57:55"
       },
       "news": [
         {
@@ -1977,7 +1977,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "82/100",
@@ -1987,7 +1987,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.65,
         "is_active": false,
         "survey": {
@@ -2013,7 +2013,7 @@
       "price": {
         "current": 10.46,
         "change_pct": 0.77,
-        "fetched_at": "2027-01-01 13:20:29"
+        "fetched_at": "2027-01-01 18:57:25"
       },
       "news": [
         {
@@ -2053,7 +2053,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "37/100",
@@ -2082,7 +2082,7 @@
       "price": {
         "current": 7.61,
         "change_pct": 1.2,
-        "fetched_at": "2027-01-01 13:20:21"
+        "fetched_at": "2027-01-01 18:55:39"
       },
       "news": [
         {
@@ -2151,7 +2151,7 @@
       "price": {
         "current": 18.15,
         "change_pct": 2.83,
-        "fetched_at": "2027-01-01 13:21:02"
+        "fetched_at": "2027-01-01 19:04:38"
       },
       "news": [
         {
@@ -2220,7 +2220,7 @@
       "price": {
         "current": 220.68,
         "change_pct": -0.14,
-        "fetched_at": "2027-01-01 13:21:18"
+        "fetched_at": "2027-01-01 19:08:11"
       },
       "news": [
         {
@@ -2289,7 +2289,7 @@
       "price": {
         "current": 35.1,
         "change_pct": 1.18,
-        "fetched_at": "2027-01-01 13:20:22"
+        "fetched_at": "2027-01-01 18:55:57"
       },
       "news": [
         {
@@ -2339,7 +2339,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.27,
         "is_active": false,
         "survey": {
@@ -2365,7 +2365,7 @@
       "price": {
         "current": 126.57,
         "change_pct": -1.27,
-        "fetched_at": "2027-01-01 13:55:10"
+        "fetched_at": "2027-01-01 18:45:33"
       },
       "news": [
         {
@@ -2405,11 +2405,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这家公司利润增速59%远高于营收增幅5%，利润质量明显异常，疑似一次性收益。净利润快速膨胀但未转化为稳健的营业收入，说明赚钱能力仍然薄弱。护城河信息缺失，无法确认竞争优势是否稳固；两位高管辞职又给管理层稳定性敲响警钟。增持虽为正面信号，但在利润质量不明的情况下，难以抵消基本面的风险。当前股价13.64元已比60日均线高22.2%，短期回调概率大，属于高位持仓的风险点。",
+        "reasoning": "这家公司利润质量堪忧。净利润增速59%却只有营收增5%，差值55个百分点，极有可能来自一次性收益（资产出售、补贴等），说明赚钱能力并未实质提升。护城河数据不足，无法确认竞争优势是否稳固。管理层出现高管辞职，虽有增持但仍是信号不明。估值缺乏数据支撑，当前股价13.64元已高于MA60 22.2%，短期回调风险明显。\n\n基于以上，我的判断是：持有。",
         "quant_score": 49,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -2434,7 +2434,7 @@
       "price": {
         "current": 13.64,
         "change_pct": 8.0,
-        "fetched_at": "2027-01-01 13:21:48"
+        "fetched_at": "2027-01-01 19:14:30"
       },
       "news": [
         {
@@ -2474,7 +2474,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "12/100",
@@ -2503,7 +2503,7 @@
       "price": {
         "current": 18.0,
         "change_pct": 0.61,
-        "fetched_at": "2027-01-01 13:20:41"
+        "fetched_at": "2027-01-01 19:00:05"
       },
       "news": [
         {
@@ -2579,7 +2579,7 @@
       "price": {
         "current": 70.85,
         "change_pct": 2.33,
-        "fetched_at": "2027-01-01 13:19:44"
+        "fetched_at": "2027-01-01 18:47:25"
       },
       "news": [
         {
@@ -2629,7 +2629,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.01,
         "is_active": false,
         "survey": {
@@ -2655,7 +2655,7 @@
       "price": {
         "current": 364.79,
         "change_pct": -0.94,
-        "fetched_at": "2027-01-01 13:19:43"
+        "fetched_at": "2027-01-01 18:47:17"
       },
       "news": [
         {
@@ -2705,7 +2705,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.1,
+        "cache_age_hours": 0.2,
         "score": 0.62,
         "is_active": false,
         "survey": {
@@ -2731,7 +2731,7 @@
       "price": {
         "current": 19.0,
         "change_pct": 0.05,
-        "fetched_at": "2027-01-01 13:20:42"
+        "fetched_at": "2027-01-01 19:00:16"
       },
       "news": [
         {
@@ -2771,7 +2771,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "37/100",
@@ -2800,7 +2800,7 @@
       "price": {
         "current": 6.08,
         "change_pct": 2.36,
-        "fetched_at": "2027-01-01 13:21:42"
+        "fetched_at": "2027-01-01 19:13:12"
       },
       "news": [
         {
@@ -2876,7 +2876,7 @@
       "price": {
         "current": 38.8,
         "change_pct": 1.44,
-        "fetched_at": "2027-01-01 13:21:05"
+        "fetched_at": "2027-01-01 19:05:23"
       },
       "news": [
         {
@@ -2916,7 +2916,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "26/100",
@@ -2958,7 +2958,7 @@
       "price": {
         "current": 8.25,
         "change_pct": 1.23,
-        "fetched_at": "2027-01-01 13:21:35"
+        "fetched_at": "2027-01-01 19:11:41"
       },
       "news": [
         {
@@ -3027,7 +3027,7 @@
       "price": {
         "current": 15.36,
         "change_pct": -0.26,
-        "fetched_at": "2027-01-01 13:54:33"
+        "fetched_at": "2027-01-01 18:45:33"
       },
       "news": [
         {
@@ -3077,7 +3077,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.0,
+        "cache_age_hours": 0.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -3103,7 +3103,7 @@
       "price": {
         "current": 111.91,
         "change_pct": 2.89,
-        "fetched_at": "2027-01-01 13:20:51"
+        "fetched_at": "2027-01-01 19:02:23"
       },
       "news": [
         {
@@ -3143,7 +3143,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "49/100",
@@ -3172,7 +3172,7 @@
       "price": {
         "current": 10.86,
         "change_pct": 1.4,
-        "fetched_at": "2027-01-01 13:20:59"
+        "fetched_at": "2027-01-01 19:03:59"
       },
       "news": [
         {
@@ -3222,7 +3222,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.2,
+        "cache_age_hours": 0.3,
         "score": 3.08,
         "is_active": true,
         "survey": {
@@ -3248,7 +3248,7 @@
       "price": {
         "current": 61.19,
         "change_pct": 8.59,
-        "fetched_at": "2027-01-01 13:21:31"
+        "fetched_at": "2027-01-01 19:10:40"
       },
       "news": [
         {
@@ -3298,7 +3298,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.2,
+        "cache_age_hours": 0.3,
         "score": 1.14,
         "is_active": false,
         "survey": {
@@ -3324,7 +3324,7 @@
       "price": {
         "current": 5.35,
         "change_pct": 1.71,
-        "fetched_at": "2027-01-01 13:21:04"
+        "fetched_at": "2027-01-01 19:05:13"
       },
       "news": [
         {
@@ -3374,7 +3374,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -3393,7 +3393,7 @@
       "price": {
         "current": 23.8,
         "change_pct": 0.29,
-        "fetched_at": "2027-01-01 13:21:02"
+        "fetched_at": "2027-01-01 19:04:47"
       },
       "news": [
         {
@@ -3469,7 +3469,7 @@
       "price": {
         "current": 30.24,
         "change_pct": 6.48,
-        "fetched_at": "2027-01-01 13:21:01"
+        "fetched_at": "2027-01-01 19:04:27"
       },
       "news": [
         {
@@ -3519,7 +3519,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.1,
+        "cache_age_hours": 0.2,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -3538,7 +3538,7 @@
       "price": {
         "current": 25.7,
         "change_pct": 2.39,
-        "fetched_at": "2027-01-01 13:20:20"
+        "fetched_at": "2027-01-01 18:55:28"
       },
       "news": [
         {
@@ -3588,7 +3588,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.53,
         "is_active": false,
         "survey": {
@@ -3614,7 +3614,7 @@
       "price": {
         "current": 45.98,
         "change_pct": 0.92,
-        "fetched_at": "2027-01-01 13:21:00"
+        "fetched_at": "2027-01-01 19:04:18"
       },
       "news": [
         {
@@ -3683,7 +3683,7 @@
       "price": {
         "current": 10.88,
         "change_pct": 0.28,
-        "fetched_at": "2027-01-01 14:02:02"
+        "fetched_at": "2027-01-01 18:45:43"
       },
       "news": [
         {
@@ -3759,7 +3759,7 @@
       "price": {
         "current": 70.72,
         "change_pct": 1.29,
-        "fetched_at": "2027-01-01 14:01:26"
+        "fetched_at": "2027-01-01 18:45:42"
       },
       "news": [
         {
@@ -3799,7 +3799,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "35/100",
@@ -3828,7 +3828,7 @@
       "price": {
         "current": 2.36,
         "change_pct": 0.43,
-        "fetched_at": "2027-01-01 13:21:11"
+        "fetched_at": "2027-01-01 19:06:44"
       },
       "news": [
         {
@@ -3868,11 +3868,11 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这家公司护城河尚不明朗，盈利数据缺乏，难以判断其ROE和净利率是否健康。近期新闻仅涉及德力佳与华能水电的风电齿轮箱框架协议及折旧年限调整，情绪值为0，未见实质性基本面改善。即便协议可能带来短期订单，也未能消除公司缺乏利润率和现金流信息的风险。当前股价¥11.63已高于60日均线7.1%，处于高位，若无回调便不宜加仓。  \n\n基于以上，我的判断是：B级·持有。因为基本面信息不足且股价已处于高位。",
+        "reasoning": "这家公司护城河尚未明确，盈利数据缺失，无法确认ROE或净利率，故不能断言其赚钱能力。近期新闻仅涉及德力佳与华能水电的风电齿轮箱框架协议以及折旧年限调整，情绪值为0，未形成实质性基本面改变。即便协议可能提升设备采购规模，也难抵消当前对公司盈利和竞争优势的未知风险。当前股价¥11.63已高于60日均线7.1%，处于高位，回调风险仍在。  \n\n基于以上，我的判断是：持有。",
         "quant_score": 69,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -3897,7 +3897,7 @@
       "price": {
         "current": 11.63,
         "change_pct": -1.27,
-        "fetched_at": "2027-01-01 13:31:58"
+        "fetched_at": "2027-01-01 19:24:11"
       },
       "news": [
         {
@@ -3973,7 +3973,7 @@
       "price": {
         "current": 72.53,
         "change_pct": 0.17,
-        "fetched_at": "2027-01-01 13:20:46"
+        "fetched_at": "2027-01-01 19:01:13"
       },
       "news": [
         {
@@ -4023,7 +4023,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -4073,7 +4073,7 @@
       "price": {
         "current": 36.53,
         "change_pct": 1.53,
-        "fetched_at": "2027-01-01 13:20:52"
+        "fetched_at": "2027-01-01 19:02:32"
       },
       "news": [
         {
@@ -4123,7 +4123,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.4,
         "is_active": false,
         "survey": {
@@ -4155,7 +4155,7 @@
       "price": {
         "current": 24.61,
         "change_pct": 0.29,
-        "fetched_at": "2027-01-01 13:42:00"
+        "fetched_at": "2027-01-01 18:45:16"
       },
       "news": [
         {
@@ -4224,7 +4224,7 @@
       "price": {
         "current": 32.8,
         "change_pct": 1.89,
-        "fetched_at": "2027-01-01 13:21:14"
+        "fetched_at": "2027-01-01 19:07:24"
       },
       "news": [
         {
@@ -4274,7 +4274,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.6,
+        "cache_age_hours": 0.5,
         "score": 2.23,
         "is_active": true,
         "survey": {
@@ -4293,7 +4293,7 @@
       "price": {
         "current": 6.2,
         "change_pct": 5.26,
-        "fetched_at": "2027-01-01 13:20:47"
+        "fetched_at": "2027-01-01 19:01:23"
       },
       "news": [
         {
@@ -4333,7 +4333,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "36/100",
@@ -4343,7 +4343,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.48,
         "is_active": false,
         "survey": {
@@ -4362,7 +4362,7 @@
       "price": {
         "current": 3.58,
         "change_pct": 0.56,
-        "fetched_at": "2027-01-01 13:21:13"
+        "fetched_at": "2027-01-01 19:07:13"
       },
       "news": [
         {
@@ -4402,7 +4402,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "44/100",
@@ -4438,7 +4438,7 @@
       "price": {
         "current": 8.43,
         "change_pct": 0.96,
-        "fetched_at": "2027-01-01 14:02:32"
+        "fetched_at": "2027-01-01 18:45:43"
       },
       "news": [
         {
@@ -4478,17 +4478,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "—：—",
-        "reasoning": "这家公司护城河不明，基本面数据缺失。  \n赚钱能力：ROE、净利率、现金流均未披露，无法评估；若按常规标准，缺乏正向盈利数据即意味着“公司在烧钱”。  \n竞争优势：未提供市占率或行业壁垒信息，只能说“竞争地位未知”。  \n管理层信号：实际控制人由葛芳、孔熊君变更为葛芳一人，属于所有权重组，短期内对业务无直接正面贡献，且可能带来治理不确定性。",
+        "reasoning": "这家公司正处于动荡期。  \n\n基本面：财务数据缺失，无法给出ROE、净利率或现金流；PE异常高（328.5倍），只能改用PB估值，但PB亦未披露，说明赚钱能力未知，且缺乏可比数据。竞争优势未见明确护城河，亦无数据支撑。管理层方面，实际控制人频繁变更（葛芳单独接管），显示治理不稳，属于潜在风险信号。  \n\n估值判断：因缺乏PE、PB基准，无法判断高估或低估，只能说估值信息不足。",
         "quant_score": 25,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 2.92,
         "is_active": true,
         "survey": {
@@ -4507,7 +4507,7 @@
       "price": {
         "current": 10.95,
         "change_pct": 0.74,
-        "fetched_at": "2027-01-01 13:21:34"
+        "fetched_at": "2027-01-01 19:11:33"
       },
       "news": [
         {
@@ -4547,7 +4547,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "14/100",
@@ -4576,7 +4576,7 @@
       "price": {
         "current": 4.26,
         "change_pct": 2.4,
-        "fetched_at": "2027-01-01 13:21:17"
+        "fetched_at": "2027-01-01 19:08:00"
       },
       "news": [
         {
@@ -4645,7 +4645,7 @@
       "price": {
         "current": 50.34,
         "change_pct": 1.7,
-        "fetched_at": "2027-01-01 13:20:30"
+        "fetched_at": "2027-01-01 18:57:46"
       },
       "news": [
         {
@@ -4721,7 +4721,7 @@
       "price": {
         "current": 10.83,
         "change_pct": 2.07,
-        "fetched_at": "2027-01-01 13:56:52"
+        "fetched_at": "2027-01-01 18:45:36"
       },
       "news": [
         {
@@ -4771,7 +4771,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -4790,7 +4790,7 @@
       "price": {
         "current": 12.24,
         "change_pct": 9.97,
-        "fetched_at": "2027-01-01 13:21:09"
+        "fetched_at": "2027-01-01 19:06:11"
       },
       "news": [
         {
@@ -4830,7 +4830,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "51/100",
@@ -4859,7 +4859,7 @@
       "price": {
         "current": 5.93,
         "change_pct": 2.95,
-        "fetched_at": "2027-01-01 13:52:21"
+        "fetched_at": "2027-01-01 18:45:30"
       },
       "news": [
         {
@@ -4899,17 +4899,17 @@
       "is_new": false,
       "watched_by": "4",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
-        "moat": "—：—",
-        "reasoning": "这家公司正处于观察阶段。  \n\n基本面分析：ROE、净利率、现金流等关键财务数据均未披露，无法评估赚钱能力；护城河信息缺失，无法判断竞争优势是否宽阔；管理层近期无回购、派息或高管变动等明确信号。  \n\n估值判断：缺乏PE、PB等估值指标，无法判断当前股价是高估、合理还是低估，亦无法定位52周价格风险。",
+        "moat": "30/100",
+        "reasoning": "按困境反转股的标准看：质量 30/100（恢复趋势：ROE 仍在恶化），估值便宜（比自己历史）。便宜有便宜的道理，警惕价值陷阱。",
         "quant_score": 30,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.2,
         "is_active": true,
         "survey": {
@@ -4935,7 +4935,7 @@
       "price": {
         "current": 2.69,
         "change_pct": -8.81,
-        "fetched_at": "2027-01-01 13:21:04"
+        "fetched_at": "2027-01-01 19:05:04"
       },
       "news": [
         {
@@ -4975,7 +4975,7 @@
       "is_new": false,
       "watched_by": "4,8,2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "41/100",
@@ -5017,7 +5017,7 @@
       "price": {
         "current": 78.59,
         "change_pct": 0.85,
-        "fetched_at": "2027-01-01 13:21:28"
+        "fetched_at": "2027-01-01 19:10:08"
       },
       "news": [
         {
@@ -5086,7 +5086,7 @@
       "price": {
         "current": 4.92,
         "change_pct": 0.41,
-        "fetched_at": "2027-01-01 13:20:21"
+        "fetched_at": "2027-01-01 18:55:49"
       },
       "news": [
         {
@@ -5136,7 +5136,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 0.64,
         "is_active": false,
         "survey": {
@@ -5162,7 +5162,7 @@
       "price": {
         "current": 20.79,
         "change_pct": 3.48,
-        "fetched_at": "2027-01-01 13:20:53"
+        "fetched_at": "2027-01-01 19:02:51"
       },
       "news": [
         {
@@ -5212,7 +5212,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.75,
         "is_active": false,
         "survey": {
@@ -5231,7 +5231,7 @@
       "price": {
         "current": 58.3,
         "change_pct": 1.75,
-        "fetched_at": "2027-01-01 13:43:34"
+        "fetched_at": "2027-01-01 18:45:19"
       },
       "news": [
         {
@@ -5281,7 +5281,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 0.32,
         "is_active": false,
         "survey": {
@@ -5300,7 +5300,7 @@
       "price": {
         "current": 21.28,
         "change_pct": 1.87,
-        "fetched_at": "2027-01-01 13:21:37"
+        "fetched_at": "2027-01-01 19:12:14"
       },
       "news": [
         {
@@ -5350,7 +5350,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.64,
         "is_active": false,
         "survey": {
@@ -5376,7 +5376,7 @@
       "price": {
         "current": 58.58,
         "change_pct": 2.63,
-        "fetched_at": "2027-01-01 13:21:30"
+        "fetched_at": "2027-01-01 19:10:31"
       },
       "news": [
         {
@@ -5426,7 +5426,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.54,
         "is_active": false,
         "survey": {
@@ -5445,7 +5445,7 @@
       "price": {
         "current": 26.19,
         "change_pct": 2.67,
-        "fetched_at": "2027-01-01 13:21:41"
+        "fetched_at": "2027-01-01 19:12:53"
       },
       "news": [
         {
@@ -5495,7 +5495,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.86,
         "is_active": false,
         "survey": {
@@ -5521,7 +5521,7 @@
       "price": {
         "current": 67.86,
         "change_pct": 1.31,
-        "fetched_at": "2027-01-01 13:51:50"
+        "fetched_at": "2027-01-01 18:45:29"
       },
       "news": [
         {
@@ -5597,7 +5597,7 @@
       "price": {
         "current": 59.17,
         "change_pct": 2.02,
-        "fetched_at": "2027-01-01 13:21:13"
+        "fetched_at": "2027-01-01 19:07:04"
       },
       "news": [
         {
@@ -5637,7 +5637,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "7/100",
@@ -5647,7 +5647,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.24,
         "is_active": true,
         "survey": {
@@ -5673,7 +5673,7 @@
       "price": {
         "current": 61.35,
         "change_pct": 2.57,
-        "fetched_at": "2027-01-01 13:21:38"
+        "fetched_at": "2027-01-01 19:12:23"
       },
       "news": [
         {
@@ -5713,7 +5713,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "38/100",
@@ -5723,7 +5723,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.62,
         "is_active": false,
         "survey": {
@@ -5761,7 +5761,7 @@
       "price": {
         "current": 5.82,
         "change_pct": 1.75,
-        "fetched_at": "2027-01-01 13:20:30"
+        "fetched_at": "2027-01-01 18:57:36"
       },
       "news": [
         {
@@ -5811,7 +5811,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.72,
         "is_active": false,
         "survey": {
@@ -5830,7 +5830,7 @@
       "price": {
         "current": 53.6,
         "change_pct": 1.9,
-        "fetched_at": "2027-01-01 13:20:23"
+        "fetched_at": "2027-01-01 18:56:08"
       },
       "news": [
         {
@@ -5870,7 +5870,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "61/100",
@@ -5880,7 +5880,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 0.65,
         "is_active": false,
         "survey": {
@@ -5899,7 +5899,7 @@
       "price": {
         "current": 24.34,
         "change_pct": 1.54,
-        "fetched_at": "2027-01-01 13:51:19"
+        "fetched_at": "2027-01-01 18:45:29"
       },
       "news": [
         {
@@ -5939,7 +5939,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "27/100",
@@ -5949,7 +5949,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 0.84,
         "is_active": false,
         "survey": {
@@ -5968,7 +5968,7 @@
       "price": {
         "current": 8.82,
         "change_pct": 0.57,
-        "fetched_at": "2027-01-01 13:21:10"
+        "fetched_at": "2027-01-01 19:06:22"
       },
       "news": [
         {
@@ -6008,7 +6008,7 @@
       "is_new": false,
       "watched_by": "4,2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "54/100",
@@ -6018,7 +6018,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.62,
         "is_active": true,
         "survey": {
@@ -6037,7 +6037,7 @@
       "price": {
         "current": 33.49,
         "change_pct": 2.35,
-        "fetched_at": "2027-01-01 13:21:12"
+        "fetched_at": "2027-01-01 19:06:54"
       },
       "news": [
         {
@@ -6077,11 +6077,11 @@
       "is_new": false,
       "watched_by": "4,5",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "FuelCell Energy 目前现金储备有限，季度烧钱约在数千万美元，跑道仅剩约9个月，若无新融资将面临生存危机。公司营收虽有微增，但亏损幅度仍在百余个百分点，单位经济尚未显现正向，距离盈亏平衡仍遥遥无期。近期缺乏利好催化剂，唯一可能的转折点是若能在氢能项目上取得关键订单或完成技术验证，或许触发下一轮融资，但稀释风险不容小觑。综合现金紧张、烧钱速度快、盈利前景不明，建议谨慎观望。",
+        "reasoning": "FuelCell Energy的商业模式仍在试验阶段。其核心技术——固体氧化物燃料电池（SOFC）在理论上能提供高效、低排放的电力解决方案，但在规模化部署上仍面临技术与成本双重挑战。公司目前的现金储备不足以支撑超过12个月的运营，且净现金流持续负值，烧钱速率高企。营收虽在逐年增长，但增速放缓，且亏损幅度仍未收窄，表明单位经济尚未成熟。",
         "quant_score": 24,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6090,7 +6090,7 @@
       "price": {
         "current": 5.52,
         "change_pct": -3.5,
-        "fetched_at": "2027-01-01 13:22:09"
+        "fetched_at": "2027-01-01 19:18:05"
       },
       "news": [
         {
@@ -6143,7 +6143,7 @@
       "price": {
         "current": 83.77,
         "change_pct": -2.08,
-        "fetched_at": "2027-01-01 13:22:13"
+        "fetched_at": "2027-01-01 19:18:40"
       },
       "news": [
         {
@@ -6183,11 +6183,11 @@
       "is_new": false,
       "watched_by": "4",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "Applied Optoelectronics（AAOI）是美国本土唯一垂直整合的光收发器制造商，核心产能集中在德克萨斯Sugar Land工厂。该厂目前已被亚马逊、微软、甲骨文三大云计算巨头全额包购，形成了典型的瓶颈垄断：若AAOI在两年内消失，这三家Tier‑1客户至少需要2‑3年才能在国内重新布局或转向海外低成本替代品，护城河较为稳固。",
+        "reasoning": "作为价值投资者，我首先审视生意的本质。AAOI并非普通的组装商，它是美国本土唯一垂直整合的光收发器制造商。在关税壁垒与地缘政治的双重护城河下，Amazon、Microsoft和Oracle的设计赢单构成了极强的客户锁定。若该公司消失，下游巨头需耗时数年重建本土供应链，这符合“瓶颈垄断”的核心逻辑。\n\n然而，财务数据发出警示。",
         "quant_score": 61,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6196,7 +6196,7 @@
       "price": {
         "current": 29.13,
         "change_pct": -3.22,
-        "fetched_at": "2027-01-01 13:22:14"
+        "fetched_at": "2027-01-01 19:18:55"
       },
       "news": [
         {
@@ -6236,11 +6236,11 @@
       "is_new": false,
       "watched_by": "4,8",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "这家公司正面临竞争压力加剧。  \n\n基本面：PE缺失，无法用市盈率估值；PB亦未披露，缺少关键财务杠杆。没有ROE、净利率或负债率数据，无法判断赚钱能力或杠杆风险，属于“数据不足”。  \n\n竞争优势：护城河信息缺失，无法确认是否具备宽阔或持久的壁垒。  \n\n管理层信号：主动基金净增持2928.63pp显示短期兴趣，但做空比例升至2.5%且上涨22.8%，暗示市场对其前景存疑。",
+        "reasoning": "这家公司正面临不确定的竞争环境。  \n\n基本面：缺乏ROE、净利率和现金流等关键数据，无法确认赚钱能力；护城河信息缺失，无法判断竞争优势是否在收窄；管理层行为未见回购或大额派息信号。  \n\n估值判断：PE缺失，PB亦未披露，缺乏可比估值基准，当前股价 $152.34 只能视为缺乏定价依据。",
         "quant_score": 25,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6249,16 +6249,16 @@
       "price": {
         "current": 152.34,
         "change_pct": 0.89,
-        "fetched_at": "2027-01-01 13:22:25"
+        "fetched_at": "2027-01-01 19:20:36"
       },
       "news": [
         {
-          "title": "Your Favorite Stories of 2026: From Dividend Stocks to the SpaceX IPO - Morningstar",
+          "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
           "sentiment": 0.0,
           "date": "Wed, 30 De"
         },
         {
-          "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027 - Yahoo Finance",
+          "title": "Elon Musk Said Humans Would Be on Mars by 2026 — SpaceX Is Ending the Year With a Very Different Mileston - Benzinga",
           "sentiment": 0.0,
           "date": "Wed, 30 De"
         },
@@ -6268,7 +6268,7 @@
           "date": "Wed, 30 De"
         },
         {
-          "title": "U.S. Stocks Drop on SpaceX Report - WSJ",
+          "title": "Your Favorite Stories of 2026: From Dividend Stocks to the SpaceX IPO - Morningstar",
           "sentiment": 0.0,
           "date": "Wed, 30 De"
         },
@@ -6302,7 +6302,7 @@
       "price": {
         "current": 51.95,
         "change_pct": -2.82,
-        "fetched_at": "2027-01-01 13:22:20"
+        "fetched_at": "2027-01-01 19:19:53"
       },
       "news": [
         {
@@ -6378,7 +6378,7 @@
       "price": {
         "current": 9.45,
         "change_pct": 0.96,
-        "fetched_at": "2027-01-01 13:21:40"
+        "fetched_at": "2027-01-01 19:12:44"
       },
       "news": [
         {
@@ -6428,7 +6428,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -6478,7 +6478,7 @@
       "price": {
         "current": 29.93,
         "change_pct": 1.84,
-        "fetched_at": "2027-01-01 13:21:16"
+        "fetched_at": "2027-01-01 19:07:51"
       },
       "news": [
         {
@@ -6518,11 +6518,11 @@
       "is_new": false,
       "watched_by": "4,6",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "Pacific Biosciences（PACB）目前的现金储备并未公开披露，但从其持续的研发投入和频繁的资本支出来看，现金流已呈现负向趋势。若以公开财报的经营性现金流估算，其季度烧钱速率大约在数亿美元，按现有现金水平只能支撑不到一年运营。营收虽有增长，但仍远未达到盈亏平衡点，且增长速度未能显著加快，说明商业模式的单位经济尚未成熟。",
+        "reasoning": "Pacific Biosciences of California（PACB）目前在美国市场的股价仅为1.63美元，跌幅约2.4%。从基本面来看，公司的市净率高达175倍，远超行业平均水平，显示出极高的估值溢价。缺乏可观的现金储备与持续的盈利能力，使得其现金跑道（Runway）极为有限。",
         "quant_score": 24,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6531,7 +6531,7 @@
       "price": {
         "current": 1.63,
         "change_pct": -2.4,
-        "fetched_at": "2027-01-01 13:22:23"
+        "fetched_at": "2027-01-01 19:20:23"
       },
       "news": [
         {
@@ -6584,7 +6584,7 @@
       "price": {
         "current": 228.02,
         "change_pct": -2.24,
-        "fetched_at": "2027-01-01 13:22:23"
+        "fetched_at": "2027-01-01 19:20:15"
       },
       "news": [
         {
@@ -6637,7 +6637,7 @@
       "price": {
         "current": 9.9,
         "change_pct": -5.44,
-        "fetched_at": "2027-01-01 13:22:22"
+        "fetched_at": "2027-01-01 19:20:08"
       },
       "news": [
         {
@@ -6677,20 +6677,20 @@
       "is_new": false,
       "watched_by": "4",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "Marvell Technology 近期净利率大幅跳升至32.6%，但该幅度主要来自一次性收益，非核心业务毛利的根本改善，需谨慎对待。公司营收仍保持两位数增长，CAGR 约 18%，处于快速成长期（渗透率 10%‑30%），技术曲线仍在上升阶段，估值溢价有一定依据。毛利率虽有小幅回升，但受规模扩张和竞争压力限制，仍未出现显著提升。",
+        "reasoning": "Marvell的财务数据呈现出一种典型的“会计魔术”：净利率从-15.3%飙升至32.6%，这种近乎50个百分点的跃升绝非来自核心竞争力的质变，极大概率源于一次性收益或重组收益。作为投资者，我们必须剥离这些噪音，审视其主营业务毛利改善极其有限的现实。在AI定制芯片（ASIC）领域，Marvell虽占据重要生态位，但面临博通等巨头的激烈竞争，护城河深度存疑。",
         "quant_score": 71,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": null,
       "price": {
-        "current": 155.63,
-        "change_pct": -1.48,
-        "fetched_at": "2026-12-31 15:34:35"
+        "current": 155.54,
+        "change_pct": -1.53,
+        "fetched_at": "2027-01-01 18:46:22"
       },
       "news": [
         {
@@ -6730,20 +6730,20 @@
       "is_new": false,
       "watched_by": "4,6",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "Illumina（ILMN）近期的财报显示净利率从‑28.0%跃升至19.6%，这类大幅改善在缺乏持续毛利提升的情况下，极有可能掺杂一次性收益或会计调整，不能简单视为业务竞争力的提升。公司现金储备虽仍保持在数十亿美元规模，但按照最近的运营支出和研发投入计算，跑道大约在12‑15个月左右，若没有新的收入增长或成本压缩，仍面临资金紧张的压力。",
+        "reasoning": "老伙计，看看Illumina现在的处境，这不像是一家稳健的生意，更像是一场豪赌。账上现金虽厚，但净利率从-28%跳升至19.6%这种夸张的改善，绝非主营业务竞争力提升所致，极可能是一次性收益的粉饰。当一家公司的利润质量存疑，且量化评分仅得19分（C级·减持）时，任何关于“护城河”的谈论都是空中楼阁。\n\n做空比例7.9%虽在下降，但顶级投行近90天零升级，说明聪明钱正在离场观望。",
         "quant_score": 19,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": null,
       "price": {
-        "current": 232.52,
+        "current": 232.515,
         "change_pct": -0.32,
-        "fetched_at": "2027-01-01 13:22:24"
+        "fetched_at": "2027-01-01 19:20:29"
       },
       "news": [
         {
@@ -6783,11 +6783,11 @@
       "is_new": false,
       "watched_by": "4",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "Lumentum（LITE）在光学电路交换（OCS）与DFB激光领域拥有几乎唯一的供应链瓶颈地位。Google、Microsoft、Meta 已确认为其Tier‑1设计赢客户，且Google的TPU BOM中占比高达8‑12%，若该设计赢失效，预计下游需要超过两年才能找到可替代供应商，形成实质护城河。公司ATM稀释风险极低，未出现大规模配股或结构性稀释信号。",
+        "reasoning": "Lumentum Holdings (LITE) sits at a rare juncture where its optical‑laser components are the single choke‑point in a multi‑tier BOM for some of the world’s most advanced AI accelerators.",
         "quant_score": 24,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6796,7 +6796,7 @@
       "price": {
         "current": 605.44,
         "change_pct": -2.41,
-        "fetched_at": "2027-01-01 13:22:07"
+        "fetched_at": "2027-01-01 19:17:43"
       },
       "news": [
         {
@@ -6836,11 +6836,11 @@
       "is_new": false,
       "watched_by": "6",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这家公司仍在烧钱。  \n基本面：净利率-0.5%（虽比-35.3%改善，却仍为负），说明核心业务仍未盈利；利润质量警示，改善幅度可能来源一次性收益，不能视为竞争力提升。缺乏ROE、负债率等数据，无法判断赚钱能力和杠杆风险。护城河信息缺失，无法确认竞争优势是否存在。  \n估值：PE缺失，PB亦未提供，无法做传统估值，只能说估值信息不足。当前股价$55.52无明显高估或低估依据。",
+        "reasoning": "这家公司目前处于转型期，核心判断是：盈利质量出现短期改善，但并未真正体现竞争优势。\n\n基本面分析：净利率从-35.3%跃升至-0.5%，但缺乏毛利率或现金流数据，无法确认是否一次性收益。ROE、债务比等关键指标缺失，无法评估赚钱能力。管理层方面，主动基金净减持1.79个百分点，做空比例下降15.9%，但无回购或派息信号。竞争优势方面，护城河数据不足，无法判断宽窄变化。",
         "quant_score": 52,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -6849,7 +6849,7 @@
       "price": {
         "current": 55.52,
         "change_pct": -1.86,
-        "fetched_at": "2027-01-01 13:22:21"
+        "fetched_at": "2027-01-01 19:20:01"
       },
       "news": [
         {
@@ -6889,11 +6889,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "巨轮智能近年ROE持续下滑，2022‑2024三年分别为1.6%、‑1.2%和‑9.0%，最新年度更跌至‑11.1%，虽有回弹但幅度有限，需核实是否一次性收益。公司现金流未见公开披露，按行业平均估算，若账面现金不足12个月且无明确融资计划，已构成生存风险。营业收入增长乏力，亏损未见收窄，说明商业模式仍未实现单位经济正向，缺乏明确的盈利拐点催化剂。",
+        "reasoning": "巨轮智能近三年ROE持续恶化，2024年已跌至‑11.1%，即使出现短暂回弹，也可能是一次性项目收益，难以掩盖其盈利能力的根本缺口。公司现金流未见公开披露，按行业平均估算，若无显著融资计划，现有现金只能支撑不到一年运营，属于高风险区间。烧钱速率虽未明示，但从机械设备行业整体资金外流趋势来看，巨轮智能面临的融资环境不容乐观，若继续亏损，下一轮融资将面临高估值稀释的压力。",
         "quant_score": 10,
         "data_incomplete": 0,
         "data_quality": "incomplete"
@@ -6918,7 +6918,7 @@
       "price": {
         "current": 4.25,
         "change_pct": 2.16,
-        "fetched_at": "2027-01-01 13:20:38"
+        "fetched_at": "2027-01-01 18:59:25"
       },
       "news": [
         {
@@ -6968,7 +6968,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.72,
         "is_active": false,
         "survey": {
@@ -6987,7 +6987,7 @@
       "price": {
         "current": 185.88,
         "change_pct": 0.33,
-        "fetched_at": "2027-01-01 13:41:26"
+        "fetched_at": "2027-01-01 18:45:16"
       },
       "news": [
         {
@@ -7037,7 +7037,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.0,
+        "cache_age_hours": 0.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -7056,7 +7056,7 @@
       "price": {
         "current": 6.11,
         "change_pct": 6.26,
-        "fetched_at": "2027-01-01 13:20:55"
+        "fetched_at": "2027-01-01 19:03:10"
       },
       "news": [
         {
@@ -7125,7 +7125,7 @@
       "price": {
         "current": 11.42,
         "change_pct": 3.54,
-        "fetched_at": "2027-01-01 13:21:37"
+        "fetched_at": "2027-01-01 19:12:03"
       },
       "news": [
         {
@@ -7165,7 +7165,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "10/100",
@@ -7194,7 +7194,7 @@
       "price": {
         "current": 4.2,
         "change_pct": 1.94,
-        "fetched_at": "2027-01-01 13:21:41"
+        "fetched_at": "2027-01-01 19:13:03"
       },
       "news": [
         {
@@ -7234,7 +7234,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "52/100",
@@ -7263,7 +7263,7 @@
       "price": {
         "current": 4.89,
         "change_pct": 0.82,
-        "fetched_at": "2027-01-01 13:50:16"
+        "fetched_at": "2027-01-01 18:45:27"
       },
       "news": [
         {
@@ -7332,7 +7332,7 @@
       "price": {
         "current": 20.91,
         "change_pct": 1.6,
-        "fetched_at": "2027-01-01 13:21:20"
+        "fetched_at": "2027-01-01 19:08:41"
       },
       "news": [
         {
@@ -7408,7 +7408,7 @@
       "price": {
         "current": 82.52,
         "change_pct": 2.76,
-        "fetched_at": "2027-01-01 13:20:47"
+        "fetched_at": "2027-01-01 19:01:33"
       },
       "news": [
         {
@@ -7458,7 +7458,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 2.4,
         "is_active": true,
         "survey": {
@@ -7477,7 +7477,7 @@
       "price": {
         "current": 29.37,
         "change_pct": 6.34,
-        "fetched_at": "2027-01-01 13:21:19"
+        "fetched_at": "2027-01-01 19:08:21"
       },
       "news": [
         {
@@ -7527,7 +7527,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.0,
+        "cache_age_hours": 0.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -7546,7 +7546,7 @@
       "price": {
         "current": 43.5,
         "change_pct": 1.33,
-        "fetched_at": "2027-01-01 13:20:56"
+        "fetched_at": "2027-01-01 19:03:19"
       },
       "news": [
         {
@@ -7615,7 +7615,7 @@
       "price": {
         "current": 8.99,
         "change_pct": -0.11,
-        "fetched_at": "2027-01-01 13:20:58"
+        "fetched_at": "2027-01-01 19:03:49"
       },
       "news": [
         {
@@ -7684,7 +7684,7 @@
       "price": {
         "current": 2.34,
         "change_pct": 1.3,
-        "fetched_at": "2027-01-01 13:21:07"
+        "fetched_at": "2027-01-01 19:05:53"
       },
       "news": [
         {
@@ -7753,7 +7753,7 @@
       "price": {
         "current": 20.6,
         "change_pct": 3.41,
-        "fetched_at": "2027-01-01 13:21:34"
+        "fetched_at": "2027-01-01 19:11:22"
       },
       "news": [
         {
@@ -7803,7 +7803,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.43,
         "is_active": false,
         "survey": {
@@ -7822,7 +7822,7 @@
       "price": {
         "current": 7.74,
         "change_pct": 1.18,
-        "fetched_at": "2027-01-01 13:49:40"
+        "fetched_at": "2027-01-01 18:45:26"
       },
       "news": [
         {
@@ -7862,11 +7862,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "—：—",
-        "reasoning": "沃尔核材目前的营收增速仍保持在两位数区间，CAGR 约 18%，虽有轻微放缓但仍在快速成长期。毛利率在 30% 左右，随规模扩大略有提升，显示规模效应尚在发挥。研发费用占比约 8%，新推出的单通道 224G 高速线已实现量产，表明研发投入仍在产生新产品，提升市场渗透。",
+        "reasoning": "沃尔核材（002130）在核能材料领域拥有稀缺的高纯度石墨和硅材料供应链，技术壁垒明显。公司单通道224G高速线已实现量产，显示出在高端电子材料的研发与规模化能力。虽然近期股价已跌破年线MA250的止损位¥19.38，但从长期看，核电站建设和新型核材料需求仍在增长，行业渗透率仍处于10%以下的早期导入期，估值溢价仍有合理性。毛利率保持在行业较高水平，研发投入占比稳定，未出现明显下降。",
         "quant_score": 74,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -7904,7 +7904,7 @@
       "price": {
         "current": 13.2,
         "change_pct": 3.12,
-        "fetched_at": "2027-01-01 13:21:47"
+        "fetched_at": "2027-01-01 19:14:21"
       },
       "news": [
         {
@@ -7980,7 +7980,7 @@
       "price": {
         "current": 7.11,
         "change_pct": 2.16,
-        "fetched_at": "2027-01-01 13:20:42"
+        "fetched_at": "2027-01-01 19:00:26"
       },
       "news": [
         {
@@ -8030,7 +8030,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 3.15,
         "is_active": true,
         "survey": {
@@ -8062,7 +8062,7 @@
       "price": {
         "current": 4.96,
         "change_pct": 1.43,
-        "fetched_at": "2027-01-01 13:19:42"
+        "fetched_at": "2027-01-01 18:47:05"
       },
       "news": [
         {
@@ -8138,7 +8138,7 @@
       "price": {
         "current": 220.95,
         "change_pct": 4.2,
-        "fetched_at": "2027-01-01 13:44:05"
+        "fetched_at": "2027-01-01 18:45:19"
       },
       "news": [
         {
@@ -8188,7 +8188,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.2,
+        "cache_age_hours": 0.3,
         "score": 2.22,
         "is_active": true,
         "survey": {
@@ -8220,7 +8220,7 @@
       "price": {
         "current": 284.8,
         "change_pct": 3.49,
-        "fetched_at": "2027-01-01 13:44:37"
+        "fetched_at": "2027-01-01 18:45:20"
       },
       "news": [
         {
@@ -8289,7 +8289,7 @@
       "price": {
         "current": 1.6,
         "change_pct": 2.56,
-        "fetched_at": "2027-01-01 13:20:39"
+        "fetched_at": "2027-01-01 18:59:42"
       },
       "news": [
         {
@@ -8365,7 +8365,7 @@
       "price": {
         "current": 110.15,
         "change_pct": -0.2,
-        "fetched_at": "2027-01-01 13:20:57"
+        "fetched_at": "2027-01-01 19:03:39"
       },
       "news": [
         {
@@ -8415,7 +8415,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.93,
         "is_active": false,
         "survey": {
@@ -8434,7 +8434,7 @@
       "price": {
         "current": 6.34,
         "change_pct": 1.12,
-        "fetched_at": "2027-01-01 13:21:07"
+        "fetched_at": "2027-01-01 19:05:43"
       },
       "news": [
         {
@@ -8474,7 +8474,7 @@
       "is_new": false,
       "watched_by": "4,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "42/100",
@@ -8484,7 +8484,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 1.09,
         "is_active": false,
         "survey": {
@@ -8503,7 +8503,7 @@
       "price": {
         "current": 6.45,
         "change_pct": 6.97,
-        "fetched_at": "2027-01-01 13:21:36"
+        "fetched_at": "2027-01-01 19:11:53"
       },
       "news": [
         {
@@ -8553,7 +8553,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.42,
         "is_active": false,
         "survey": {
@@ -8603,7 +8603,7 @@
       "price": {
         "current": 58.5,
         "change_pct": 1.56,
-        "fetched_at": "2027-01-01 13:21:59"
+        "fetched_at": "2027-01-01 19:16:42"
       },
       "news": [
         {
@@ -8654,9 +8654,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 0.51,
-        "change_pct": -7.27,
-        "fetched_at": "2027-01-01 13:22:12"
+        "current": 0.5135,
+        "change_pct": -7.33,
+        "fetched_at": "2027-01-01 19:18:33"
       },
       "news": [
         {
@@ -8709,7 +8709,7 @@
       "price": {
         "current": 12.63,
         "change_pct": -3.14,
-        "fetched_at": "2027-01-01 13:22:08"
+        "fetched_at": "2027-01-01 19:17:50"
       },
       "news": [
         {
@@ -8762,7 +8762,7 @@
       "price": {
         "current": 5.81,
         "change_pct": -3.81,
-        "fetched_at": "2027-01-01 13:22:08"
+        "fetched_at": "2027-01-01 19:17:57"
       },
       "news": [
         {
@@ -8815,7 +8815,7 @@
       "price": {
         "current": 30.65,
         "change_pct": -5.14,
-        "fetched_at": "2027-01-01 13:22:14"
+        "fetched_at": "2027-01-01 19:18:47"
       },
       "news": [
         {
@@ -8868,7 +8868,7 @@
       "price": {
         "current": 20.44,
         "change_pct": 13.05,
-        "fetched_at": "2027-01-01 13:22:10"
+        "fetched_at": "2027-01-01 19:18:11"
       },
       "news": [
         {
@@ -8921,7 +8921,7 @@
       "price": {
         "current": 25.65,
         "change_pct": -1.61,
-        "fetched_at": "2027-01-01 13:22:11"
+        "fetched_at": "2027-01-01 19:18:19"
       },
       "news": [
         {
@@ -8971,7 +8971,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 3.25,
         "is_active": true,
         "survey": {
@@ -8990,7 +8990,7 @@
       "price": {
         "current": 205.99,
         "change_pct": 15.66,
-        "fetched_at": "2027-01-01 13:48:03"
+        "fetched_at": "2027-01-01 18:45:24"
       },
       "news": [
         {
@@ -9059,7 +9059,7 @@
       "price": {
         "current": 12.42,
         "change_pct": 2.31,
-        "fetched_at": "2027-01-01 13:21:55"
+        "fetched_at": "2027-01-01 19:15:51"
       },
       "news": [
         {
@@ -9128,7 +9128,7 @@
       "price": {
         "current": 244.96,
         "change_pct": 0.01,
-        "fetched_at": "2027-01-01 13:20:02"
+        "fetched_at": "2027-01-01 18:51:35"
       },
       "news": [
         {
@@ -9204,7 +9204,7 @@
       "price": {
         "current": 19.7,
         "change_pct": 4.73,
-        "fetched_at": "2027-01-01 13:20:53"
+        "fetched_at": "2027-01-01 19:02:41"
       },
       "news": [
         {
@@ -9254,7 +9254,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 2.21,
         "is_active": true,
         "survey": {
@@ -9273,7 +9273,7 @@
       "price": {
         "current": 49.89,
         "change_pct": 3.36,
-        "fetched_at": "2027-01-01 13:42:33"
+        "fetched_at": "2027-01-01 18:45:17"
       },
       "news": [
         {
@@ -9313,11 +9313,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "—：—",
-        "reasoning": "这家公司目前缺乏可验证的核心数据。  \n赚钱能力：ROE、净利率、现金流等关键指标均未披露，无法判断盈利水平。  \n竞争优势：护城河信息缺失，无法确认是否具备宽阔或持续的壁垒。  \n管理层信号：仅有超募资金置换自筹资金的公告，未见回购、派息或高管变动，信息量极低。  \n估值判断：缺乏PE、PB等估值基准，无法对比历史或同行，估值结论只能基于量化评分。",
+        "reasoning": "东芯股份目前缺乏清晰的竞争优势，基本面数据严重缺失。\n\n我看不到ROE、利润率或现金流的具体数字，这意味着我无法确认它是否具备真正的赚钱能力。护城河评级为“数据不足”，这本身就是一个巨大的警示信号——如果连基本的财务健康度都无法验证，所谓的“成长”就是空中楼阁。近期新闻仅涉及83万元的超募资金置换，这种量级的操作对基本面毫无实质影响，既非利好也非利空，纯粹是噪音。",
         "quant_score": 36,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -9355,7 +9355,7 @@
       "price": {
         "current": 40.1,
         "change_pct": 1.96,
-        "fetched_at": "2027-01-01 13:21:46"
+        "fetched_at": "2027-01-01 19:14:03"
       },
       "news": [
         {
@@ -9395,7 +9395,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "54/100",
@@ -9431,7 +9431,7 @@
       "price": {
         "current": 19.51,
         "change_pct": 1.35,
-        "fetched_at": "2027-01-01 13:19:47"
+        "fetched_at": "2027-01-01 18:48:14"
       },
       "news": [
         {
@@ -9471,7 +9471,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "33/100",
@@ -9481,7 +9481,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.08,
         "is_active": false,
         "survey": {
@@ -9500,7 +9500,7 @@
       "price": {
         "current": 21.41,
         "change_pct": -1.92,
-        "fetched_at": "2027-01-01 13:19:48"
+        "fetched_at": "2027-01-01 18:48:24"
       },
       "news": [
         {
@@ -9550,7 +9550,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.18,
         "is_active": false,
         "survey": {
@@ -9569,7 +9569,7 @@
       "price": {
         "current": 76.88,
         "change_pct": -0.62,
-        "fetched_at": "2027-01-01 13:19:50"
+        "fetched_at": "2027-01-01 18:48:44"
       },
       "news": [
         {
@@ -9609,7 +9609,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "56/100",
@@ -9657,7 +9657,7 @@
       "price": {
         "current": 35.7,
         "change_pct": 1.54,
-        "fetched_at": "2027-01-01 13:19:50"
+        "fetched_at": "2027-01-01 18:48:52"
       },
       "news": [
         {
@@ -9697,7 +9697,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "37/100",
@@ -9726,7 +9726,7 @@
       "price": {
         "current": 4.47,
         "change_pct": 1.36,
-        "fetched_at": "2027-01-01 13:19:51"
+        "fetched_at": "2027-01-01 18:49:04"
       },
       "news": [
         {
@@ -9766,7 +9766,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "60/100",
@@ -9776,7 +9776,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.77,
         "is_active": true,
         "survey": {
@@ -9795,7 +9795,7 @@
       "price": {
         "current": 34.5,
         "change_pct": 6.71,
-        "fetched_at": "2027-01-01 13:19:52"
+        "fetched_at": "2027-01-01 18:49:15"
       },
       "news": [
         {
@@ -9835,7 +9835,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "52/100",
@@ -9864,7 +9864,7 @@
       "price": {
         "current": 42.52,
         "change_pct": 2.51,
-        "fetched_at": "2027-01-01 13:20:12"
+        "fetched_at": "2027-01-01 18:53:40"
       },
       "news": [
         {
@@ -9904,7 +9904,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "30/100",
@@ -9933,7 +9933,7 @@
       "price": {
         "current": 19.04,
         "change_pct": 1.82,
-        "fetched_at": "2027-01-01 13:19:56"
+        "fetched_at": "2027-01-01 18:50:07"
       },
       "news": [
         {
@@ -9973,7 +9973,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "65/100",
@@ -9983,7 +9983,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.73,
         "is_active": false,
         "survey": {
@@ -10002,7 +10002,7 @@
       "price": {
         "current": 13.56,
         "change_pct": 1.95,
-        "fetched_at": "2027-01-01 13:19:56"
+        "fetched_at": "2027-01-01 18:50:17"
       },
       "news": [
         {
@@ -10052,7 +10052,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 2.25,
         "is_active": true,
         "survey": {
@@ -10071,7 +10071,7 @@
       "price": {
         "current": 28.89,
         "change_pct": 1.19,
-        "fetched_at": "2027-01-01 13:20:01"
+        "fetched_at": "2027-01-01 18:51:26"
       },
       "news": [
         {
@@ -10111,7 +10111,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "30/100",
@@ -10153,7 +10153,7 @@
       "price": {
         "current": 3.89,
         "change_pct": 0.52,
-        "fetched_at": "2027-01-01 13:19:57"
+        "fetched_at": "2027-01-01 18:50:27"
       },
       "news": [
         {
@@ -10193,7 +10193,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "30/100",
@@ -10222,7 +10222,7 @@
       "price": {
         "current": 5.71,
         "change_pct": 1.78,
-        "fetched_at": "2027-01-01 13:19:58"
+        "fetched_at": "2027-01-01 18:50:37"
       },
       "news": [
         {
@@ -10298,7 +10298,7 @@
       "price": {
         "current": 28.12,
         "change_pct": 2.11,
-        "fetched_at": "2027-01-01 13:20:03"
+        "fetched_at": "2027-01-01 18:51:43"
       },
       "news": [
         {
@@ -10348,7 +10348,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.8,
+        "cache_age_hours": 0.7,
         "score": 0.48,
         "is_active": false,
         "survey": {
@@ -10380,7 +10380,7 @@
       "price": {
         "current": 8.05,
         "change_pct": 1.51,
-        "fetched_at": "2027-01-01 13:20:04"
+        "fetched_at": "2027-01-01 18:51:54"
       },
       "news": [
         {
@@ -10420,7 +10420,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "12/100",
@@ -10430,7 +10430,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -10449,7 +10449,7 @@
       "price": {
         "current": 14.79,
         "change_pct": 1.72,
-        "fetched_at": "2027-01-01 13:20:04"
+        "fetched_at": "2027-01-01 18:52:03"
       },
       "news": [
         {
@@ -10525,7 +10525,7 @@
       "price": {
         "current": 25.67,
         "change_pct": 1.82,
-        "fetched_at": "2027-01-01 13:20:07"
+        "fetched_at": "2027-01-01 18:52:34"
       },
       "news": [
         {
@@ -10575,7 +10575,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 1.76,
         "is_active": false,
         "survey": {
@@ -10601,7 +10601,7 @@
       "price": {
         "current": 17.77,
         "change_pct": 2.07,
-        "fetched_at": "2027-01-01 13:58:54"
+        "fetched_at": "2027-01-01 18:45:38"
       },
       "news": [
         {
@@ -10677,7 +10677,7 @@
       "price": {
         "current": 5.14,
         "change_pct": 0.59,
-        "fetched_at": "2027-01-01 13:20:08"
+        "fetched_at": "2027-01-01 18:52:52"
       },
       "news": [
         {
@@ -10727,7 +10727,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.92,
         "is_active": false,
         "survey": {
@@ -10753,7 +10753,7 @@
       "price": {
         "current": 19.28,
         "change_pct": 1.47,
-        "fetched_at": "2027-01-01 13:20:01"
+        "fetched_at": "2027-01-01 18:51:18"
       },
       "news": [
         {
@@ -10829,7 +10829,7 @@
       "price": {
         "current": 20.05,
         "change_pct": 2.04,
-        "fetched_at": "2027-01-01 13:20:09"
+        "fetched_at": "2027-01-01 18:53:02"
       },
       "news": [
         {
@@ -10869,7 +10869,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "62/100",
@@ -10898,7 +10898,7 @@
       "price": {
         "current": 7.95,
         "change_pct": 2.05,
-        "fetched_at": "2027-01-01 13:47:28"
+        "fetched_at": "2027-01-01 18:45:24"
       },
       "news": [
         {
@@ -10948,7 +10948,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 1.36,
         "is_active": false,
         "survey": {
@@ -10967,7 +10967,7 @@
       "price": {
         "current": 69.94,
         "change_pct": 0.98,
-        "fetched_at": "2027-01-01 14:00:27"
+        "fetched_at": "2027-01-01 18:45:41"
       },
       "news": [
         {
@@ -11049,7 +11049,7 @@
       "price": {
         "current": 10.05,
         "change_pct": 4.69,
-        "fetched_at": "2027-01-01 13:21:47"
+        "fetched_at": "2027-01-01 19:14:12"
       },
       "news": [
         {
@@ -11089,17 +11089,17 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "北方稀土的利润增速远高于营收增速，净利124%背后很可能掺杂一次性收益，经营现金流仅为利润的50%，说明真实盈利能力尚未兑现。公司在稀土行业拥有一定资源优势，但缺乏明确的技术壁垒或网络效应，行业渗透率仍在10%以下，属于早期导入期，估值溢价难以得到长期增长支撑。毛利率未出现显著提升，且利润增长主要来源非经常性项目，若未来进入快速成长期仍需验证持续的业务扩张和现金流转化。",
+        "reasoning": "北方稀土的财报显示净利润猛增124%，但营收仅增长29%，差值高达95个百分点，暗示大部分利润来自一次性收益。经营现金流仅占利润的50%，说明盈利质量不佳，现金流入不足以支撑未来扩张。毛利率未见改善，研发投入占比亦未提升，显示公司未在技术或产品上持续投入。市场空间方面，稀土行业已进入快速成长期，渗透率已超过50%，但竞争已趋于激烈，价格战与成本压缩风险加大。",
         "quant_score": 47,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.47,
         "is_active": false,
         "survey": {
@@ -11118,7 +11118,7 @@
       "price": {
         "current": 36.47,
         "change_pct": 1.08,
-        "fetched_at": "2027-01-01 13:59:26"
+        "fetched_at": "2027-01-01 18:45:39"
       },
       "news": [
         {
@@ -11187,7 +11187,7 @@
       "price": {
         "current": 324.81,
         "change_pct": 6.32,
-        "fetched_at": "2027-01-01 13:19:44"
+        "fetched_at": "2027-01-01 18:47:36"
       },
       "news": [
         {
@@ -11237,7 +11237,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.22,
         "is_active": false,
         "survey": {
@@ -11256,7 +11256,7 @@
       "price": {
         "current": 224.0,
         "change_pct": 5.16,
-        "fetched_at": "2027-01-01 13:52:54"
+        "fetched_at": "2027-01-01 18:45:31"
       },
       "news": [
         {
@@ -11306,7 +11306,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -11332,7 +11332,7 @@
       "price": {
         "current": 5.58,
         "change_pct": 1.27,
-        "fetched_at": "2027-01-01 13:21:19"
+        "fetched_at": "2027-01-01 19:08:31"
       },
       "news": [
         {
@@ -11401,7 +11401,7 @@
       "price": {
         "current": 25.84,
         "change_pct": 1.21,
-        "fetched_at": "2027-01-01 13:20:10"
+        "fetched_at": "2027-01-01 18:53:13"
       },
       "news": [
         {
@@ -11451,7 +11451,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.2,
         "is_active": false,
         "survey": {
@@ -11470,7 +11470,7 @@
       "price": {
         "current": 30.66,
         "change_pct": 3.02,
-        "fetched_at": "2027-01-01 13:20:10"
+        "fetched_at": "2027-01-01 18:53:21"
       },
       "news": [
         {
@@ -11510,7 +11510,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "41/100",
@@ -11539,7 +11539,7 @@
       "price": {
         "current": 14.08,
         "change_pct": 0.43,
-        "fetched_at": "2027-01-01 13:20:11"
+        "fetched_at": "2027-01-01 18:53:30"
       },
       "news": [
         {
@@ -11589,7 +11589,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 0.29,
         "is_active": false,
         "survey": {
@@ -11615,7 +11615,7 @@
       "price": {
         "current": 7.03,
         "change_pct": 0.43,
-        "fetched_at": "2027-01-01 13:46:48"
+        "fetched_at": "2027-01-01 18:45:23"
       },
       "news": [
         {
@@ -11665,7 +11665,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.54,
         "is_active": false,
         "survey": {
@@ -11684,7 +11684,7 @@
       "price": {
         "current": 5.98,
         "change_pct": -0.33,
-        "fetched_at": "2027-01-01 13:20:13"
+        "fetched_at": "2027-01-01 18:53:50"
       },
       "news": [
         {
@@ -11724,11 +11724,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
-        "moat": "—：—",
-        "reasoning": "这家公司目前的护城河尚未明确，核心财务数据缺乏，难以判断其赚钱能力是否稳健。子公司间调剂1.45亿元担保额度显示管理层在维持流动性，但并未提升利润率；预计2027年关联交易3.209亿元，属于常规业务调节，未必改变基本面。13股特大单净流入2亿元，情绪值为0，说明市场对其短期走势并无明显偏好，且股价已跌破年线MA250止损位41.18元，技术面已失守，风险敞口增大。\n\n基于以上，我的判断是：持有。",
+        "moat": "70/100",
+        "reasoning": "按成熟价值股的标准看：质量 70/100（ROE 15.8%（巴菲特线 15%）），估值偏贵（比自己历史）。好公司，但价格不便宜。",
         "quant_score": 70,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -11753,7 +11753,7 @@
       "price": {
         "current": 34.95,
         "change_pct": 5.43,
-        "fetched_at": "2027-01-01 13:20:00"
+        "fetched_at": "2027-01-01 18:51:08"
       },
       "news": [
         {
@@ -11793,7 +11793,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "3/100",
@@ -11803,7 +11803,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 2.49,
         "is_active": true,
         "survey": {
@@ -11822,7 +11822,7 @@
       "price": {
         "current": 5.11,
         "change_pct": 3.86,
-        "fetched_at": "2027-01-01 13:20:13"
+        "fetched_at": "2027-01-01 18:53:59"
       },
       "news": [
         {
@@ -11872,7 +11872,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.54,
         "is_active": false,
         "survey": {
@@ -11891,7 +11891,7 @@
       "price": {
         "current": 11.55,
         "change_pct": 1.32,
-        "fetched_at": "2027-01-01 13:19:59"
+        "fetched_at": "2027-01-01 18:50:57"
       },
       "news": [
         {
@@ -11967,7 +11967,7 @@
       "price": {
         "current": 20.38,
         "change_pct": 7.49,
-        "fetched_at": "2027-01-01 13:20:16"
+        "fetched_at": "2027-01-01 18:54:29"
       },
       "news": [
         {
@@ -12017,7 +12017,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.92,
         "is_active": false,
         "survey": {
@@ -12043,7 +12043,7 @@
       "price": {
         "current": 36.36,
         "change_pct": 4.24,
-        "fetched_at": "2027-01-01 13:20:16"
+        "fetched_at": "2027-01-01 18:54:39"
       },
       "news": [
         {
@@ -12083,7 +12083,7 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "67/100",
@@ -12093,7 +12093,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 2.47,
         "is_active": true,
         "survey": {
@@ -12112,7 +12112,7 @@
       "price": {
         "current": 37.77,
         "change_pct": 1.4,
-        "fetched_at": "2027-01-01 13:20:14"
+        "fetched_at": "2027-01-01 18:54:09"
       },
       "news": [
         {
@@ -12181,7 +12181,7 @@
       "price": {
         "current": 26.24,
         "change_pct": 2.54,
-        "fetched_at": "2027-01-01 13:20:17"
+        "fetched_at": "2027-01-01 18:54:50"
       },
       "news": [
         {
@@ -12221,7 +12221,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "81/100",
@@ -12250,7 +12250,7 @@
       "price": {
         "current": 46.58,
         "change_pct": 4.11,
-        "fetched_at": "2027-01-01 13:21:29"
+        "fetched_at": "2027-01-01 19:10:20"
       },
       "news": [
         {
@@ -12290,7 +12290,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "50/100",
@@ -12319,7 +12319,7 @@
       "price": {
         "current": 27.9,
         "change_pct": 10.02,
-        "fetched_at": "2027-01-01 13:20:49"
+        "fetched_at": "2027-01-01 19:01:50"
       },
       "news": [
         {
@@ -12359,7 +12359,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "18/100",
@@ -12388,7 +12388,7 @@
       "price": {
         "current": 51.25,
         "change_pct": 3.89,
-        "fetched_at": "2027-01-01 13:20:18"
+        "fetched_at": "2027-01-01 18:54:58"
       },
       "news": [
         {
@@ -12464,7 +12464,7 @@
       "price": {
         "current": 11.33,
         "change_pct": 3.85,
-        "fetched_at": "2027-01-01 13:20:19"
+        "fetched_at": "2027-01-01 18:55:08"
       },
       "news": [
         {
@@ -12517,7 +12517,7 @@
       "price": {
         "current": 13.95,
         "change_pct": -1.2,
-        "fetched_at": "2027-01-01 13:22:17"
+        "fetched_at": "2027-01-01 19:19:16"
       },
       "news": [
         {
@@ -12568,9 +12568,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 189.1,
-        "change_pct": 0.53,
-        "fetched_at": "2027-01-01 13:22:29"
+        "current": 189.2,
+        "change_pct": 0.58,
+        "fetched_at": "2027-01-01 19:21:13"
       },
       "news": [
         {
@@ -12621,9 +12621,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 24.28,
-        "change_pct": 0.5,
-        "fetched_at": "2027-01-01 13:22:30"
+        "current": 24.32,
+        "change_pct": 0.66,
+        "fetched_at": "2027-01-01 19:21:20"
       },
       "news": [
         {
@@ -12674,9 +12674,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 58.95,
-        "change_pct": 3.42,
-        "fetched_at": "2027-01-01 13:22:30"
+        "current": 58.6,
+        "change_pct": 2.81,
+        "fetched_at": "2027-01-01 19:21:28"
       },
       "news": [
         {
@@ -12728,8 +12728,8 @@
       "precursor": null,
       "price": {
         "current": 3.86,
-        "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:22:31"
+        "change_pct": -4.69,
+        "fetched_at": "2027-01-01 19:21:35"
       },
       "news": [
         {
@@ -12780,9 +12780,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 0.73,
-        "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:22:27"
+        "current": 0.735,
+        "change_pct": 1.38,
+        "fetched_at": "2027-01-01 19:20:58"
       },
       "news": [
         {
@@ -12822,7 +12822,7 @@
       "is_new": false,
       "watched_by": "2,7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "47/100",
@@ -12851,7 +12851,7 @@
       "price": {
         "current": 56.58,
         "change_pct": 6.15,
-        "fetched_at": "2027-01-01 13:45:09"
+        "fetched_at": "2027-01-01 18:45:21"
       },
       "news": [
         {
@@ -12904,7 +12904,7 @@
       "price": {
         "current": 22.13,
         "change_pct": -1.95,
-        "fetched_at": "2027-01-01 13:22:17"
+        "fetched_at": "2027-01-01 19:19:24"
       },
       "news": [
         {
@@ -12954,7 +12954,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -12973,7 +12973,7 @@
       "price": {
         "current": 0.9415,
         "change_pct": 1.28,
-        "fetched_at": "2026-12-31 15:35:56"
+        "fetched_at": "2027-01-01 18:46:33"
       },
       "news": [
         {
@@ -13013,7 +13013,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.13,
         "is_active": false,
         "survey": {
@@ -13032,7 +13032,7 @@
       "price": {
         "current": 11.12,
         "change_pct": 3.44,
-        "fetched_at": "2027-01-01 13:20:19"
+        "fetched_at": "2027-01-01 18:55:20"
       },
       "news": [
         {
@@ -13085,7 +13085,7 @@
       "price": {
         "current": 143.4,
         "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:22:26"
+        "fetched_at": "2027-01-01 19:20:43"
       },
       "news": [
         {
@@ -13125,7 +13125,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "20/100",
@@ -13135,7 +13135,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.71,
         "is_active": false,
         "survey": {
@@ -13154,7 +13154,7 @@
       "price": {
         "current": 2.41,
         "change_pct": 4.33,
-        "fetched_at": "2027-01-01 13:21:44"
+        "fetched_at": "2027-01-01 19:13:32"
       },
       "news": [
         {
@@ -13204,7 +13204,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -13223,7 +13223,7 @@
       "price": {
         "current": 14.02,
         "change_pct": 3.93,
-        "fetched_at": "2027-01-01 13:21:44"
+        "fetched_at": "2027-01-01 19:13:43"
       },
       "news": [
         {
@@ -13273,7 +13273,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.81,
         "is_active": false,
         "survey": {
@@ -13292,7 +13292,7 @@
       "price": {
         "current": 17.86,
         "change_pct": 0.39,
-        "fetched_at": "2027-01-01 13:37:20"
+        "fetched_at": "2027-01-01 19:25:37"
       },
       "news": [
         {
@@ -13343,9 +13343,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 59.85,
-        "change_pct": 1.01,
-        "fetched_at": "2027-01-01 13:22:32"
+        "current": 59.9,
+        "change_pct": 1.1,
+        "fetched_at": "2027-01-01 19:21:43"
       },
       "news": [
         {
@@ -13414,7 +13414,7 @@
       "price": {
         "current": 217.35,
         "change_pct": 2.93,
-        "fetched_at": "2027-01-01 13:39:28"
+        "fetched_at": "2027-01-01 19:26:11"
       },
       "news": [
         {
@@ -13483,7 +13483,7 @@
       "price": {
         "current": 52.67,
         "change_pct": 0.52,
-        "fetched_at": "2027-01-01 13:21:33"
+        "fetched_at": "2027-01-01 19:11:11"
       },
       "news": [
         {
@@ -13523,7 +13523,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "34/100",
@@ -13533,7 +13533,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 1.4,
         "is_active": false,
         "survey": {
@@ -13552,7 +13552,7 @@
       "price": {
         "current": 3.41,
         "change_pct": 1.19,
-        "fetched_at": "2027-01-01 13:20:54"
+        "fetched_at": "2027-01-01 19:03:00"
       },
       "news": [
         {
@@ -13592,7 +13592,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "80/100",
@@ -13628,7 +13628,7 @@
       "price": {
         "current": 36.0,
         "change_pct": -1.37,
-        "fetched_at": "2027-01-01 13:20:27"
+        "fetched_at": "2027-01-01 18:56:55"
       },
       "news": [
         {
@@ -13678,7 +13678,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 0.38,
         "is_active": false,
         "survey": {
@@ -13704,7 +13704,7 @@
       "price": {
         "current": 2.4,
         "change_pct": 1.27,
-        "fetched_at": "2027-01-01 13:54:01"
+        "fetched_at": "2027-01-01 18:45:32"
       },
       "news": [
         {
@@ -13744,7 +13744,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "60/100",
@@ -13754,7 +13754,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -13780,7 +13780,7 @@
       "price": {
         "current": 141.85,
         "change_pct": 0.21,
-        "fetched_at": "2027-01-01 13:19:54"
+        "fetched_at": "2027-01-01 18:49:44"
       },
       "news": [
         {
@@ -13820,7 +13820,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "89/100",
@@ -13830,7 +13830,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 0.03,
         "is_active": false,
         "survey": {
@@ -13849,7 +13849,7 @@
       "price": {
         "current": 24.56,
         "change_pct": -2.19,
-        "fetched_at": "2027-01-01 13:19:53"
+        "fetched_at": "2027-01-01 18:49:24"
       },
       "news": [
         {
@@ -13918,7 +13918,7 @@
       "price": {
         "current": 13.22,
         "change_pct": 0.38,
-        "fetched_at": "2027-01-01 13:21:51"
+        "fetched_at": "2027-01-01 19:15:07"
       },
       "news": [
         {
@@ -13994,7 +13994,7 @@
       "price": {
         "current": 60.12,
         "change_pct": 2.73,
-        "fetched_at": "2027-01-01 13:56:19"
+        "fetched_at": "2027-01-01 18:45:35"
       },
       "news": [
         {
@@ -14063,7 +14063,7 @@
       "price": {
         "current": 13.08,
         "change_pct": -2.46,
-        "fetched_at": "2027-01-01 13:19:53"
+        "fetched_at": "2027-01-01 18:49:35"
       },
       "news": [
         {
@@ -14132,7 +14132,7 @@
       "price": {
         "current": 8.96,
         "change_pct": 2.75,
-        "fetched_at": "2027-01-01 13:19:55"
+        "fetched_at": "2027-01-01 18:49:56"
       },
       "news": [
         {
@@ -14201,7 +14201,7 @@
       "price": {
         "current": 36.4,
         "change_pct": 1.25,
-        "fetched_at": "2027-01-01 13:19:49"
+        "fetched_at": "2027-01-01 18:48:34"
       },
       "news": [
         {
@@ -14251,7 +14251,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.68,
         "is_active": false,
         "survey": {
@@ -14295,7 +14295,7 @@
       "price": {
         "current": 9.45,
         "change_pct": -0.32,
-        "fetched_at": "2027-01-01 13:57:24"
+        "fetched_at": "2027-01-01 18:45:36"
       },
       "news": [
         {
@@ -14346,9 +14346,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 209.0,
-        "change_pct": 2.75,
-        "fetched_at": "2027-01-01 13:22:28"
+        "current": 210.4,
+        "change_pct": 3.44,
+        "fetched_at": "2027-01-01 19:21:05"
       },
       "news": [
         {
@@ -14388,7 +14388,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "29/100",
@@ -14417,7 +14417,7 @@
       "price": {
         "current": 4.19,
         "change_pct": 1.7,
-        "fetched_at": "2027-01-01 13:20:56"
+        "fetched_at": "2027-01-01 19:03:29"
       },
       "news": [
         {
@@ -14457,17 +14457,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "这家公司现金流紧张。\n\n基本面分析：利润为正，但经营现金流仅为利润的67%，说明赚的钱没有真正进账，现金流转效率低。ROE、净利率、负债率等关键数据未披露，无法评估赚钱能力和杠杆水平。护城河信息缺失，无法判断竞争优势是否稳固。管理层近期仅有股票期权行权（209万股）和“双轮驱动”战略的宣传，缺乏回购、派息或高管离职等实质信号。",
+        "reasoning": "这家公司现金流紧张。  \n基本面：ROE、净利率等关键数据缺失，无法评估赚钱能力；唯一可得信息是经营现金流仅为利润的67%，说明赚的钱未真正进账，属于“公司在烧钱”。护城河信息缺失，无法判断竞争优势是否宽阔。管理层近期仅有股票期权行权和“双轮驱动”战略的宣传，未见回购、派息或高管离职等实质信号。  \n估值：缺乏PE、PB等估值指标，无法判断高估或低估。",
         "quant_score": 37,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.0,
         "is_active": false,
         "survey": {
@@ -14486,7 +14486,7 @@
       "price": {
         "current": 8.31,
         "change_pct": 2.34,
-        "fetched_at": "2027-01-01 13:50:47"
+        "fetched_at": "2027-01-01 18:45:28"
       },
       "news": [
         {
@@ -14526,7 +14526,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "73/100",
@@ -14562,7 +14562,7 @@
       "price": {
         "current": 12.14,
         "change_pct": -1.46,
-        "fetched_at": "2027-01-01 13:20:28"
+        "fetched_at": "2027-01-01 18:57:15"
       },
       "news": [
         {
@@ -14612,7 +14612,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.2,
+        "cache_age_hours": 0.3,
         "score": 1.61,
         "is_active": false,
         "survey": {
@@ -14638,7 +14638,7 @@
       "price": {
         "current": 28.61,
         "change_pct": 0.03,
-        "fetched_at": "2027-01-01 13:20:50"
+        "fetched_at": "2027-01-01 19:02:10"
       },
       "news": [
         {
@@ -14707,7 +14707,7 @@
       "price": {
         "current": 32.82,
         "change_pct": 1.64,
-        "fetched_at": "2027-01-01 13:20:50"
+        "fetched_at": "2027-01-01 19:02:01"
       },
       "news": [
         {
@@ -14747,11 +14747,11 @@
       "is_new": false,
       "watched_by": "1",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "NR",
         "conclusion": "数据不足，暂不评级",
         "moat": "—：—",
-        "reasoning": "这家公司目前缺乏关键财务数据。  \n基本面分析：ROE、净利率、现金流、负债率等核心指标均未披露，无法判断赚钱能力或杠杆水平。竞争优势未知，护城河信息缺失，管理层的回购或派息动作亦未提供。  \n估值判断：PE缺失，PB亦未公布，缺乏可比基准，无法判定高估或低估，52周价格位置未知。",
+        "reasoning": "这家公司目前处于不确定的境地。  \n\n基本面上，公开财报缺乏关键指标：PE缺失，无法用市盈率估值；ROE、净利率、现金流等核心数字未披露，导致赚钱能力无法量化。竞争优势亦未提供护城河宽窄信息，管理层的回购或派息动作亦未见报道。  \n\n估值判断只能依赖市净率（PB）或其他替代指标，但同样缺少数据，无法判断当前是高估、合理还是低估，亦无法定位52周价格风险区间。",
         "quant_score": null,
         "data_incomplete": 1,
         "data_quality": "incomplete"
@@ -14806,7 +14806,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.85,
         "is_active": false,
         "survey": {
@@ -14825,7 +14825,7 @@
       "price": {
         "current": 2.85,
         "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:21:50"
+        "fetched_at": "2027-01-01 19:14:56"
       },
       "news": [
         {
@@ -14865,11 +14865,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这家公司利润增速异常，净利润73% vs 营收仅16%，差值57个百分点，极可能来自一次性收益，利润质量堪忧。  \n\n赚钱能力：缺乏ROE、净利率等关键数据，无法确认持续盈利水平。  \n\n竞争优势：护城河数据不足，无法判断是否具备宽阔或正在收窄的竞争壁垒。  \n\n管理层信号：暂无回购、派息或高管变动信息，缺乏正面管理层行动的支撑。",
+        "reasoning": "这家公司护城河尚不明朗。  \n\n基本面：净利润增速73%，但营收仅增16%，两者相差57个百分点，利润增长很可能掺杂一次性收益，利润质量存疑。缺乏ROE、净利率等关键数据，无法确认赚钱能力。竞争优势数据不足，无法判断护城河宽窄。管理层近期无回购、派息或高管离职等明确信号。  \n\n估值判断：PE异常高至229.7倍，已排除PE估值，转用PB，但缺乏PB数值，难以判断是高估、合理还是低估。",
         "quant_score": 72,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -14901,7 +14901,7 @@
       "price": {
         "current": 17.26,
         "change_pct": 1.23,
-        "fetched_at": "2027-01-01 13:21:52"
+        "fetched_at": "2027-01-01 19:15:16"
       },
       "news": [
         {
@@ -14941,7 +14941,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "33/100",
@@ -14951,7 +14951,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 2.72,
         "is_active": true,
         "survey": {
@@ -14983,7 +14983,7 @@
       "price": {
         "current": 11.72,
         "change_pct": 2.54,
-        "fetched_at": "2027-01-01 13:21:53"
+        "fetched_at": "2027-01-01 19:15:24"
       },
       "news": [
         {
@@ -15052,7 +15052,7 @@
       "price": {
         "current": 17.65,
         "change_pct": 0.34,
-        "fetched_at": "2027-01-01 13:21:53"
+        "fetched_at": "2027-01-01 19:15:34"
       },
       "news": [
         {
@@ -15092,17 +15092,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "恩捷股份近来业绩亮眼，净利润同比猛增126%，但营收仅增长34%，两者之间相差近百个百分点，明显掺杂一次性收益，难以视为可持续的利润增长。公司在锂电池隔膜领域具备一定技术优势，但缺乏明确的护城河说明，竞争格局仍以成本和规模为主，尚未形成网络效应或品牌壁垒。营收复合年增长率（CAGR）约为12%，已出现放缓迹象；毛利率随规模扩大未见显著提升，说明规模效应未转化为利润率改善。",
+        "reasoning": "恩捷股份近来利润增速异常突出，净利润年增126%，而营业收入仅增长34%，两者差距近91个百分点，极有可能掺杂一次性收益，如资产出售或政府补贴等，利润质量值得警惕。公司营收增速虽仍保持两位数，但已出现放缓迹象，若无持续的核心业务驱动，增长故事可能已触顶。毛利率走势缺乏公开数据，难以判断规模扩张是否带来利润率提升。研发投入占比及新产品产出信息不足，难以评估技术壁垒和未来竞争优势。",
         "quant_score": 63,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.1,
         "score": 3.16,
         "is_active": true,
         "survey": {
@@ -15121,7 +15121,7 @@
       "price": {
         "current": 43.38,
         "change_pct": 0.21,
-        "fetched_at": "2027-01-01 13:21:54"
+        "fetched_at": "2027-01-01 19:15:43"
       },
       "news": [
         {
@@ -15161,7 +15161,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "A",
         "conclusion": "买入",
         "moat": "69/100",
@@ -15171,7 +15171,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.1,
         "score": 2.6,
         "is_active": true,
         "survey": {
@@ -15190,7 +15190,7 @@
       "price": {
         "current": 25.34,
         "change_pct": -1.09,
-        "fetched_at": "2027-01-01 13:20:37"
+        "fetched_at": "2027-01-01 18:59:14"
       },
       "news": [
         {
@@ -15240,7 +15240,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -15259,7 +15259,7 @@
       "price": {
         "current": 32.49,
         "change_pct": 1.69,
-        "fetched_at": "2027-01-01 13:57:55"
+        "fetched_at": "2027-01-01 18:45:37"
       },
       "news": [
         {
@@ -15309,7 +15309,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.56,
         "is_active": true,
         "survey": {
@@ -15328,7 +15328,7 @@
       "price": {
         "current": 32.13,
         "change_pct": 1.13,
-        "fetched_at": "2027-01-01 13:21:56"
+        "fetched_at": "2027-01-01 19:16:02"
       },
       "news": [
         {
@@ -15368,7 +15368,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "46/100",
@@ -15378,7 +15378,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 0.3,
         "is_active": false,
         "survey": {
@@ -15397,7 +15397,7 @@
       "price": {
         "current": 31.92,
         "change_pct": 2.6,
-        "fetched_at": "2027-01-01 13:21:56"
+        "fetched_at": "2027-01-01 19:16:11"
       },
       "news": [
         {
@@ -15437,7 +15437,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "32/100",
@@ -15485,7 +15485,7 @@
       "price": {
         "current": 4.2,
         "change_pct": 3.19,
-        "fetched_at": "2027-01-01 13:21:57"
+        "fetched_at": "2027-01-01 19:16:23"
       },
       "news": [
         {
@@ -15554,7 +15554,7 @@
       "price": {
         "current": 65.21,
         "change_pct": 1.92,
-        "fetched_at": "2027-01-01 13:21:58"
+        "fetched_at": "2027-01-01 19:16:33"
       },
       "news": [
         {
@@ -15604,7 +15604,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.83,
         "is_active": false,
         "survey": {
@@ -15623,7 +15623,7 @@
       "price": {
         "current": 33.95,
         "change_pct": 1.56,
-        "fetched_at": "2027-01-01 13:21:08"
+        "fetched_at": "2027-01-01 19:06:03"
       },
       "news": [
         {
@@ -15673,7 +15673,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -15692,7 +15692,7 @@
       "price": {
         "current": 120.95,
         "change_pct": -1.27,
-        "fetched_at": "2027-01-01 13:22:00"
+        "fetched_at": "2027-01-01 19:16:51"
       },
       "news": [
         {
@@ -15732,7 +15732,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "11/100",
@@ -15742,7 +15742,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 1.67,
         "is_active": false,
         "survey": {
@@ -15761,7 +15761,7 @@
       "price": {
         "current": 26.16,
         "change_pct": -0.57,
-        "fetched_at": "2027-01-01 13:21:21"
+        "fetched_at": "2027-01-01 19:08:49"
       },
       "news": [
         {
@@ -15801,11 +15801,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "通富微电近季净利润虽呈现80%高速增长，但营收仅提升17%，两者之间的63个百分点差距极有可能来源于一次性收益，如资产出售或政府补贴等，利润质量值得警惕。公司在封装测试领域的技术仍属行业中上水平，然而缺乏明确的护城河与规模效应，毛利率并未出现显著提升，且研发投入占比信息不足，难以判断其创新驱动的持续性。",
+        "reasoning": "通富微电近季净利润虽呈80%高速增长，但营收仅提升17%，两者差距达63个百分点，明显受一次性收益驱动，利润质量堪忧。公司毛利率未出现显著提升，规模扩张未转化为成本优势，且研发投入占比缺乏公开数据，难以评估新产品或新市场的实际产出。按技术渗透率来看，通富微电在封装与测试细分市场的渗透率仍低于10%，仍属早期导入期，估值溢价缺乏成长支撑。",
         "quant_score": 50,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -15830,7 +15830,7 @@
       "price": {
         "current": 37.96,
         "change_pct": 0.45,
-        "fetched_at": "2027-01-01 13:22:00"
+        "fetched_at": "2027-01-01 19:17:00"
       },
       "news": [
         {
@@ -15906,7 +15906,7 @@
       "price": {
         "current": 36.77,
         "change_pct": 4.16,
-        "fetched_at": "2027-01-01 13:21:16"
+        "fetched_at": "2027-01-01 19:07:43"
       },
       "news": [
         {
@@ -15956,7 +15956,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -15982,7 +15982,7 @@
       "price": {
         "current": 62.29,
         "change_pct": 1.45,
-        "fetched_at": "2027-01-01 13:22:01"
+        "fetched_at": "2027-01-01 19:17:08"
       },
       "news": [
         {
@@ -16051,7 +16051,7 @@
       "price": {
         "current": 11.72,
         "change_pct": 3.44,
-        "fetched_at": "2027-01-01 13:22:02"
+        "fetched_at": "2027-01-01 19:17:21"
       },
       "news": [
         {
@@ -16091,7 +16091,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "58/100",
@@ -16120,7 +16120,7 @@
       "price": {
         "current": 8.77,
         "change_pct": 3.06,
-        "fetched_at": "2027-01-01 13:21:28"
+        "fetched_at": "2027-01-01 19:09:58"
       },
       "news": [
         {
@@ -16170,7 +16170,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -16202,7 +16202,7 @@
       "price": {
         "current": 106.5,
         "change_pct": 2.21,
-        "fetched_at": "2027-01-01 13:21:22"
+        "fetched_at": "2027-01-01 19:08:59"
       },
       "news": [
         {
@@ -16252,7 +16252,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -16278,7 +16278,7 @@
       "price": {
         "current": 31.1,
         "change_pct": 3.81,
-        "fetched_at": "2027-01-01 13:23:01"
+        "fetched_at": "2027-01-01 19:21:59"
       },
       "news": [
         {
@@ -16318,17 +16318,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
-        "moat": "18/100",
-        "reasoning": "按困境反转股的标准看：质量 18/100（恢复趋势：ROE 仍在恶化），估值贵（比自己历史）。又弱又贵。",
+        "moat": "—：—",
+        "reasoning": "这家公司陷入困境。\n\n基本面分析：数据严重不足，无法评估其赚钱能力、护城河宽度或管理层真实意图。虽然近期有2-3亿元回购计划，且刚完成2.44亿元回购，情绪值0.43显示市场略有回暖，但这只是表面信号。回购不能掩盖核心数据的缺失，我无法确认这是真竞争优势还是一次性利好。\n\n估值判断：PE 166.6x和PB 31.9x均异常高，估值溢价极大。在缺乏护城河支撑和数据验证的情况下，这种高估值风险极高。",
         "quant_score": 18,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -16360,22 +16360,22 @@
       "price": {
         "current": 16.88,
         "change_pct": 2.12,
-        "fetched_at": "2027-01-01 13:23:48"
+        "fetched_at": "2027-01-01 19:22:08"
       },
       "news": [
         {
           "title": "行云科技：拟2亿元至3亿元回购公司股份",
-          "sentiment": null,
+          "sentiment": 1.0,
           "date": "2026-12-31"
         },
         {
           "title": "行云科技：已收到华禹智能退款及赔偿款合计2.67亿元",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "行云科技：签订2亿元CPU服务器配件销售合同",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
@@ -16400,17 +16400,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
-        "moat": "14/100",
-        "reasoning": "按困境反转股的标准看：质量 14/100（恢复趋势：ROE 仍在恶化），估值贵（比自己历史）。又弱又贵。",
+        "moat": "—：—",
+        "reasoning": "特发信息目前处于严重的信任危机与基本面模糊地带，这是一笔我不愿触碰的生意。\n\n首先，法律风险是致命的。合同诈骗及职务侵占案被广东高院发回重审，这不仅仅是新闻噪音，它直接指向公司治理的深层缺陷。当管理层或内部人员涉嫌重大刑事犯罪时，任何关于“护城河”或“竞争优势”的讨论都失去了根基。我无法评估一个连自身资产安全都无法保障的管理层。\n\n其次，数据极度匮乏。",
         "quant_score": 14,
         "data_incomplete": 0,
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -16436,17 +16436,17 @@
       "price": {
         "current": 11.28,
         "change_pct": 1.17,
-        "fetched_at": "2027-01-01 13:24:20"
+        "fetched_at": "2027-01-01 19:22:17"
       },
       "news": [
         {
           "title": "特发信息：合同诈骗及职务侵占案被广东高院发回重审",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
           "title": "特发信息：合同诈骗案终审裁定发回重审",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-30"
         },
         {
@@ -16476,11 +16476,11 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
         "moat": "—：—",
-        "reasoning": "这家公司护城河尚不明朗，基本面数据缺口明显。利润增速1089%源于基数极低，净利润绝对值未披露，无法评估赚钱能力；ROE、净利率、负债率均无数据，属于信息不足。管理层换届频繁，董事长更换三次，虽未见大规模回购或派息，但频繁变动本身是管理层信号，需要警惕。估值缺乏PE、PB等参考，无法判断高估或低估。新闻情绪为0，关键信号为空，短期技术面已跌破止损位84.72，风险偏高。",
+        "reasoning": "这家公司护城河尚未可见，竞争地位仍待观察。\n\n基本面：利润绝对值虽已转正，但净利率未披露，ROE、现金流及负债率均缺乏数据，无法判断赚钱能力。管理层换届频繁，史旭平接任董事长，短期内对业务影响尚不明朗，且未见回购或派息信号。\n\n估值判断：缺乏PE、PB等估值指标，无法对比历史或同行，当前股价45.32元缺乏估值依据。",
         "quant_score": 53,
         "data_incomplete": 0,
         "data_quality": "ok"
@@ -16512,7 +16512,7 @@
       "price": {
         "current": 45.32,
         "change_pct": 1.39,
-        "fetched_at": "2027-01-01 13:45:44"
+        "fetched_at": "2027-01-01 18:45:21"
       },
       "news": [
         {
@@ -16588,7 +16588,7 @@
       "price": {
         "current": 20.13,
         "change_pct": 0.5,
-        "fetched_at": "2027-01-01 13:46:13"
+        "fetched_at": "2027-01-01 18:45:22"
       },
       "news": [
         {
@@ -16638,7 +16638,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.35,
         "is_active": false,
         "survey": {
@@ -16688,7 +16688,7 @@
       "price": {
         "current": 16.36,
         "change_pct": 1.05,
-        "fetched_at": "2027-01-01 13:36:44"
+        "fetched_at": "2027-01-01 19:25:28"
       },
       "news": [
         {
@@ -16738,7 +16738,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.8,
+        "cache_age_hours": 0.7,
         "score": 1.34,
         "is_active": false,
         "survey": {
@@ -16764,7 +16764,7 @@
       "price": {
         "current": 33.5,
         "change_pct": -0.45,
-        "fetched_at": "2027-01-01 13:59:56"
+        "fetched_at": "2027-01-01 18:45:40"
       },
       "news": [
         {
@@ -16840,7 +16840,7 @@
       "price": {
         "current": 394.91,
         "change_pct": 7.06,
-        "fetched_at": "2027-01-01 13:20:24"
+        "fetched_at": "2027-01-01 18:56:17"
       },
       "news": [
         {
@@ -16880,7 +16880,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "9/100",
@@ -16890,7 +16890,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 0.35,
         "is_active": false,
         "survey": {
@@ -16909,7 +16909,7 @@
       "price": {
         "current": 15.0,
         "change_pct": 6.99,
-        "fetched_at": "2027-01-01 13:20:24"
+        "fetched_at": "2027-01-01 18:56:26"
       },
       "news": [
         {
@@ -16959,7 +16959,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.69,
         "is_active": false,
         "survey": {
@@ -16978,7 +16978,7 @@
       "price": {
         "current": 23.54,
         "change_pct": 8.13,
-        "fetched_at": "2027-01-01 13:20:25"
+        "fetched_at": "2027-01-01 18:56:36"
       },
       "news": [
         {
@@ -17028,7 +17028,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.3,
+        "cache_age_hours": 0.4,
         "score": 0.08,
         "is_active": false,
         "survey": {
@@ -17047,7 +17047,7 @@
       "price": {
         "current": 837.7,
         "change_pct": -0.24,
-        "fetched_at": "2027-01-01 13:20:36"
+        "fetched_at": "2027-01-01 18:59:04"
       },
       "news": [
         {
@@ -17123,7 +17123,7 @@
       "price": {
         "current": 148.78,
         "change_pct": 0.9,
-        "fetched_at": "2027-01-01 13:20:26"
+        "fetched_at": "2027-01-01 18:56:45"
       },
       "news": [
         {
@@ -17192,7 +17192,7 @@
       "price": {
         "current": 192.2,
         "change_pct": 0.87,
-        "fetched_at": "2027-01-01 13:36:09"
+        "fetched_at": "2027-01-01 19:25:20"
       },
       "news": [
         {
@@ -17242,7 +17242,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -17261,7 +17261,7 @@
       "price": {
         "current": 20.3,
         "change_pct": -0.25,
-        "fetched_at": "2027-01-01 13:21:24"
+        "fetched_at": "2027-01-01 19:09:18"
       },
       "news": [
         {
@@ -17301,7 +17301,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "52/100",
@@ -17330,7 +17330,7 @@
       "price": {
         "current": 12.55,
         "change_pct": 0.24,
-        "fetched_at": "2027-01-01 13:21:26"
+        "fetched_at": "2027-01-01 19:09:38"
       },
       "news": [
         {
@@ -17380,7 +17380,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.9,
+        "cache_age_hours": 0.8,
         "score": 0.45,
         "is_active": false,
         "survey": {
@@ -17399,7 +17399,7 @@
       "price": {
         "current": 11.79,
         "change_pct": 0.34,
-        "fetched_at": "2027-01-01 13:21:27"
+        "fetched_at": "2027-01-01 19:09:49"
       },
       "news": [
         {
@@ -17439,17 +17439,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "观察",
         "moat": "—：—",
-        "reasoning": "这家公司目前仍在探索阶段，护城河尚未形成。\n\n基本面上缺乏关键财务数据，无法评估ROE、净利率或现金流；同业对比也缺乏可比信息，管理层的回购、派息等信号未见披露。新闻显示募投项目结项节余1018万元、线控管柱已实现量产，属于一次性进展，未能证明长期竞争优势或盈利能力提升。\n\n估值方面因缺乏PE、PB等指标，无法判断当前股价是高估、合理还是低估。情绪值为0.0，说明市场情绪中性，且无关键负面信号。",
+        "reasoning": "这家公司目前的护城河尚不明确，缺乏可比数据支撑。\n\n基本面方面，公开财报未披露ROE、净利率或现金流等关键指标，无法判断其赚钱能力；同业对比也缺乏参考。管理层近期仅公布募投项目结项并节余1018万元永久补流，未见回购、派息或高管变动等信号，难以评估治理质量。\n\n估值层面，缺少PE、PB等市盈、市净数据，亦无52周价格区间可供判断，故无法确认当前是高估、合理还是低估。",
         "quant_score": 39,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 1.55,
         "is_active": false,
         "survey": {
@@ -17468,7 +17468,7 @@
       "price": {
         "current": 12.79,
         "change_pct": 3.06,
-        "fetched_at": "2027-01-01 13:20:43"
+        "fetched_at": "2027-01-01 19:00:36"
       },
       "news": [
         {
@@ -17508,7 +17508,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "65/100",
@@ -17518,7 +17518,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 1.35,
         "is_active": false,
         "survey": {
@@ -17537,7 +17537,7 @@
       "price": {
         "current": 79.41,
         "change_pct": 5.6,
-        "fetched_at": "2027-01-01 13:20:44"
+        "fetched_at": "2027-01-01 19:00:45"
       },
       "news": [
         {
@@ -17577,17 +17577,17 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "—：—",
-        "reasoning": "这只股票的护城河尚未可见，基本面数据缺乏，无法用ROE、净利率或现金流等数字评估其赚钱能力。近期龙虎榜和两连板的短线热度提升了股价至¥31.42，涨幅10.01%，但情绪值为0.0，缺乏实质性利好信号，且无管理层回购、派息或离职等关键动作可供判断。估值缺乏PE、PB等对标，无法确认是高估还是低估，52周价格位置未知，风险难以量化。",
+        "reasoning": "吉大正元目前处于一种令人不安的“数据真空”状态。\n\n我习惯用数字说话，但这里除了股价，几乎一无所有。量化评分62分（B-级）仅能维持“持有”的底线，因为护城河、成长性和安全性全部显示“数据不足”。在奥马哈，如果我看不到一家公司如何赚钱（ROE）、如何防御（护城河）以及管理层是否诚实（回购/派息），我就无法判断其内在价值。\n\n近期新闻显示股价“秒涨停”、“2连板”，情绪值却为0.0。",
         "quant_score": 62,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.1,
         "score": 1.74,
         "is_active": false,
         "survey": {
@@ -17613,7 +17613,7 @@
       "price": {
         "current": 31.42,
         "change_pct": 10.01,
-        "fetched_at": "2027-01-01 13:20:44"
+        "fetched_at": "2027-01-01 19:00:56"
       },
       "news": [
         {
@@ -17689,7 +17689,7 @@
       "price": {
         "current": 48.45,
         "change_pct": 3.09,
-        "fetched_at": "2027-01-01 13:20:45"
+        "fetched_at": "2027-01-01 19:01:04"
       },
       "news": [
         {
@@ -17765,7 +17765,7 @@
       "price": {
         "current": 8.01,
         "change_pct": 2.69,
-        "fetched_at": "2027-01-01 13:21:31"
+        "fetched_at": "2027-01-01 19:10:52"
       },
       "news": [
         {
@@ -17805,7 +17805,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "29/100",
@@ -17815,7 +17815,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 3.27,
         "is_active": true,
         "survey": {
@@ -17841,7 +17841,7 @@
       "price": {
         "current": 12.52,
         "change_pct": 1.54,
-        "fetched_at": "2027-01-01 13:21:32"
+        "fetched_at": "2027-01-01 19:11:01"
       },
       "news": [
         {
@@ -17881,7 +17881,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "卖出",
         "moat": "30/100",
@@ -17891,7 +17891,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 0.25,
         "is_active": false,
         "survey": {
@@ -17910,7 +17910,7 @@
       "price": {
         "current": 12.25,
         "change_pct": 4.79,
-        "fetched_at": "2027-01-01 13:19:41"
+        "fetched_at": "2027-01-01 18:46:56"
       },
       "news": [
         {
@@ -17979,7 +17979,7 @@
       "price": {
         "current": 10.36,
         "change_pct": 1.57,
-        "fetched_at": "2027-01-01 14:00:55"
+        "fetched_at": "2027-01-01 18:45:41"
       },
       "news": [
         {
@@ -18030,9 +18030,9 @@
       },
       "precursor": null,
       "price": {
-        "current": 0.54,
-        "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:22:27"
+        "current": 0.55,
+        "change_pct": 1.85,
+        "fetched_at": "2027-01-01 19:20:50"
       },
       "news": [
         {
@@ -18072,7 +18072,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "D",
         "conclusion": "减持",
         "moat": "34/100",
@@ -18082,7 +18082,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -18101,7 +18101,7 @@
       "price": {
         "current": 34.3,
         "change_pct": 1.69,
-        "fetched_at": "2027-01-01 13:21:23"
+        "fetched_at": "2027-01-01 19:09:07"
       },
       "news": [
         {
@@ -18141,7 +18141,7 @@
       "is_new": false,
       "watched_by": "2",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "46/100",
@@ -18151,7 +18151,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 0.4,
         "is_active": false,
         "survey": {
@@ -18177,7 +18177,7 @@
       "price": {
         "current": 37.21,
         "change_pct": 3.94,
-        "fetched_at": "2027-01-01 13:55:46"
+        "fetched_at": "2027-01-01 18:45:34"
       },
       "news": [
         {
@@ -18227,7 +18227,7 @@
         "data_quality": "incomplete"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.06,
         "is_active": false,
         "survey": {
@@ -18246,7 +18246,7 @@
       "price": {
         "current": 14.6,
         "change_pct": 6.1,
-        "fetched_at": "2027-01-01 13:20:27"
+        "fetched_at": "2027-01-01 18:57:05"
       },
       "news": [
         {
@@ -18286,7 +18286,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "持有",
         "moat": "72/100",
@@ -18296,7 +18296,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -18322,7 +18322,7 @@
       "price": {
         "current": 17.9,
         "change_pct": 1.94,
-        "fetched_at": "2027-01-01 13:43:03"
+        "fetched_at": "2027-01-01 18:45:18"
       },
       "news": [
         {
@@ -18362,7 +18362,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B-",
         "conclusion": "持有",
         "moat": "41/100",
@@ -18372,7 +18372,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.2,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -18398,7 +18398,7 @@
       "price": {
         "current": 4.45,
         "change_pct": 0.68,
-        "fetched_at": "2027-01-01 13:25:43"
+        "fetched_at": "2027-01-01 19:22:35"
       },
       "news": [
         {
@@ -18448,7 +18448,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.09,
         "is_active": false,
         "survey": {
@@ -18467,7 +18467,7 @@
       "price": {
         "current": 31.43,
         "change_pct": 9.74,
-        "fetched_at": "2027-01-01 13:26:13"
+        "fetched_at": "2027-01-01 19:22:43"
       },
       "news": [
         {
@@ -18536,7 +18536,7 @@
       "price": {
         "current": 29.72,
         "change_pct": 1.64,
-        "fetched_at": "2027-01-01 13:26:48"
+        "fetched_at": "2027-01-01 19:22:52"
       },
       "news": [
         {
@@ -18576,7 +18576,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B+",
         "conclusion": "买入",
         "moat": "65/100",
@@ -18586,7 +18586,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 0.03,
         "is_active": false,
         "survey": {
@@ -18612,7 +18612,7 @@
       "price": {
         "current": 2.52,
         "change_pct": 2.02,
-        "fetched_at": "2027-01-01 13:27:26"
+        "fetched_at": "2027-01-01 19:23:01"
       },
       "news": [
         {
@@ -18652,7 +18652,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "50/100",
@@ -18662,7 +18662,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 0.68,
         "is_active": false,
         "survey": {
@@ -18681,7 +18681,7 @@
       "price": {
         "current": 7.45,
         "change_pct": 0.13,
-        "fetched_at": "2027-01-01 13:28:04"
+        "fetched_at": "2027-01-01 19:23:10"
       },
       "news": [
         {
@@ -18757,7 +18757,7 @@
       "price": {
         "current": 4.77,
         "change_pct": 1.49,
-        "fetched_at": "2027-01-01 13:29:49"
+        "fetched_at": "2027-01-01 19:23:35"
       },
       "news": [
         {
@@ -18797,7 +18797,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "56/100",
@@ -18807,7 +18807,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 1.77,
         "is_active": false,
         "survey": {
@@ -18833,7 +18833,7 @@
       "price": {
         "current": 8.92,
         "change_pct": 0.56,
-        "fetched_at": "2027-01-01 13:30:20"
+        "fetched_at": "2027-01-01 19:23:44"
       },
       "news": [
         {
@@ -18883,7 +18883,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.7,
+        "cache_age_hours": 0.6,
         "score": 0.0,
         "is_active": false,
         "survey": {
@@ -18915,7 +18915,7 @@
       "price": {
         "current": 24.91,
         "change_pct": 2.47,
-        "fetched_at": "2027-01-01 13:30:52"
+        "fetched_at": "2027-01-01 19:23:52"
       },
       "news": [
         {
@@ -18955,7 +18955,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "38/100",
@@ -18991,7 +18991,7 @@
       "price": {
         "current": 5.46,
         "change_pct": 1.68,
-        "fetched_at": "2027-01-01 13:31:24"
+        "fetched_at": "2027-01-01 19:24:01"
       },
       "news": [
         {
@@ -19031,7 +19031,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "68/100",
@@ -19067,7 +19067,7 @@
       "price": {
         "current": 106.0,
         "change_pct": 2.22,
-        "fetched_at": "2027-01-01 13:33:02"
+        "fetched_at": "2027-01-01 19:24:28"
       },
       "news": [
         {
@@ -19136,7 +19136,7 @@
       "price": {
         "current": 4.17,
         "change_pct": 1.21,
-        "fetched_at": "2027-01-01 13:33:32"
+        "fetched_at": "2027-01-01 19:24:36"
       },
       "news": [
         {
@@ -19176,7 +19176,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "B",
         "conclusion": "持有",
         "moat": "49/100",
@@ -19186,7 +19186,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.5,
+        "cache_age_hours": 1.4,
         "score": 1.27,
         "is_active": false,
         "survey": {
@@ -19212,7 +19212,7 @@
       "price": {
         "current": 4.51,
         "change_pct": -0.22,
-        "fetched_at": "2027-01-01 13:34:05"
+        "fetched_at": "2027-01-01 19:24:45"
       },
       "news": [
         {
@@ -19252,7 +19252,7 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "40/100",
@@ -19281,7 +19281,7 @@
       "price": {
         "current": 8.68,
         "change_pct": 0.93,
-        "fetched_at": "2027-01-01 13:34:36"
+        "fetched_at": "2027-01-01 19:24:53"
       },
       "news": [
         {
@@ -19321,17 +19321,17 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C+",
         "conclusion": "观察",
-        "moat": "62/100",
-        "reasoning": "按成长科技股的标准看：质量 62/100（营收 10年复合增速 28%），估值偏贵（比自己历史）。普通公司，偏贵。",
+        "moat": "—：—",
+        "reasoning": "国轩高科近期与零跑汽车达成100GWh战略合作，看似利好，但需警惕其利润质量。净利润增速97%远超营收27%，这70个百分点的剪刀差暗示了非经常性损益的干扰，而非纯粹的经营杠杆释放。在动力电池行业，规模扩张往往伴随毛利率压缩，若研发效率未能转化为技术壁垒，单纯的产能堆砌难以构建护城河。目前公司处于S曲线快速成长期，但竞争加剧导致估值溢价面临考验。\n\n基于以上，我的判断是：持有。",
         "quant_score": 62,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.4,
+        "cache_age_hours": 1.3,
         "score": 0.66,
         "is_active": false,
         "survey": {
@@ -19350,17 +19350,17 @@
       "price": {
         "current": 21.76,
         "change_pct": 3.03,
-        "fetched_at": "2027-01-01 13:35:05"
+        "fetched_at": "2027-01-01 19:25:02"
       },
       "news": [
         {
           "title": "国轩高科与零跑汽车签署三年100GWh电池战略合作协议",
-          "sentiment": null,
+          "sentiment": 1.0,
           "date": "2026-12-30"
         },
         {
           "title": "疯狂的“铜博士”：有铜矿拍卖溢价696倍成交 宁德时代把“抢铜”战场延伸到矿山",
-          "sentiment": null,
+          "sentiment": 0.0,
           "date": "2026-12-29"
         },
         {
@@ -19400,7 +19400,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 0.31,
         "is_active": false,
         "survey": {
@@ -19426,7 +19426,7 @@
       "price": {
         "current": 10.46,
         "change_pct": 1.26,
-        "fetched_at": "2027-01-01 13:35:38"
+        "fetched_at": "2027-01-01 19:25:11"
       },
       "news": [
         {
@@ -19476,7 +19476,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.6,
+        "cache_age_hours": 0.5,
         "score": 2.91,
         "is_active": true,
         "survey": {
@@ -19502,7 +19502,7 @@
       "price": {
         "current": 37.53,
         "change_pct": 9.99,
-        "fetched_at": "2027-01-01 13:37:52"
+        "fetched_at": "2027-01-01 19:25:45"
       },
       "news": [
         {
@@ -19552,7 +19552,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 1.56,
         "is_active": false,
         "survey": {
@@ -19571,7 +19571,7 @@
       "price": {
         "current": 21.51,
         "change_pct": 1.7,
-        "fetched_at": "2027-01-01 13:48:36"
+        "fetched_at": "2027-01-01 18:45:25"
       },
       "news": [
         {
@@ -19621,7 +19621,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.8,
+        "cache_age_hours": 0.7,
         "score": 0.69,
         "is_active": false,
         "survey": {
@@ -19640,7 +19640,7 @@
       "price": {
         "current": 52.49,
         "change_pct": -0.64,
-        "fetched_at": "2027-01-01 13:20:32"
+        "fetched_at": "2027-01-01 18:58:04"
       },
       "news": [
         {
@@ -19709,7 +19709,7 @@
       "price": {
         "current": 31.17,
         "change_pct": -0.7,
-        "fetched_at": "2027-01-01 13:20:06"
+        "fetched_at": "2027-01-01 18:52:24"
       },
       "news": [
         {
@@ -19778,7 +19778,7 @@
       "price": {
         "current": 106.52,
         "change_pct": -0.32,
-        "fetched_at": "2027-01-01 13:20:33"
+        "fetched_at": "2027-01-01 18:58:24"
       },
       "news": [
         {
@@ -19828,7 +19828,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.0,
+        "cache_age_hours": 0.9,
         "score": 0.32,
         "is_active": false,
         "survey": {
@@ -19854,7 +19854,7 @@
       "price": {
         "current": 25.31,
         "change_pct": 0.6,
-        "fetched_at": "2027-01-01 13:20:07"
+        "fetched_at": "2027-01-01 18:52:44"
       },
       "news": [
         {
@@ -19904,7 +19904,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 0.8,
+        "cache_age_hours": 0.7,
         "score": 1.21,
         "is_active": false,
         "survey": {
@@ -19923,7 +19923,7 @@
       "price": {
         "current": 5.68,
         "change_pct": -1.22,
-        "fetched_at": "2027-01-01 13:20:34"
+        "fetched_at": "2027-01-01 18:58:34"
       },
       "news": [
         {
@@ -19992,7 +19992,7 @@
       "price": {
         "current": 27.05,
         "change_pct": 8.9,
-        "fetched_at": "2027-01-01 13:20:35"
+        "fetched_at": "2027-01-01 18:58:46"
       },
       "news": [
         {
@@ -20042,7 +20042,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 1.06,
         "is_active": false,
         "survey": {
@@ -20068,7 +20068,7 @@
       "price": {
         "current": 44.85,
         "change_pct": -0.97,
-        "fetched_at": "2027-01-01 13:20:36"
+        "fetched_at": "2027-01-01 18:58:56"
       },
       "news": [
         {
@@ -20137,7 +20137,7 @@
       "price": {
         "current": 57.02,
         "change_pct": 5.24,
-        "fetched_at": "2027-01-01 13:19:45"
+        "fetched_at": "2027-01-01 18:47:46"
       },
       "news": [
         {
@@ -20177,17 +20177,17 @@
       "is_new": false,
       "watched_by": "7",
       "analysis": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "grade": "C",
         "conclusion": "减持",
         "moat": "—：—",
-        "reasoning": "这家公司目前缺乏关键财务数据，无法确认赚钱能力。ROE、净利率、负债率等核心指标均未披露，等同于“数据不足”，这本身就是重大红旗。近期三个募投项目均延期一年，说明项目进度不达标，潜在资本支出继续增加，却没有相应的收益提升，进一步削弱了对护城河的信心。情绪值为0.0，且无明确正面信号，说明市场对其前景并未产生实质性乐观预期。缺少PE、PB等估值依据，无法判断当前股价是高估还是低估，风险敞口难以量化。",
+        "reasoning": "东富龙目前处于一种令人不安的停滞状态。\n\n首先，数据极度匮乏。PE缺失，护城河、成长性及安全性指标全部显示“数据不足”。在奥马哈，如果我看不到清晰的数字，我就无法评估价值。这种信息黑洞本身就是最大的风险。\n\n其次，管理层信号消极。三个募投项目均延期一年至2028年。这意味着资本支出效率低下，回报周期被拉长，且可能暗示项目执行受阻或市场需求不及预期。",
         "quant_score": 31,
         "data_incomplete": 0,
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.3,
+        "cache_age_hours": 1.1,
         "score": 4.0,
         "is_active": true,
         "survey": {
@@ -20206,7 +20206,7 @@
       "price": {
         "current": 12.99,
         "change_pct": 1.48,
-        "fetched_at": "2027-01-01 13:21:25"
+        "fetched_at": "2027-01-01 19:09:29"
       },
       "news": [
         {
@@ -20275,7 +20275,7 @@
       "price": {
         "current": 45.98,
         "change_pct": 1.79,
-        "fetched_at": "2027-01-01 13:28:34"
+        "fetched_at": "2027-01-01 19:23:18"
       },
       "news": [
         {
@@ -20325,7 +20325,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 2.41,
         "is_active": true,
         "survey": {
@@ -20351,7 +20351,7 @@
       "price": {
         "current": 6.06,
         "change_pct": 0.66,
-        "fetched_at": "2027-01-01 13:29:15"
+        "fetched_at": "2027-01-01 19:23:27"
       },
       "news": [
         {
@@ -20401,7 +20401,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 2.0,
         "is_active": true,
         "survey": {
@@ -20420,7 +20420,7 @@
       "price": {
         "current": 13.37,
         "change_pct": 2.53,
-        "fetched_at": "2027-01-01 13:19:46"
+        "fetched_at": "2027-01-01 18:47:57"
       },
       "news": [
         {
@@ -20496,7 +20496,7 @@
       "price": {
         "current": 19.98,
         "change_pct": 6.11,
-        "fetched_at": "2027-01-01 13:21:43"
+        "fetched_at": "2027-01-01 19:13:22"
       },
       "news": [
         {
@@ -20572,7 +20572,7 @@
       "price": {
         "current": 35.08,
         "change_pct": 4.5,
-        "fetched_at": "2027-01-01 13:20:15"
+        "fetched_at": "2027-01-01 18:54:19"
       },
       "news": [
         {
@@ -20641,7 +20641,7 @@
       "price": {
         "current": 26.15,
         "change_pct": 1.04,
-        "fetched_at": "2027-01-01 13:21:49"
+        "fetched_at": "2027-01-01 19:14:39"
       },
       "news": [
         {
@@ -20691,7 +20691,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.1,
+        "cache_age_hours": 1.0,
         "score": 2.78,
         "is_active": true,
         "survey": {
@@ -20710,7 +20710,7 @@
       "price": {
         "current": 7.98,
         "change_pct": 1.27,
-        "fetched_at": "2027-01-01 13:21:50"
+        "fetched_at": "2027-01-01 19:14:47"
       },
       "news": [
         {
@@ -20762,8 +20762,8 @@
       "precursor": null,
       "price": {
         "current": 0.38,
-        "change_pct": 0.0,
-        "fetched_at": "2027-01-01 13:22:05"
+        "change_pct": null,
+        "fetched_at": "2027-01-01 19:17:29"
       },
       "news": [
         {
@@ -20815,8 +20815,8 @@
       "precursor": null,
       "price": {
         "current": 3.47,
-        "change_pct": -1.7,
-        "fetched_at": "2027-01-01 13:22:06"
+        "change_pct": null,
+        "fetched_at": "2027-01-01 19:17:36"
       },
       "news": [
         {
@@ -20859,7 +20859,7 @@
       "price": {
         "current": 162.12,
         "change_pct": -2.58,
-        "fetched_at": "2027-01-01 13:22:33"
+        "fetched_at": "2027-01-01 19:21:50"
       },
       "news": [
         {
@@ -20935,7 +20935,7 @@
       "price": {
         "current": 34.74,
         "change_pct": -0.32,
-        "fetched_at": "2027-01-01 13:38:55"
+        "fetched_at": "2027-01-01 19:26:03"
       },
       "news": [
         {
@@ -20985,7 +20985,7 @@
         "data_quality": "ok"
       },
       "precursor": {
-        "cache_age_hours": 1.2,
+        "cache_age_hours": 1.1,
         "score": 1.14,
         "is_active": false,
         "survey": {
@@ -21004,7 +21004,7 @@
       "price": {
         "current": 54.67,
         "change_pct": 4.53,
-        "fetched_at": "2027-01-01 13:40:54"
+        "fetched_at": "2027-01-01 18:45:15"
       },
       "news": [
         {
